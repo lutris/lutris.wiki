@@ -68,13 +68,3 @@ _TODO: More are probably required_
 Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 Ubuntu: libgnutls30:i386 libldap:i386 libgpg-error0:i386
 ```
-
-## Guide
-
-TODO
-
-
-## FAQ
-
-TODO
-
