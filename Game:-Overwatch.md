@@ -11,7 +11,7 @@ Warning, please note:
 
 [Read more](https://bitbucket.org/awesie/wine-overwatch/src/overwatch/OVERWATCH)
 
-Not directly Overwatch but related, but here is Blizzard's reply regarding Diablo 3 Wine players getting banned for using Wine:
+Not directly Overwatch related, but here is Blizzard's reply regarding Diablo 3 Wine players getting banned for using Wine:
 >We’ve extensively tested for false positive situations, including replicating system setups for those who have posted claiming they were banned unfairly. We’ve not found any situations that could produce a false positive, have found that the circumstances for which they were banned were clear and accurate, and we are extremely confident in our findings.
 >
 > Playing the game on Linux, although not officially supported, will not get you banned – cheating will.
