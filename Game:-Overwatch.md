@@ -1,5 +1,7 @@
 # Overwatch on Linux (Wine)
 
+**AS OF MARCH 21st, THE LATEST OVERWATCH PATCH HAVE CAUSED IT TO NOT START IN WINE ANYMORE. STAY TUNED.**
+
 ## Information
 Warning, please note:
 
