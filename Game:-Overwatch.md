@@ -1,7 +1,5 @@
 # Overwatch on Linux (Wine)
 
-**AS OF MARCH 21st, THE LATEST OVERWATCH PATCH HAVE CAUSED IT TO NOT START IN WINE ANYMORE. STAY TUNED.**
-
 ## Information
 Warning, please note:
 
@@ -34,6 +32,7 @@ Get help (ask djazz):
 * Discord: [#lutris on Linux_Gamers_Group](https://discord.gg/fWxBm7G)
 
 [HexDSL](http://hexdsl.co.uk)'s introduction YouTube video on Overwatch with Wine:
+
 [![Overwatch on Linux (Wine)](https://img.youtube.com/vi/QRN4zx05qGw/0.jpg)](https://www.youtube.com/watch?v=QRN4zx05qGw "Overwatch on Linux (Wine)")
 
 Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](https://www.youtube.com/watch?v=9pUWnVA5_CY)
@@ -41,7 +40,7 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 ## Known issues (and workarounds)
 ### Overwatch in-game:
 * Performance is __much__ worse than on Windows!
-* No rendering on AMD graphics. Only confirmed to work with nvidia (closed source driver) so far.
+* AMD support is unknown. Works with nvidia driver.
 * (Probably) requires OpenGL 4.5. Check with `glxinfo | grep version` (glxinfo command from mesa-demos package)
 * If you see a lot of black or broken textures, set Texture Quality to LOW!
 * When spawning the mouse loses lock, refocus game window to fix (alt-tab out and in). [Possibly related Wine bug.](https://bugs.winehq.org/show_bug.cgi?id=27232)
@@ -53,12 +52,11 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 * Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning.
 * For some it freezes shortly after starting the game
 
-### Battlenet & Lutris installer issues:
-* To debug installation of Battlenet / Overwatch close all Lutris windows and run in terminal: `lutris -d <installer uri>`
+### Blizzard App & Lutris installer issues:
+* To debug installation of Blizzard App / Overwatch close all Lutris windows and run in terminal: `lutris -d <installer uri>`
   Example: `lutris -d lutris:overwatch-installer`
   Take note of Wine's `err:` messages and other messages outputted by Lutris.
-* If you can't log in to Battlenet, try disabling the Lutris Runtime in Lutris settings. Alternatively, use the `Standalone version` installer of Overwatch (a last resort option!) This let's you install Overwatch without a Battlenet account, and you can login directly in Overwatch. Note that it will connect to Americas (US) region only!
-* If you can't install Battlenet with the Overwatch `Installer version`, try install Battlenet from [here](https://lutris.net/games/battlenet/) first and then use the `Battle.net version` installer from the Lutris Overwatch page.
+* If you can't log in to Blizzard App, try disabling the Lutris Runtime in Lutris settings. Alternatively, use the `Standalone version` installer of Overwatch (a last resort option!) This let's you install Overwatch without a Blizzard account, and you can login directly in Overwatch. Note that it will connect to Americas (US) region only!
 * Make sure you have the listed dependencies (listed below) installed on your system! (TODO: Include these in Lutris Runtime)
 
 
