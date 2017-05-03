@@ -65,6 +65,6 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 __System dependencies:__
 _TODO: More are probably required_
 ```
-Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
-Ubuntu: libgnutls30:i386 libldap:i386 libgpg-error0:i386
+Arch: lib32-gnutls lib32-libldap lib32-libgpg-error lib32-sqlite
+Ubuntu: libgnutls30:i386 libldap:i386 libgpg-error0:i386 sqlite3:i386
 ```
