@@ -7,6 +7,7 @@
 ## List of games compatible with x360ce
 
 * Alice: Madness returns
+* Astebreed
 * Borderlands
 * Bulletstorm
 * Star Wars: The Force Unleashed Ultimate Sith Edition
