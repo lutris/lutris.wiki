@@ -20,6 +20,7 @@
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
 * The Elder Scrolls V: Skyrim
+* Warframe
 
 ## List of games compatible with x360ce (Dinput mode)
 
