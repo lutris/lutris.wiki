@@ -11,6 +11,7 @@
 * Astebreed
 * Batman: Arkham Asylum GOTY Edition
 * Batman: Arkham City GOTY
+* Bionic Commando Rearmed
 * Borderlands
 * Bulletstorm
 * Star Wars: The Force Unleashed Ultimate Sith Edition
