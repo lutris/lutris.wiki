@@ -12,3 +12,6 @@
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
 
+## List of games with incomplete x360ce support
+
+* Call of Juarez Gunslinger (Inverted Y axis)
