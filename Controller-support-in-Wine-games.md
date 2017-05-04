@@ -1,3 +1,9 @@
+## List of games with out of the box support
+
+* Burnout Paradise
+* Dirt 3
+* Ultra Street Fighter IV
+
 ## List of games compatible with x360ce
 
 * Alice: Madness returns
