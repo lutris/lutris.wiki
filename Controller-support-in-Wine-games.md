@@ -10,4 +10,5 @@
 * Borderlands
 * Bulletstorm
 * Star Wars: The Force Unleashed Ultimate Sith Edition
+* Star Wars: The Force Unleashed II
 
