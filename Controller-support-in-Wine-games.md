@@ -27,6 +27,7 @@
 ## List of games compatible with x360ce (Dinput mode)
 
 * Darksiders
+* Dark Souls (Do not enable dinput8 mode, it's already provided by the lutris installer, DSFix also comes with its own version of dinput8)
 * Dead Space 2
 * ENSLAVED: Odyssey to the West Premium Edition
 
