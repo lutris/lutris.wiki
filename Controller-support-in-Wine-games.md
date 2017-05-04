@@ -19,6 +19,7 @@
 * Star Trek
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
+* The Elder Scrolls V: Skyrim
 
 ## List of games with incomplete x360ce support
 
