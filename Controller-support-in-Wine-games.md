@@ -16,6 +16,7 @@
 * Bionic Commando Rearmed
 * Borderlands
 * Bulletstorm
+* Fable Anniversary
 * Star Trek
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
