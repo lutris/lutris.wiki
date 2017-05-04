@@ -9,6 +9,7 @@
 * ACE COMBAT™ ASSAULT HORIZON Enhanced Edition
 * Alice: Madness returns
 * Alien Breed: Impact
+* Angry Video Game Nerd Adventures
 * Astebreed
 * Batman: Arkham Asylum GOTY Edition
 * Batman: Arkham City GOTY
