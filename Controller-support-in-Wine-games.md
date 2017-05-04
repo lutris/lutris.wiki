@@ -9,6 +9,7 @@
 * ACE COMBAT™ ASSAULT HORIZON Enhanced Edition
 * Alice: Madness returns
 * Astebreed
+* Batman: Arkham Asylum GOTY Edition
 * Borderlands
 * Bulletstorm
 * Star Wars: The Force Unleashed Ultimate Sith Edition
