@@ -10,6 +10,7 @@
 * Alice: Madness returns
 * Astebreed
 * Batman: Arkham Asylum GOTY Edition
+* Batman: Arkham City GOTY
 * Borderlands
 * Bulletstorm
 * Star Wars: The Force Unleashed Ultimate Sith Edition
