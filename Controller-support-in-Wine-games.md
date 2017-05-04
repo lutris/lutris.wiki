@@ -3,6 +3,7 @@
 * Burnout Paradise
 * Dirt 3
 * Ultra Street Fighter IV
+* Ghostbusters: The Video Game (Logitech Dual Action works, Xbox360 axis are messed up)
 
 ## List of games compatible with x360ce
 
