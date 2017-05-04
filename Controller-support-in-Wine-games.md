@@ -9,4 +9,5 @@
 * Alice: Madness returns
 * Borderlands
 * Bulletstorm
+* Star Wars: The Force Unleashed Ultimate Sith Edition
 
