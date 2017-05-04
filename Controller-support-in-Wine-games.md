@@ -21,6 +21,12 @@
 * Star Wars: The Force Unleashed II
 * The Elder Scrolls V: Skyrim
 
+## List of games compatible with x360ce (Dinput mode)
+
+* Darksiders
+* Dead Space 2
+* ENSLAVED: Odyssey to the West Premium Edition
+
 ## List of games with incomplete x360ce support
 
 * Call of Juarez Gunslinger (Inverted Y axis)
