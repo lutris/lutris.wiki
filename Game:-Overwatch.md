@@ -43,14 +43,12 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 * AMD support is unknown. Works with nvidia driver.
 * (Probably) requires OpenGL 4.5. Check with `glxinfo | grep version` (glxinfo command from mesa-demos package)
 * If you see a lot of black or broken textures, set Texture Quality to LOW!
-* When spawning the mouse loses lock, refocus game window to fix (alt-tab out and in). [Possibly related Wine bug.](https://bugs.winehq.org/show_bug.cgi?id=27232)
-* Some sound effects stop working after they have been triggered for the first time, most notably weapon sounds.  This causes for example Bastion's rifle & minigun to be completely silent after first shot.
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Upon death your screen might become all black. Something that seem to solve this is disabling kill cam (or press spacebar when you die to spectate someone on your team before respawning).
 * Mei's icewall causes white bloom across your display if you don't have everything on LOW.
 * Framerate drops when there are many players in the game/on screen.
 * Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning.
-* For some it freezes shortly after starting the game
+* For some it freezes shortly after starting the game.
 
 ### Blizzard App & Lutris installer issues:
 * To debug installation of Blizzard App / Overwatch close all Lutris windows and run in terminal: `lutris -d <installer uri>`
