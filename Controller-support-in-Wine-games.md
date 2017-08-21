@@ -22,6 +22,7 @@
 * Star Trek
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
+* Strider
 * The Elder Scrolls V: Skyrim
 * Warframe
 
