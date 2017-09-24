@@ -21,6 +21,7 @@
 * Dead Rising 2
 * Fable Anniversary
 * Hellblade: Senua's Sacrifice
+* Lost Planet 3
 * Star Trek
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
