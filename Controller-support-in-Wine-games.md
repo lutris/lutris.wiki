@@ -2,10 +2,13 @@
 
 * Burnout Paradise
 * Dirt 3
-* Ghostbusters: The Video Game (Logitech Dual Action works, Xbox360 axis are messed up)
+* Ghostbusters: The Video Game <sup>1</sup> 
+* Oddworld: Stranger's Wrath HD <sup>1</sup>
 * Ultra Street Fighter IV
 
-## List of games compatible with x360ce
+<sup>1</sup> Mapped for Logitech Dual Action or other DInput joypad without analog triggers, XBox 360 mappings are messed up, one possible workaround is to use xboxdrv
+
+## List of games compatible with x360ce / dumbxinputemu
 
 * ACE COMBAT™ ASSAULT HORIZON Enhanced Edition
 * Alice: Madness returns
@@ -15,10 +18,13 @@
 * Astebreed
 * Batman: Arkham Asylum GOTY Edition
 * Batman: Arkham City GOTY
+* Batman: Arkham Knight
 * Bionic Commando Rearmed
 * Borderlands
 * Bulletstorm
+* Crysis
 * Dead Rising 2
+* DOOM
 * Fable Anniversary
 * Hellblade: Senua's Sacrifice
 * Lost Planet 3
