@@ -28,6 +28,7 @@
 * Fable Anniversary
 * Hellblade: Senua's Sacrifice
 * Lost Planet 3
+* Mirror's Edge
 * Star Trek
 * Star Wars: The Force Unleashed Ultimate Sith Edition
 * Star Wars: The Force Unleashed II
