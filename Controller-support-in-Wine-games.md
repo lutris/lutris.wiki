@@ -24,6 +24,7 @@
 * Bulletstorm
 * Crysis
 * Dead Rising 2
+* Dead Space 3
 * DOOM
 * Fable Anniversary
 * Hellblade: Senua's Sacrifice
