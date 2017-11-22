@@ -23,6 +23,7 @@
 * Borderlands
 * Bulletstorm
 * Crysis
+* Darksiders 2
 * Dead Rising 2
 * Dead Space 3
 * DOOM
