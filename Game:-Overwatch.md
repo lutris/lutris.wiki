@@ -44,11 +44,14 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 * (Probably) requires OpenGL 4.5. Check with `glxinfo | grep version` (glxinfo command from mesa-demos package)
 * If you see a lot of black or broken textures, set Texture Quality to LOW!
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
-* Upon death your screen might become all black. Something that seem to solve this is disabling kill cam (or press spacebar when you die to spectate someone on your team before respawning).
+* Upon death or highlight intros your screen might become all black. Something that seem to solve this is disabling kill cam (or press spacebar when you die to spectate someone on your team before respawning).
 * Mei's icewall causes white bloom across your display if you don't have everything on LOW.
 * Framerate drops when there are many players in the game/on screen.
-* Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning.
-* For some it freezes shortly after starting the game.
+* Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning. This is due to the window size not matching the game's aspect ratio. 
+You can solve this by resizing the window manually. For example, a 16:9 user can run the game in windowed mode via ``` wmctrl -r Overwatch -e 0,180,140,1792,1008 ```
+* For some it freezes shortly after starting the game or changing visual settings from the in-game menu. Try changing the ```WindowMode``` setting in the settings ini file.
+* Golden weapons may not appear correctly
+
 
 ### Blizzard App & Lutris installer issues:
 * To debug installation of Blizzard App / Overwatch close all Lutris windows and run in terminal: `lutris -d <installer uri>`
