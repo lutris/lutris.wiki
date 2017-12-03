@@ -69,3 +69,4 @@ _TODO: More are probably required_
 Arch: lib32-gnutls lib32-libldap lib32-libgpg-error lib32-sqlite
 Ubuntu: libgnutls30:i386 libldap:i386 libgpg-error0:i386 sqlite3:i386
 ```
+On Gentoo, make sure you have sqlite and p11-kit and enable abi_x86_32 for those libs.
