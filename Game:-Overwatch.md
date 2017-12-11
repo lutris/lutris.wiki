@@ -40,7 +40,7 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 ## Known issues (and workarounds)
 ### Overwatch in-game:
 * Performance is __much__ worse than on Windows!
-* AMD support is unknown. Works with nvidia driver.
+* AMD support is unknown. Works with nvidia driver. For AMD use Overwatch 2.16 runner.
 * (Probably) requires OpenGL 4.5. Check with `glxinfo | grep version` (glxinfo command from mesa-demos package)
 * If you see a lot of black or broken textures, set Texture Quality to LOW!
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
