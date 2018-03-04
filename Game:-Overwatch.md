@@ -44,7 +44,7 @@ Gameplay by djazz: [Overwatch on Linux (Wine) - Play vs AI - Ultra settings ](ht
 * For AMD use Overwatch 2.16 runner. Works with nvidia driver. Does not work with Intel.
 * For Nvidia use 390.25, it gives 50% more fps then 384 series.
 * First few games you will be filling a shader cache, this gives stutter, just play it gets better.
-* (Probably) requires OpenGL 4.5. Check with `glxinfo | grep version` (glxinfo command from mesa-demos package)
+* requires OpenGL 4.5 or higher. Check with `glxinfo | grep version` (glxinfo command from mesa-demos package)
 * If you see a lot of black or broken textures, set Texture Quality to LOW!
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Upon death or highlight intros your screen might become all black. Something that seem to solve this is disabling kill cam (or press spacebar when you die to spectate someone on your team before respawning).
