@@ -23,7 +23,7 @@ The following .exes will throw errors:
 * SystemSurvey.exe
 * Battle.net Helper.exe
 
-You can just close the error. If you want to get rid of the errors, browse the Wine Prefix and rename the .exe to something else. However every update of Blizzard App they will be back.
+You can just close the error. If you want to get rid of the errors, use winetricks and change a setting "nocrashdialog".
 
 ### Blizzard App is evil
 Yes, well, only under Wine Staging 2.18 to 2.21 due to a bug. It doesn't shut down cleanly, and keeps trying to grab mouse input. That shows in Blizzard games with trouble turning your camera, or in Hearthstone by having trouble clicking cards. So for now the workaround is running the following in a terminal after you start a game:
