@@ -15,7 +15,8 @@ Please ensure you have wine and all of it's dependencies installed on your syste
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
 
-## Possible dependencies
+## Other dependencies
+These dependencies you usually get from other software you install, but it could still be missing on a fresh install:
 * Ubuntu: libsqlite3-0:i386
 * Other distros: Something like that (your debug will complain)
 
