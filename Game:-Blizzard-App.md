@@ -1,5 +1,9 @@
 # Dependencies for Blizzard App
 
+## Wine dependencies that fix some errors:
+Please ensure you have wine and all of it's dependencies installed on your system:
+[How to get out of Wine dependency hell](https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/)
+
 ## System dependencies for fixing rendering errors:
 * Arch: ttf-ms-fonts
 * Ubuntu: ttf-mscorefonts-installer
