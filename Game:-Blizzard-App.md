@@ -15,6 +15,10 @@ Please ensure you have wine and all of it's dependencies installed on your syste
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
 
+## Possible dependencies
+* Ubuntu: libsqlite3-0:i386
+* Other distros: Something like that (your debug will complain)
+
 ## Issues with Blizzard App
 Even though Blizzard App works perfectly for installing and launching games when you have the above dependencies installed. There are some things to note.
 
