@@ -15,8 +15,17 @@ Please ensure you have wine and all of it's dependencies installed on your syste
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
 
-# Blizzard App is evil
+## Issues with Blizzard App
+Even though Blizzard App works perfectly for installing and launching games when you have the above dependencies installed. There are some things to note.
 
+### Various .exe errors
+The following .exes will throw errors:
+* SystemSurvey.exe
+* Battle.net Helper.exe
+
+You can just close the error. If you want to get rid of the errors, browse the Wine Prefix and rename the .exe to something else. However every update of Blizzard App they will be back.
+
+### Blizzard App is evil
 Yes, well, only under Wine Staging 2.18 to 2.21 due to a bug. It doesn't shut down cleanly, and keeps trying to grab mouse input. That shows in Blizzard games with trouble turning your camera, or in Hearthstone by having trouble clicking cards. So for now the workaround is running the following in a terminal after you start a game:
 
 `killall Battle.net.exe Agent.exe`
