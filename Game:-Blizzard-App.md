@@ -1,14 +1,17 @@
-# Dependencies for Blizzard App
+# Blizzard App
+Blizzard App is the game launcher for Blizzard. It works with DX11, and expects you to use Windows 7 or higher, or it will start complaining that your operation system is too old.
 
-## Wine dependencies that fix some errors:
+## Dependencies for Blizzard App
+
+### Wine dependencies that fix some errors:
 Please ensure you have wine and all of it's dependencies installed on your system:
 [How to get out of Wine dependency hell](https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/)
 
-## System dependencies for fixing rendering errors:
+### System dependencies for fixing rendering errors:
 * Arch: ttf-ms-fonts
 * Ubuntu: ttf-mscorefonts-installer
 
-## System dependencies required for Battle.net online access:
+### System dependencies required for Battle.net online access:
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
 
