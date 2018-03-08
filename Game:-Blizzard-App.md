@@ -7,7 +7,8 @@ Blizzard App is the game launcher for Blizzard. It works with DX11, and expects 
 Please ensure you have wine and all of it's dependencies installed on your system:
 [How to get out of Wine dependency hell](https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/)
 
-### System dependencies for fixing rendering errors:
+### System dependencies for fixing font rendering errors:
+This is needed for Blizzard App social chat.
 * Arch: ttf-ms-fonts
 * Ubuntu: ttf-mscorefonts-installer
 
