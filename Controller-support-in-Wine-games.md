@@ -3,6 +3,7 @@
 * Burnout Paradise
 * Dirt 3
 * Nier: Automata
+* Life Is Strange
 * Ghostbusters: The Video Game <sup>1</sup> 
 * Oddworld: Stranger's Wrath HD <sup>1</sup>
 * Ultra Street Fighter IV
