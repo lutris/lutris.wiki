@@ -18,6 +18,6 @@ The following tweaks should be set in Config.wtf by hand. Some of them can be se
 ### worldPreloadNonCritical 0
 This reduces loading times when switching zones. Source: [Blue Post](https://us.battle.net/forums/en/wow/topic/20749718759?page=151#post-3014)
 
-### gxTextureCacheSize (dx9 only)
+### gxTextureCacheSize
 This CVar controls how much of your graphics card's onboard memory is allocated to textures in-game. Source: [GamePedia](https://wow.gamepedia.com/CVar_gxTextureCacheSize) and [Forum Post](https://us.battle.net/forums/en/wow/topic/3229374095).
 You can test this the best in Suramar atm, when turning the camera it can become choppy.
