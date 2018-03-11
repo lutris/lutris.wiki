@@ -16,6 +16,8 @@ Some performance tweaks you can do
 
 ### __GL_SLEEP
 
+### triple_buffer + vsync
+
 ## AMD GPU
 
 ### mesa_glthread
