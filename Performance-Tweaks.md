@@ -13,15 +13,28 @@ Command Stream Multi Threading, the implementation available since Wine 2.6, now
 Command Stream Multi Threading, the implementation in Wine Staging. Enabled using the Staging Tab in Wine configuration. NOTE: You can activate this as default, or per .exe by adding that application in Application tab, then selecting it, and then going to Staging tab.
 
 ## NVidia GPU
+If you have NVidia gpu. Environment variables can be set per game in Configure > System Options > Environement variabables. 
 
 ### __GL_THREADED_OPTIMIZATION
+Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
 
 ### __GL_SHADER_CACHE
+Shaders have to be created on the fly on Linux, this gives stuttering. These shaders are stored in a cache. The NVidia cache has a maximum of 256mb shared across all games if you do not set anything. It is better to use a cache per game. Use __GL_SHADER_DISK_CACHE= 0 or 1 to disable / enable, and __GL_SHADER_DISK_CACHE_PATH=/path/to/location to set the location.
 
 ### __GL_YIELD
+Changing the yield behavior can have effect, or simply do nothing. 
+```
+__GL_YIELD	Behavior
+<unset>	By default, OpenGL will call sched_yield() to yield.
+"NOTHING"	OpenGL will never yield.
+"USLEEP"	OpenGL will call usleep(0) to yield.
+```
+KDE users need to use "USLEEP" for their desktop environment to avoid tearing if they have NVidia. See [Archwiki/Nvidia Troubleshooting](https://wiki.archlinux.org/index.php/NVIDIA/Troubleshooting#Avoid_screen_tearing_in_KDE_.28KWin.29).
 
 ### triple_buffer + vsync
+Enabling triple_buffer can be done in Xorg.conf in `Section "Device"` section with `Option "TripleBuffer" "True"`. This allows vsync programs to use a third buffer. You can enable vsync in nvidia-settings or per game, by setting the ENV variable: __GL_SYNC_TO_VBLANK=1.
 
 ## AMD GPU
 
 ### mesa_glthread
+Similar to nvidia, set to "true" or "false"
