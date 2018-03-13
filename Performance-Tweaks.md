@@ -29,10 +29,12 @@ __GL_YIELD	Behavior
 "NOTHING"	OpenGL will never yield.
 "USLEEP"	OpenGL will call usleep(0) to yield.
 ```
-KDE users need to use "USLEEP" for their desktop environment to avoid tearing if they have NVidia. See [Archwiki/Nvidia Troubleshooting](https://wiki.archlinux.org/index.php/NVIDIA/Troubleshooting#Avoid_screen_tearing_in_KDE_.28KWin.29).
+KDE users need to use "USLEEP" for their desktop environment to avoid tearing if they have NVidia. See [Archwiki/Nvidia Troubleshooting](https://wiki.archlinux.org/index.php/NVIDIA/Troubleshooting#Avoid_screen_tearing_in_KDE_.28KWin.29). In general KDE isn't good for Nvidia with gaming it seems, it might cause very choppy experience.
 
 ### triple_buffer + vsync
 Enabling triple_buffer can be done in Xorg.conf in `Section "Device"` section with `Option "TripleBuffer" "True"`. This allows vsync programs to use a third buffer. You can enable vsync in nvidia-settings or per game, by setting the ENV variable: __GL_SYNC_TO_VBLANK=1.
+
+
 
 ## AMD GPU
 
