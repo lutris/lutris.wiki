@@ -12,15 +12,21 @@ This is needed for Blizzard App social chat.
 * Arch: ttf-ms-fonts
 * Ubuntu: ttf-mscorefonts-installer
 * Solus: sudo eopkg bi --ignore-safety https://raw.githubusercontent.com/solus-project/3rd-party/master/desktop/font/mscorefonts/pspec.xml (You must enter "Yes" when asked.) / sudo eopkg it mscorefonts*.eopkg;sudo rm mscorefonts*.eopkg
+* Fedora / OpenSuse: First, you need to install some dependencies : curl cabextract xorg-x11-font-utils fontconfig / And now : rpm -i https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
+* Gentoo: corefonts
 
 ### System dependencies required for Battle.net online access:
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
-* Solus: libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel
+* Solus: libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel openldap-devel openldap-32bit-devel libgpg-error-devel libgpg-error-32bit libgpg-error-32bit-devel
+* Fedora / OpenSuse: libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error (Or libgpg-error.so.0)
+* Gentoo: gnutls libgpg-error
 
 ## Other dependencies
 These dependencies you usually get from other software you install, but it could still be missing on a fresh install:
 * Ubuntu: libsqlite3-0:i386
+* Fedora: libsqlite (Or libsqlite.so.0)
+* Gentoo: sqlite
 * Other distros: Something like that (your debug will complain)
 
 ## Issues with Blizzard App
