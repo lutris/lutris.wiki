@@ -27,6 +27,7 @@ These dependencies you usually get from other software you install, but it could
 * Ubuntu: libsqlite3-0:i386
 * Fedora: libsqlite (Or libsqlite.so.0)
 * Gentoo: sqlite
+* Arch Linux: lib32-sqlite (Need the multilib repo activated in /etc/pacman.conf)
 * Other distros: Something like that (your debug will complain)
 
 ## Issues with Blizzard App
