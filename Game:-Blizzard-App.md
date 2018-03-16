@@ -11,10 +11,12 @@ Please ensure you have wine and all of it's dependencies installed on your syste
 This is needed for Blizzard App social chat.
 * Arch: ttf-ms-fonts
 * Ubuntu: ttf-mscorefonts-installer
+* Solus: sudo eopkg bi --ignore-safety https://raw.githubusercontent.com/solus-project/3rd-party/master/desktop/font/mscorefonts/pspec.xml (You must enter "Yes" when asked.) / sudo eopkg it mscorefonts*.eopkg;sudo rm mscorefonts*.eopkg
 
 ### System dependencies required for Battle.net online access:
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
+* Solus: libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel
 
 ## Other dependencies
 These dependencies you usually get from other software you install, but it could still be missing on a fresh install:
