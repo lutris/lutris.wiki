@@ -34,8 +34,8 @@ KDE users need to use "USLEEP" for their desktop environment to avoid tearing if
 ### triple_buffer + vsync
 Enabling triple_buffer can be done in Xorg.conf in `Section "Device"` section with `Option "TripleBuffer" "True"`. This allows vsync programs to use a third buffer. You can enable vsync in nvidia-settings or per game, by setting the ENV variable: __GL_SYNC_TO_VBLANK=1.
 
-### Driver 390
-If you can, use a driver in the 390 range. It fixes perforance issue with earlier drivers.
+### Driver 390.xx
+If you can, use a driver in the 390.xx range. It fixes performance issue with earlier drivers.
 
 ## AMD GPU
 
