@@ -13,7 +13,7 @@ Command Stream Multi Threading, the implementation available since Wine 2.6, now
 Command Stream Multi Threading, the implementation in Wine Staging. Enabled using the Staging Tab in Wine configuration. NOTE: You can activate this as default, or per .exe by adding that application in Application tab, then selecting it, and then going to Staging tab.
 
 ## NVidia GPU
-If you have NVidia gpu. Environment variables can be set per game in Configure > System Options > Environement variabables. 
+If you have NVidia gpu. Environment variables can be set per game in Configure > System Options > Environment variabables. 
 
 ### __GL_THREADED_OPTIMIZATION
 Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
@@ -34,7 +34,8 @@ KDE users need to use "USLEEP" for their desktop environment to avoid tearing if
 ### triple_buffer + vsync
 Enabling triple_buffer can be done in Xorg.conf in `Section "Device"` section with `Option "TripleBuffer" "True"`. This allows vsync programs to use a third buffer. You can enable vsync in nvidia-settings or per game, by setting the ENV variable: __GL_SYNC_TO_VBLANK=1.
 
-
+### Driver 390
+If you can, use a driver in the 390 range. It fixes perforance issue with earlier drivers.
 
 ## AMD GPU
 
