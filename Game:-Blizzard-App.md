@@ -10,7 +10,7 @@ Please ensure you have wine and all of its dependencies installed on your system
 ### System dependencies for fixing font rendering errors:
 This is needed for Blizzard App social chat.
 * Arch: ttf-ms-fonts
-* Ubuntu: ttf-mscorefonts-installer
+* Ubuntu / Debian: ttf-mscorefonts-installer
 * Solus: sudo eopkg bi --ignore-safety https://raw.githubusercontent.com/solus-project/3rd-party/master/desktop/font/mscorefonts/pspec.xml (You must enter "Yes" when asked.) / sudo eopkg it mscorefonts*.eopkg;sudo rm mscorefonts*.eopkg
 * Fedora / OpenSuse: First, you need to install some dependencies : curl cabextract xorg-x11-font-utils fontconfig / And now : rpm -i https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
 * Gentoo: corefonts
@@ -24,7 +24,7 @@ This is needed for Blizzard App social chat.
 
 ## Other dependencies
 These dependencies you usually get from other software you install, but it could still be missing on a fresh install:
-* Ubuntu: libsqlite3-0:i386
+* Ubuntu / Debian: libsqlite3-0:i386
 * Fedora: libsqlite (Or libsqlite.so.0)
 * Gentoo: sqlite
 * Arch Linux: lib32-sqlite (Need the multilib repo activated in /etc/pacman.conf)
