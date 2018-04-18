@@ -1,10 +1,10 @@
 # Blizzard App
-Blizzard App is the game launcher for Blizzard. It works with DX11, and expects you to use Windows 7 or higher, or it will start complaining that your operation system is too old.
+Blizzard App is the game launcher for Blizzard. It works with DX11, and expects you to use Windows 7 or higher, or it will start complaining that your operating system is too old.
 
 ## Dependencies for Blizzard App
 
 ### Wine dependencies that fix some errors:
-Please ensure you have wine and all of it's dependencies installed on your system:
+Please ensure you have wine and all of its dependencies installed on your system:
 [How to get out of Wine dependency hell](https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/)
 
 ### System dependencies for fixing font rendering errors:
