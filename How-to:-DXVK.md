@@ -12,9 +12,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
-Arch (Antegros/Manjaro):
-
-    sudo pacman -S 
+[Arch (Antegros/Manjaro)](https://wiki.archlinux.org/index.php/Vulkan)
 
 Debian:
 
