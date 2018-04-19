@@ -12,7 +12,9 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
-[Arch (Antegros/Manjaro)](https://wiki.archlinux.org/index.php/Vulkan)
+Arch (Antegros/Manjaro):
+
+Please refer to the [Arch wiki](https://wiki.archlinux.org/index.php/Vulkan#Installation) on how to install Vulkan.
 
 Debian:
 
@@ -32,11 +34,13 @@ Ubuntu:
 
 ## Manually installing DXVK with Lutris
 
-Game you want to play doesn't have a DXVK installer available? 
+"What if the game I want to try doesn't have a Lutris installer available?" No problem! 
 
-No problem!
+Use this handy guide to manually ready your prefix and set up DXVK with Lutris:
 
 [![Setting up DXVK with Lutris](https://i.ytimg.com/vi/197yDmqvvao/sddefault.jpg)](https://www.youtube.com/watch?v=197yDmqvvao)
+
+*Note: We encourage you use the Wine Steam runner rather than setting up Steam manually.
 
 ### DXVK YouTube Playlist
 
