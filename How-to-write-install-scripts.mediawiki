@@ -16,3 +16,8 @@ While we call them scripts, they are very linear and lack complex structures of 
 == Sections ==
 
 Scripts are divided into several sections, most of them are optional but you need to have at least a `game` section or one of its [[#GameShortcuts|shortcuts]].
+
+
+== Documentation ==
+
+Detailed documentation about writing installers can be found at https://github.com/lutris/lutris/blob/master/docs/installers.rst
