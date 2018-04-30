@@ -1,16 +1,25 @@
 # Performance Tweaks
 Some performance tweaks you can do. They give different effects depending on what setup you have. They can have interactions with each other, for example: CSMT + GL_THREADED can work together for increased fps, but sometimes only using 1 or the other is better. The only way to figure this out, is by testing it out for yourself. Installer creators will use good defaults, but if you are obsessed and want more fps, you can tweak.
 
+The biggest performance gain now is Wine-PBA: https://github.com/acomminos/wine-pba. Lutris has Wine-PBA enabled Wine included in the "ge" builds.
+
 ## Wine
 Some tweaks you can do on the Wine side, they are set using "Wine configuration" or "Wine registry".
 ### Changing Windows version
 Sometimes games work different if they see a different Wine version set. Change it with Wine Configuration.
 
 ### Vanilla CSMT
-Command Stream Multi Threading, the implementation available since Wine 2.6, now standard on since Wine 3.3. Enabled using Wine registry: `[HKEY_CURRENT_USER\Software\Wine\Direct3D] DWORD: "csmt"="0" or "1"`. Since Wine 3.7 this option comes enabled by default.
+Command Stream Multi Threading, the implementation available since Wine 2.6, now always on since Wine 3.3. Enabled using Wine registry: `[HKEY_CURRENT_USER\Software\Wine\Direct3D] DWORD: "csmt"="0" or "1"`. There should be no reason to disable this anymore.
 
 ### Staging CSMT
-Command Stream Multi Threading, the implementation in Wine Staging. Enabled using the Staging Tab in Wine configuration. NOTE: You can activate this as default, or per .exe by adding that application in Application tab, then selecting it, and then going to Staging tab.
+Command Stream Multi Threading, the implementation in Wine Staging. Enabled using the Staging Tab in Wine configuration. This was removed from Staging in 3.5, since it is fully merged. Staging 3.6 changes the checkbox so it toggles Vanilla CSMT (the only CSMT now).
+
+### Wine-PBA
+PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
+1. __PBA_GEO_HEAP (default: 512  
+2. __PBA_CB_HEAP (default: 128 - not needed on DX9)
+If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. 
+NOTE: If you have rendering issues with PBA, you could switch to default staging to see if it work there. And then tweak the PBA env vars to see if you can fix it.
 
 ## NVidia GPU
 If you have NVidia gpu. Environment variables can be set per game in Configure > System Options > Environment variabables. 
