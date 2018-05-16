@@ -17,7 +17,7 @@ This is needed for Blizzard App social chat.
 
 ### System dependencies required for Battle.net online access:
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
-* Ubuntu: libgnutls30:i386 libldap-2.4.2:i386 libgpg-error0:i386
+* Ubuntu: libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386
 * Solus: libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel openldap-devel openldap-32bit-devel libgpg-error-devel libgpg-error-32bit libgpg-error-32bit-devel
 * Fedora / OpenSuse: libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error (Or libgpg-error.so.0)
 * Gentoo: gnutls libgpg-error
