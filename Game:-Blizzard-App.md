@@ -10,7 +10,7 @@ Please ensure you have wine and all of its dependencies installed on your system
 ### System dependencies for fixing font rendering errors:
 This is needed for Blizzard App social chat.
 * Arch: ttf-ms-fonts
-* Ubuntu / Debian: ttf-mscorefonts-installer
+* Ubuntu / Debian: ttf-mscorefonts-installer wine32 wine64
 * Solus: sudo eopkg bi --ignore-safety https://raw.githubusercontent.com/solus-project/3rd-party/master/desktop/font/mscorefonts/pspec.xml (You must enter "Yes" when asked.) / sudo eopkg it mscorefonts*.eopkg;sudo rm mscorefonts*.eopkg
 * Fedora / OpenSuse: First, you need to install some dependencies : curl cabextract xorg-x11-font-utils fontconfig / And now : rpm -i https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
 * Gentoo: corefonts
@@ -45,3 +45,5 @@ Yes, well, only under Wine Staging 2.18 to 2.21 due to a bug. It doesn't shut do
 
 `killall Battle.net.exe Agent.exe`
 
+## Wine32
+For the Battle.net Client to work, you need the 32-bit version of WINE because the client is 32-bit, even though the games it launches are 64-bit. But for this to work, you need to add the 32-bit architecture.To do that, run this in your terminal: `dpkg --add-architecture i386`
