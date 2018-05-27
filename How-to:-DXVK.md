@@ -32,15 +32,12 @@ Ubuntu:
 
     sudo apt install libvulkan1 libvulkan1:i386 libvulkan-dev libvulkan-dev:i386 mesa-vulkan-drivers mesa-vulkan-drivers:i386 vulkan-utils
 
-## Manually installing DXVK with Lutris
+## Using locally compiled DXVK
 
-"What if the game I want to try doesn't have a Lutris installer available?" No problem! 
+1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
+2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > DXVK version: `foldername`
 
-Use this handy guide to manually ready your prefix and set up DXVK with Lutris:
-
-[![Setting up DXVK with Lutris](https://i.ytimg.com/vi/197yDmqvvao/sddefault.jpg)](https://www.youtube.com/watch?v=197yDmqvvao)
-
-*Note: We encourage you use the Wine Steam runner rather than setting up Steam manually.
+![](https://i.imgur.com/AcwbivL.png)
 
 ### DXVK YouTube Playlist
 
