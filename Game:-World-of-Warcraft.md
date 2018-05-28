@@ -1,5 +1,5 @@
 # World of Warcraft
-World of Warcraft works fine under Linux. There was a bottleneck with Wine that is being addressed by [Wine-PBA](https://github.com/acomminos/wine-pba). Since DX9 is broken and will not be fixed by Blizzard anymore, you have to use World of Warcraft with DX11 now.
+World of Warcraft works fine under Linux.  Since DX9 is broken and will not be fixed by Blizzard anymore, you have to use World of Warcraft with DX11 now. There was a bottleneck with Wine that is being addressed by [Wine-PBA](https://github.com/acomminos/wine-pba). It is available in Lutris with in the GE-3.6 build. World of Warcraft also works with DXVK, but you have to set DXVK_FAKE_DX11_SUPPORT=1 in your environment.
 
 ## Blizzard App
 World of Warcraft is installed and updated by Blizzard App. It is advised to install World of Warcraft game data outside of the Wine Prefix, so that when you want to make a fresh install of the prefix, you can just delete and recreate without losing the game data.
