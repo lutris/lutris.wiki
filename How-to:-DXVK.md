@@ -39,6 +39,102 @@ Ubuntu:
 
 ![](https://i.imgur.com/AcwbivL.png)
 
-### DXVK YouTube Playlist
+## DXVK YouTube Playlist
 
 - https://www.youtube.com/playlist?list=PLghCwIBikt5hqXHHlKKkA_bertuvcwjgl
+
+## DXVK Compatibility list
+
+The following games have shown good results with DXVK (Not all games run flawlessly)
+* ABZU
+* Anno 2070
+* ArcheAge
+* ArmA 3
+* ARK: Survival Evolved
+* Assassin's Creed III
+* Assassin's Creed IV: Black Flag
+* Assassin's Creed Unity
+* Assetto Corsa
+* Batman Arkham Knight
+* Batman: The Telltale Series
+* Battlefield 1
+* Battlefield 3
+* Battlefield 4
+* Battlefield Bad Company 2
+* BeamNG.drive
+* Bioshock Infinite
+* Carmageddon Max Damage
+* Crysis 2
+* Crysis 3
+* Dark Souls 3
+* Dark Souls Remastered
+* Dead Rising 4
+* Deep Rock Galactic
+* Deus Ex: Human Revolution
+* Dirt 3
+* Dirt 4
+* Dragon Ball: Xenoverse 2
+* Elder Scrolls Online
+* ELEX
+* Elite Dangerous
+* Evolve Stage 2
+* Fallout 4
+* Far Cry 3
+* Far Cry 3: Blood Dragon
+* Far Cry 4
+* Far Cry 5
+* Far Cry Primal
+* F.E.A.R. 3
+* Final Fantasy XIV
+* Flame in the Flood
+* GTA V
+* Hellblade: Senua's Sacrifice
+* Homefront the Revolution
+* Just Cause 3
+* Kingdom Come: Deliverance
+* Mad Max
+* Mass Effect Andromeda
+* Max Payne 3
+* Metal Gear Solid V: The Phantom Pain
+* Mirror's Edge Catalyst
+* Need for Speed: Most Wanted
+* Need For Speed: Payback
+* Need For Speed: Rivals
+* NieR: Automata
+* Okami HD
+* Outlast 2
+* Overwatch
+* Path of Exile
+* PES 2018
+* Prey
+* Project Cars
+* Quake Champions
+* Quantum Break
+* Red Faction: Armageddon
+* Red Faction: Guerilla
+* Rise of the Tomb Raider
+* Saints Row 4
+* Seven Days Long Gone
+* Session
+* Skyrim: Special Edition
+* Sniper Elite: Nazi Zombie Army 2
+* Snow
+* Sonic Forces
+* Sword Art Online: Fatal Bullet
+* Tekken 7
+* The Crew
+* The Evil Within
+* The Evil Within 2
+* The Solus Project
+* The Witcher 3
+* Tomb Raider
+* TT Isle Of Man
+* Unigine Valley Benchmark
+* Warframe
+* Warhammer End Times: Vermintide
+* Watch_Dogs
+* What Remains of Edith Finch
+* World of Warcraft 
+* Wreckfest
+* Ys VIII: Lacrimosa of Dana
+
