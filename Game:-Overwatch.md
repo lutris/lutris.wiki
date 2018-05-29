@@ -10,8 +10,8 @@ Works with NVidia/AMD, Intel won't work.
 * Requires Vulkan 32/64 bit installed for DXVK. Newest Nvidia drivers / newest mesa only.
 
 ## Blizzard App
-Install/update/start Overwatch with Blizzard App. Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App).
-requires OpenGL 4.5 or higher. Check with glxinfo | grep version (glxinfo command from mesa-demos package)
+Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
+
 ## Known issues 
 * Roadhog gun glare - Just go to hero gallery and change skin, check if the weapon glows.
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
