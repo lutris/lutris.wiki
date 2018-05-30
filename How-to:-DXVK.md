@@ -12,25 +12,19 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
-Arch (Antegros/Manjaro):
+#### Arch (Antegros/Manjaro):
 
 Please refer to the [Arch wiki](https://wiki.archlinux.org/index.php/Vulkan#Installation) on how to install Vulkan.
 
-Debian:
+#### Ubuntu:
 
-    sudo apt install
+- Nvidia:
 
-Fedora:
+      sudo apt install libvulkan1 libvulkan1:i386 
 
-    sudo dnf install
+- AMD:
 
-Solus:
-
-    sudo eopkg install
-
-Ubuntu:
-
-    sudo apt install libvulkan1 libvulkan1:i386 libvulkan-dev libvulkan-dev:i386 mesa-vulkan-drivers mesa-vulkan-drivers:i386 vulkan-utils
+      sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 ## Using locally compiled DXVK
 
@@ -53,6 +47,7 @@ The following games have shown good results with DXVK (Not all games run flawles
 * ARK: Survival Evolved
 * Assassin's Creed III
 * Assassin's Creed IV: Black Flag
+* Assassin's Creed Rogue
 * Assassin's Creed Unity
 * Assetto Corsa
 * Batman Arkham Knight
@@ -117,6 +112,7 @@ The following games have shown good results with DXVK (Not all games run flawles
 * Seven Days Long Gone
 * Session
 * Skyrim: Special Edition
+* Sleeping Dogs Definitive Edition
 * Sniper Elite: Nazi Zombie Army 2
 * Snow
 * Sonic Forces
