@@ -7,7 +7,16 @@ Use Wine 3.5 or higher. Use "ge-3.6" for PBA. DXVK works fully starting with v0.
 ## GPU
 Works with NVidia/AMD, Intel won't work.
 * OpenGL: Requires OpenGL 4.5 or higher. Check with glxinfo | grep version (glxinfo command from mesa-demos package).
-* Requires Vulkan 32/64 bit installed for DXVK. Newest Nvidia drivers / newest mesa only.
+
+### Nvidia
+* Requires Vulkan 32/64 bit installed for DXVK. Newest Nvidia drivers 396.24.02 (vulkan beta).
+
+### AMD
+The options right now are: 
+1) Wine 3.3-pba with MESA_GL_VERSION_OVERRIDE=4.0COMPAT. Anything over 3.3 can't be used until the pink bug in mesa gets fixed (for which I can't find a bug report so idk 
+2) Latest wine with DXVK, but only with llvm 5.x.x because with 6 Overwatch hangs
+
+
 
 ## Blizzard App
 Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
