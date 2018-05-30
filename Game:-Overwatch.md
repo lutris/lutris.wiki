@@ -13,6 +13,7 @@ Works with NVidia/AMD, Intel won't work.
 Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
 
 ## Known issues 
+* Starting from Blizzard App crashes the game - Disable streaming in Blizzard App
 * Roadhog gun glare - Just go to hero gallery and change skin, check if the weapon glows.
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning. This is due to the window size not matching the game's aspect ratio. You can solve this by resizing the window manually. For example, a 16:9 user can run the game in windowed mode via wmctrl -r Overwatch -e 0,180,140,1792,1008
