@@ -83,7 +83,9 @@ The following games have shown good results with DXVK (Not all games run flawles
 * Final Fantasy XIV
 * Flame in the Flood
 * GTA V
+* Hearthstone: Heroes of Warcraft
 * Hellblade: Senua's Sacrifice
+* Heroes of the Storm
 * Homefront the Revolution
 * Just Cause 3
 * Kingdom Come: Deliverance
