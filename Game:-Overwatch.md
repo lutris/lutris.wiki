@@ -13,8 +13,8 @@ Works with NVidia/AMD, Intel won't work.
 
 ### AMD
 The options right now are: 
-1) Wine 3.3-pba with MESA_GL_VERSION_OVERRIDE=4.0COMPAT. Anything over 3.3 can't be used until the pink bug in mesa gets fixed (for which I can't find a bug report so idk 
-2) Latest wine with DXVK, but only with llvm 5.x.x because with 6 Overwatch hangs
+1) Wine 3.3-pba with MESA_GL_VERSION_OVERRIDE=4.0COMPAT. Anything over 3.3 can't be used until the pink bug in mesa gets fixed (for which I can't find a bug report so idk - someone find it and edit this page)
+2) Latest wine with DXVK, but only with llvm 5.x.x because with 6 Overwatch hangs (https://github.com/doitsujin/dxvk/issues/252)
 
 
 
