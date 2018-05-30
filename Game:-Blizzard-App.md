@@ -32,6 +32,9 @@ These dependencies you usually get from other software you install, but it could
 ## Issues with Blizzard App
 Even though Blizzard App works perfectly for installing and launching games when you have the above dependencies installed. There are some things to note.
 
+### Spinning Icon, no login buttons
+Go to options for Blizzard App - disable hardware acceleration.
+
 ### Various .exe errors
 The following .exes will throw errors:
 * SystemSurvey.exe
