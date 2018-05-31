@@ -4,7 +4,7 @@ Blizzard App is the game launcher for Blizzard. It works with DX11, and expects 
 ## Dependencies for Blizzard App
 
 ### Wine dependencies that fix some errors:
-Install Wine-Staging. This will pull in dependencies that will make games run. See: https://wiki.winehq.org/Download for your Distro
+Install Wine-Staging, see: [Wine:-Install-Wine-Staging](https://github.com/lutris/lutris/wiki/Wine:-Install-Wine-Staging)
 
 ### System dependencies for fixing font rendering errors:
 This is needed for Blizzard App social chat. And also to stop a spinning Blizzard icon
