@@ -7,7 +7,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 ## Requirements:
 
 * Wine 3.5 or higher
-* [Wine dependencies](https://www.gloriouseggroll.tv/how-to-get-out-of-wine-dependency-hell/)
+* [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine:-Install-Wine-Staging) - Installing latest [Wine-Staging](https://github.com/lutris/lutris/wiki/Wine:-Install-Wine-Staging) into your system to pull in dependencies is recommended.
 * [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
 
 ## Installing Vulkan:
