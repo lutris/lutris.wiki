@@ -47,99 +47,43 @@ No problem! Simply add the release number e.g. `0.53` into the text field as sho
 ## DXVK Compatibility list
 
 The following games have shown good results with DXVK (Not all games run flawlessly)
-* ABZU
-* Anno 2070
-* ArcheAge
-* ArmA 3
-* ARK: Survival Evolved
-* Assassin's Creed III
-* Assassin's Creed IV: Black Flag
-* Assassin's Creed Rogue
-* Assassin's Creed Unity
-* Assetto Corsa
-* Batman Arkham Knight
-* Batman: The Telltale Series
-* Battlefield 1
-* Battlefield 3
-* Battlefield 4
-* Battlefield Bad Company 2
-* BeamNG.drive
-* Bioshock Infinite
-* Carmageddon Max Damage
-* Crysis 2
-* Crysis 3
-* Dark Souls 3
-* Dark Souls Remastered
-* Dead Rising 4
-* Deep Rock Galactic
-* Deus Ex: Human Revolution
-* Dirt 3
-* Dirt 4
-* Dragon Ball: Xenoverse 2
-* Elder Scrolls Online
-* ELEX
-* Elite Dangerous
-* Evolve Stage 2
-* Fallout 4
-* Far Cry 3
-* Far Cry 3: Blood Dragon
-* Far Cry 4
-* Far Cry 5
-* Far Cry Primal
-* F.E.A.R. 3
-* Final Fantasy XIV
-* Flame in the Flood
-* GTA V
-* Hearthstone: Heroes of Warcraft
-* Hellblade: Senua's Sacrifice
-* Heroes of the Storm
-* Homefront the Revolution
-* Just Cause 3
-* Kingdom Come: Deliverance
-* Mad Max
-* Mass Effect Andromeda
-* Max Payne 3
-* Metal Gear Solid V: The Phantom Pain
-* Mirror's Edge Catalyst
-* Need for Speed: Most Wanted
-* Need For Speed: Payback
-* Need For Speed: Rivals
-* NieR: Automata
-* Okami HD
-* Outlast 2
-* Overwatch
-* Path of Exile
-* PES 2018
-* Prey
-* Project Cars
-* Quake Champions
-* Quantum Break
-* Red Faction: Armageddon
-* Red Faction: Guerilla
-* Rise of the Tomb Raider
-* Saints Row 4
-* Seven Days Long Gone
-* Session
-* Skyrim: Special Edition
-* Sleeping Dogs Definitive Edition
-* Sniper Elite: Nazi Zombie Army 2
-* Snow
-* Sonic Forces
-* Sword Art Online: Fatal Bullet
-* Tekken 7
-* The Crew
-* The Evil Within
-* The Evil Within 2
-* The Solus Project
-* The Witcher 3
-* Tomb Raider
-* TT Isle Of Man
-* Unigine Valley Benchmark
-* Warframe
-* Warhammer End Times: Vermintide
-* Watch_Dogs
-* What Remains of Edith Finch
-* World of Warcraft 
-* Wreckfest
-* Ys VIII: Lacrimosa of Dana
 
+| A-E                             | F-P                                  | Q-X                                  |
+| ------------------------------- |--------------------------------------|--------------------------------------|
+| ABZU                            | Just Cause 3                         | Quake Champions                      |
+| Anno 2070                       | Kingdom Come: Deliverance            | Quantum Break                        |
+| ArcheAge                        | Mad Max                              | Red Faction: Armageddon              |
+| Arma 3                          | Mass Effect Andromeda                | Red Faction: Guerilla                |
+| ARK: Survival                   | Max Payne 3                          | Rise of the Tomb Raider              |
+| Assassin's Creed III            | Metal Gear Solid V: Ground Zeroes    | Saints Row 4                         |
+| Assassin's Creed IV: Black Flag | Metal Gear Solid V: The Phantom Pain | Seven Days Long Gone                 |
+| Assassin's Creed Rogue          | Mirror's Edge Catalyst               | Session                              |
+| Assassin's Creed Unity          | NBA 2K15                             | Skyrim: Special Edition              |
+| Assetto Corsa                   | Need for Speed: Most Wanted          | Sleeping Dogs Definitive Edition     |
+| Batman Arkham Knight            | Need For Speed: Payback              | Sniper Elite: Nazi Zombie Army 2     |
+| Batman: The Telltale Series     | Need For Speed: Rivals               | Snow                                 |
+| Battlefield 1                   | NieR: Automata                       | Sonic Forces                         |
+| Battlefield 3                   | Okami HD                             | Sword Art Online: Fatal Bullet       |
+| Battlefield 4                   | Outlast 2                            | Tekken 7                             |
+| Battlefield Bad Company 2       | Overwatch                            | The Crew                             |
+| BeamNG.drive                    | Path of Exile                        | The Evil Within                      |
+| BioShock Infinite               | Pro Evolution Soccer 2018            | The Evil Within 2                    |
+| BioShock Remastered             | Prey                                 | The Solus Project                    |
+| BioShock 2 Remastered           | Project Cars                         | The Witcher 3                        |
+| Carmageddon Max Damage          | Fallout 4                            | Tomb Raider                          |
+| Contra 2028                     | Far Cry 3                            | TT Isle Of Man                       |
+| Crysis 2                        | Far Cry 3: Blood Dragon              | Warframe                             |
+| Crysis 3                        | Far Cry 4                            | Warhammer End Times: Vermintide      |
+| Dark Souls 3                    | Far Cry 5                            | Watch_Dogs                           |
+| Dark Souls Remastered           | Far Cry Primal                       | What Remains of Edith Finch          |
+| Dead Rising 4                   | F.E.A.R. 3                           | World of Warcraft                    |
+| Deep Rock Galactic              | Final Fantasy XIV                    | World of Tanks                       |
+| Deus Ex: Human Revolution       | Flame in the Flood                   | World of Warships                    |
+| Dirt 3                          | Grand Theft Auto V                   | Wreckfest                            |
+| Dirt 4                          | Hearthstone: Heroes of Warcraft      | Ys VIII: Lacrimosa of Dana           |
+| Dragon Ball: Xenoverse 2        | Hellblade: Senua's Sacrifice         |                                      |
+| EARTH DEFENSE FORCE 4.1         | Heroes of the Storm                  |                                      |
+| Elder Scrolls Online            | Homefront the Revolution             |                                      |
+| ELEX                            |                                      |                                      |
+| Elite Dangerous                 |                                      |                                      |
+| Evolve Stage 2                  |                                      |                                      |
