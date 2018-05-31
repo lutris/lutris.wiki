@@ -7,5 +7,19 @@ Wine is the base system to run Windows games. Some games require specific .dlls 
 1. Install Wine-Staging. See https://wiki.winehq.org/Download for your distribution.
 2. Use the [Lutis-runtime](https://github.com/lutris/lutris/wiki/Lutris-Runtime). If you don't have Wine installed in your system, Lutris will default to using a "runtime". The Runtime is a Lutris wine + a collection of .dlls that are made available to your game. It is based on the "Steam" Runtime. Plenty of games will run with only this. However, if it doesn't, see (1).
 
+### Installing on Ubuntu 18.04
+Currently no repo exists for Ubuntu 18.04 so to workaround that do the following:
+
+    sudo dpkg --add-architecture i386
+    wget -nc https://dl.winehq.org/wine-builds/Release.key
+    sudo apt-key add Release.key
+    sudo add-apt-repository https://dl.winehq.org/wine-builds/ubuntu/
+Replace `bionic` with `artful` in its `/etc/apt/sources.list` entry.
+
+It should look something like this: `deb http://dl.winehq.org/wine-builds/ubuntu/ artful main`
+
+    sudo apt update
+    sudo apt install --install-recommends winehq-staging
+
 ### Extra dependencies
 If your game still crashes. Enable logging output for the game. Wine will throw errors telling you what is still missing in your system (or Lutris runtime). Locate the appropriate package in your distrobution repositories and install it.
