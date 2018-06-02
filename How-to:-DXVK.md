@@ -86,5 +86,4 @@ The following games have shown good results with DXVK (Not all games run flawles
 | EARTH DEFENSE FORCE 4.1         | Prey                                 |                                      |
 | Elder Scrolls Online            | Project Cars                         |                                      |
 | ELEX                            |                                      |                                      |
-| Elite Dangerous                 |                                      |                                      |
 | Evolve Stage 2                  |                                      |                                      |
