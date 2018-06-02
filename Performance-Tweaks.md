@@ -13,6 +13,10 @@ DX11 translated into Vulkan, see [How to: DXKV](https://github.com/lutris/lutris
 
 ## NVidia GPU
 For NVidia users. Environment variables can be set per game in Configure > System Options > Environment variabables. 
+
+### Driver
+Latest driver for NVidia helps. Right now 396.24.02 (Vulkan Beta).
+
 ### __GL_THREADED_OPTIMIZATION
 Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
 ### __GL_SHADER_CACHE
