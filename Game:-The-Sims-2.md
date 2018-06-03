@@ -1,4 +1,4 @@
-# The Sims 2
+# The Sims 2 on Linux (Wine)
 The ability to run the game is achieved by applying the patch from [wine bug report #8051](https://bugs.winehq.org/show_bug.cgi?id=8051#c161) applied to wine-3.7-staging that changes vertex shader constants to 1024, which is required by The Sims 2. This allows it to successfully launch and run quite well.
 
 ## Wine dependencies needed for Origin installation:
