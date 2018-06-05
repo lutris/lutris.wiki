@@ -14,17 +14,25 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 #### Arch (Antegros/Manjaro):
 
-Please refer to the [Arch wiki](https://wiki.archlinux.org/index.php/Vulkan#Installation) on how to install Vulkan.
+- AMD:
 
-#### Ubuntu:
+      sudo pacman -S vulkan-radeon lib32-vulkan-radeon
 
 - Nvidia:
 
-      sudo apt install libvulkan1 libvulkan1:i386 
+      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
+
+
+#### Ubuntu:
+
 
 - AMD:
 
       sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+
+- Nvidia:
+
+      sudo apt install libvulkan1 libvulkan1:i386 
 
 ## Using locally compiled DXVK
 
@@ -51,39 +59,40 @@ The following games have shown good results with DXVK (Not all games run flawles
 | A-E                             | F-P                                  | Q-X                                  |
 | ------------------------------- |--------------------------------------|--------------------------------------|
 | ABZU                            | Fallout 4                            | Quake Champions                      |
-| Anno 2070                       | Far Cry 3                            | Quantum Break                        |
-| ArcheAge                        | Far Cry 3: Blood Dragon              | Red Faction: Armageddon              |
-| Arma 3                          | Far Cry 4                            | Red Faction: Guerilla                |
-| ARK: Survival                   | Far Cry 5                            | Rise of the Tomb Raider              |
-| Assassin's Creed III            | Far Cry Primal                       | Saints Row 4                         |
-| Assassin's Creed IV: Black Flag | F.E.A.R. 3                           | Seven Days Long Gone                 |
-| Assassin's Creed Rogue          | Final Fantasy XIV                    | Session                              |
-| Assassin's Creed Unity          | Flame in the Flood                   | Skyrim: Special Edition              |
-| Assetto Corsa                   | Grand Theft Auto V                   | Sleeping Dogs Definitive Edition     |
-| Batman Arkham Knight            | Hearthstone: Heroes of Warcraft      | Sniper Elite: Nazi Zombie Army 2     |
-| Batman: The Telltale Series     | Hellblade: Senua's Sacrifice         | Snow                                 |
-| Battlefield 1                   | Heroes of the Storm                  | Sonic Forces                         |
-| Battlefield 3                   | Homefront the Revolution             | Sword Art Online: Fatal Bullet       |
-| Battlefield 4                   | Just Cause 3                         | Tekken 7                             |
-| Battlefield Bad Company 2       | Kingdom Come: Deliverance            | The Crew                             |
-| BeamNG.drive                    | Mad Max                              | The Evil Within                      |
-| BioShock Infinite               | Mass Effect Andromeda                | The Evil Within 2                    |
-| BioShock Remastered             | Max Payne 3                          | The Solus Project                    |
-| BioShock 2 Remastered           | Metal Gear Solid V: Ground Zeroes    | The Witcher 3                        |
-| Carmageddon Max Damage          | Metal Gear Solid V: The Phantom Pain | Tomb Raider                          |
-| Contra 2028                     | Mirror's Edge Catalyst               | TT Isle Of Man                       |
-| Crysis 2                        | NBA 2K15                             | Warframe                             |
-| Crysis 3                        | Need for Speed: Most Wanted          | Warhammer End Times: Vermintide      |
-| Dark Souls II: SotFS            | Need For Speed: Payback              | Watch_Dogs                           |
-| Dark Souls III                  | Need For Speed: Rivals               | What Remains of Edith Finch          |
-| Dark Souls Remastered           | Need For Speed: The Run              | World of Warcraft                    |
-| Dead Rising 4                   | NieR: Automata                       | World of Tanks                       |
-| Deep Rock Galactic              | Okami HD                             | World of Warships                    |
-| Deus Ex: Human Revolution       | Outlast 2                            | Wreckfest                            |
-| Dirt 3                          | Overwatch                            | Ys VIII: Lacrimosa of Dana           |
-| Dirt 4                          | Path of Exile                        |                                      |
-| Dragon Ball: Xenoverse 2        | Pro Evolution Soccer 2018            |                                      |
-| EARTH DEFENSE FORCE 4.1         | Prey                                 |                                      |
-| Elder Scrolls Online            | Project Cars                         |                                      |
+| Agony                           | Far Cry 3                            | Quantum Break                        |
+| Anno 2070                       | Far Cry 3: Blood Dragon              | Raft                                 |
+| ArcheAge                        | Far Cry 4                            | Red Faction: Armageddon              |
+| Arma 3                          | Far Cry 5                            | Red Faction: Guerilla                |
+| ARK: Survival                   | Far Cry Primal                       | Rise of the Tomb Raider              |
+| Assassin's Creed III            | F.E.A.R. 3                           | Saints Row IV                        |
+| Assassin's Creed IV: Black Flag | Final Fantasy XIV                    | Seven Days Long Gone                 |
+| Assassin's Creed Rogue          | Flame in the Flood                   | Session                              |
+| Assassin's Creed Unity          | Grand Theft Auto V                   | Skyrim: Special Edition              |
+| Assetto Corsa                   | Hearthstone: Heroes of Warcraft      | Sleeping Dogs Definitive Edition     |
+| Batman Arkham Knight            | Hellblade: Senua's Sacrifice         | Sniper Elite: Nazi Zombie Army 2     |
+| Batman: The Telltale Series     | Heroes of the Storm                  | Snow                                 |
+| Battlefield 1                   | Homefront the Revolution             | Sonic Forces                         |
+| Battlefield 3                   | Just Cause 3                         | Sword Art Online: Fatal Bullet       |
+| Battlefield 4                   | Kingdom Come: Deliverance            | Tekken                               |
+| Battlefield Bad Company 2       | Mad Max                              | The Crew                             |
+| BeamNG.drive                    | Mass Effect Andromeda                | The Evil Within                      |
+| BioShock Infinite               | Max Payne 3                          | The Evil Within 2                    |
+| BioShock Remastered             | Metal Gear Solid V: Ground Zeroes    | The Solus Project                    |
+| BioShock 2 Remastered           | Metal Gear Solid V: The Phantom Pain | The Witcher                          |
+| Carmageddon Max Damage          | Mirror's Edge Catalyst               | Tomb Raider                          |
+| Contra 2028                     | NBA 2K15                             | TT Isle Of Man                       |
+| Crysis 2                        | Need for Speed: Most Wanted          | Vampyr                               |
+| Crysis 3                        | Need For Speed: Payback              | Warframe                             |
+| Dark Souls II: SotFS            | Need For Speed: Rivals               | Warhammer End Times: Vermintide      |
+| Dark Souls III                  | Need For Speed: The Run              | Watch_Dogs                           |
+| Dark Souls Remastered           | NieR: Automata                       | What Remains of Edith Finch          |
+| Dead Rising 4                   | Okami HD                             | World of Warcraft                    |
+| Deep Rock Galactic              | Outlast 2                            | World of Tanks                       |
+| Deus Ex: Human Revolution       | Overwatch                            | World of Warships                    |
+| Dirt 3                          | Path of Exile                        | Wreckfest                            |
+| Dirt 4                          | Pro Evolution Soccer 2018            | Ys VIII: Lacrimosa of Dana           |
+| Dragon Ball: Xenoverse 2        | Prey                                 |                                      |
+| EARTH DEFENSE FORCE 4.1         | Project Cars                         |                                      |
+| Elder Scrolls Online            |                                      |                                      |
 | ELEX                            |                                      |                                      |
 | Evolve Stage 2                  |                                      |                                      |
