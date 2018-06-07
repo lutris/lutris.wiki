@@ -46,7 +46,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - Don't feel like compiling DXVK yourself and want to stick to official releases instead?
 - Don't like waiting for Lutris to update to a new DXVK release?
 
-No problem! Simply add the release number e.g. `0.53` into the text field as shown above and Lutris will download the dlls for you!
+No problem! Simply add the release number e.g. `0.54` into the text field as shown above and Lutris will download the dlls for you!
 
 ## DXVK YouTube Playlist
 
