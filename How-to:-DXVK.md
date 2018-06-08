@@ -39,7 +39,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
 2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > DXVK version: `foldername`
 
-![](https://i.imgur.com/AcwbivL.png)
+![](https://i.imgur.com/1ZlroXv.png)
 
 ## Manually updating DXVK
 
@@ -47,6 +47,8 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - Don't like waiting for Lutris to update to a new DXVK release?
 
 No problem! Simply add the release number e.g. `0.54` into the text field as shown above and Lutris will download the dlls for you!
+
+![Manually update DXVK.](https://i.imgur.com/NGxZ82E.gif)
 
 ## DXVK YouTube Playlist
 
