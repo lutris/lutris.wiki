@@ -2,7 +2,7 @@
 Works fully under Linux now, with a performance hit from translating DX11 into OpenGL or Vulkan (with DXVK).
 
 ## Wine
-Use Wine 3.5 or higher. Use "ge-3.6" for PBA. DXVK works fully starting with v0.53.
+Use Wine 3.5 or higher. Use "pba-3.9-firerat" for PBA. DXVK works fully starting with v0.53.
 
 ## GPU
 Works with NVidia/AMD, Intel won't work.
