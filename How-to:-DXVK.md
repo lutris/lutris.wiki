@@ -34,14 +34,14 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
       sudo apt install libvulkan1 libvulkan1:i386 
 
-## Using locally compiled DXVK
+## Using Locally Compiled DXVK
 
 1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
 2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > DXVK version: `foldername`
 
 ![](https://i.imgur.com/1ZlroXv.png)
 
-## Manually updating DXVK
+## Manually Updating DXVK
 
 - Don't feel like compiling DXVK yourself and want to stick to official releases instead?
 - Don't like waiting for Lutris to update to a new DXVK release?
@@ -54,47 +54,66 @@ No problem! Simply add the release number e.g. `0.54` into the text field as sho
 
 - https://www.youtube.com/playlist?list=PLghCwIBikt5hqXHHlKKkA_bertuvcwjgl
 
-## DXVK Compatibility list
+## DXVK Compatibility List
 
-The following games have shown good results with DXVK (Not all games run flawlessly)
+- https://github.com/doitsujin/dxvk/wiki/Game-compatibility
 
-| A-E                             | F-P                                  | Q-X                                  |
-| ------------------------------- |--------------------------------------|--------------------------------------|
-| ABZU                            | Fallout 4                            | Quake Champions                      |
-| Agony                           | Far Cry 3                            | Quantum Break                        |
-| Anno 2070                       | Far Cry 3: Blood Dragon              | Raft                                 |
-| ArcheAge                        | Far Cry 4                            | Red Faction: Armageddon              |
-| Arma 3                          | Far Cry 5                            | Red Faction: Guerilla                |
-| ARK: Survival                   | Far Cry Primal                       | Rise of the Tomb Raider              |
-| Assassin's Creed III            | F.E.A.R. 3                           | Saints Row IV                        |
-| Assassin's Creed IV: Black Flag | Final Fantasy XIV                    | Seven Days Long Gone                 |
-| Assassin's Creed Rogue          | Flame in the Flood                   | Session                              |
-| Assassin's Creed Unity          | Grand Theft Auto V                   | Skyrim: Special Edition              |
-| Assetto Corsa                   | Hearthstone: Heroes of Warcraft      | Sleeping Dogs Definitive Edition     |
-| Batman Arkham Knight            | Hellblade: Senua's Sacrifice         | Sniper Elite: Nazi Zombie Army 2     |
-| Batman: The Telltale Series     | Heroes of the Storm                  | Snow                                 |
-| Battlefield 1                   | Homefront the Revolution             | Sonic Forces                         |
-| Battlefield 3                   | Just Cause 3                         | Sword Art Online: Fatal Bullet       |
-| Battlefield 4                   | Kingdom Come: Deliverance            | Tekken                               |
-| Battlefield Bad Company 2       | Mad Max                              | The Crew                             |
-| BeamNG.drive                    | Mass Effect Andromeda                | The Evil Within                      |
-| BioShock Infinite               | Max Payne 3                          | The Evil Within 2                    |
-| BioShock Remastered             | Metal Gear Solid V: Ground Zeroes    | The Solus Project                    |
-| BioShock 2 Remastered           | Metal Gear Solid V: The Phantom Pain | The Witcher                          |
-| Carmageddon Max Damage          | Mirror's Edge Catalyst               | Tomb Raider                          |
-| Contra 2028                     | NBA 2K15                             | TT Isle Of Man                       |
-| Crysis 2                        | Need for Speed: Most Wanted          | Vampyr                               |
-| Crysis 3                        | Need For Speed: Payback              | Warframe                             |
-| Dark Souls II: SotFS            | Need For Speed: Rivals               | Warhammer End Times: Vermintide      |
-| Dark Souls III                  | Need For Speed: The Run              | Watch_Dogs                           |
-| Dark Souls Remastered           | NieR: Automata                       | What Remains of Edith Finch          |
-| Dead Rising 4                   | Okami HD                             | World of Warcraft                    |
-| Deep Rock Galactic              | Outlast 2                            | World of Tanks                       |
-| Deus Ex: Human Revolution       | Overwatch                            | World of Warships                    |
-| Dirt 3                          | Path of Exile                        | Wreckfest                            |
-| Dirt 4                          | Pro Evolution Soccer 2018            | Ys VIII: Lacrimosa of Dana           |
-| Dragon Ball: Xenoverse 2        | Prey                                 |                                      |
-| EARTH DEFENSE FORCE 4.1         | Project Cars                         |                                      |
-| Elder Scrolls Online            |                                      |                                      |
-| ELEX                            |                                      |                                      |
-| Evolve Stage 2                  |                                      |                                      |
+## Available DXVK Lutris Installers
+
+| Game                                                                                                                |
+| --------------------------------------------------------------------------------------------------------------------|
+| [Ancestors Legacy](https://lutris.net/games/ancestors-legacy/)                                                      |
+| [ArcheAge](https://lutris.net/games/archeage/)                                                                      |
+| [Assetto Corsa](https://lutris.net/games/assetto-corsa/)                                                            |
+| [Battlefield 1](https://lutris.net/games/battlefield-1/)                                                            |
+| [Battlefield 3](https://lutris.net/games/battlefield-3/)                                                            |
+| [Battlefield 4](https://lutris.net/games/battlefield-4/)                                                            |
+| [Contra 2028](https://lutris.net/games/contra-2028/)                                                                |
+| [Dark Souls II: Scholar of the First Sin](https://lutris.net/games/dark-souls-ii-scholar-of-the-first-sin/)         |
+| [Dark Souls III](https://lutris.net/games/dark-souls-iii/)                                                          |
+| [Dark Souls Remastered](https://lutris.net/games/dark-souls-remastered/)                                            |
+| [Deep Rock Galactic](https://lutris.net/games/deep-rock-galactic/)                                                  |
+| [Deus Ex: Human Revolution - Director's Cut](https://lutris.net/games/deus-ex-human-revolution-directors-cut/)      |
+| [Diablo III](https://lutris.net/games/diablo-iii/)                                                                  |
+| [Dirt 3 Complete Edition](https://lutris.net/games/dirt-3-complete-edition/)                                        |
+| [Dirt 4](https://lutris.net/games/dirt-4/)                                                                          |
+| [Dishonored 2](https://lutris.net/games/dishonored-2/)                                                              |
+| [EARTH DEFENSE FORCE 4.1](https://lutris.net/games/earth-defense-force-41-the-shadow-of-new-despair/)               |
+| [ELEX](https://lutris.net/games/elex/)                                                                              |
+| [Fallout 4](https://lutris.net/games/fallout-4/)                                                                    |
+| [Far Cry 3](https://lutris.net/games/far-cry-3/)                                                                    |
+| [Far Cry 3: Blood Dragon](https://lutris.net/games/far-cry-3-blood-dragon/)                                         |
+| [Far Cry 4](https://lutris.net/games/far-cry-4/)                                                                    |
+| [Far Cry Primal](https://lutris.net/games/far-cry-primal/)                                                          |
+| [Grand Theft Auto V](https://lutris.net/games/grand-theft-auto-v/)                                                  |
+| [Hearthstone: Heroes of Warcraft](https://lutris.net/games/hearthstone-heroes-of-warcraft/)                         |
+| [Hellblade: Senua's Sacrifice](https://lutris.net/games/hellblade-senuas-sacrifice/)                                |
+| [Heroes of the Storm](https://lutris.net/games/heroes-of-the-storm/)                                                |
+| [Just Cause 3](https://lutris.net/games/just-cause-3/)                                                              |
+| [Kingdom Come: Deliverance](https://lutris.net/games/kingdom-come-deliverance/)                                     |
+| [Mass Effect Andromeda](https://lutris.net/games/mass-effect-andromeda/)                                            |
+| [Max Payne 3](https://lutris.net/games/max-payne-3/)                                                                |
+| [Metal Gear Solid V: The Phantom Pain](https://lutris.net/games/metal-gear-solid-v-the-phantom-pain/)               |
+| [Mirror's Edge Catalyst](https://lutris.net/games/mirrors-edge-catalyst/)                                           |
+| [NBA 2K15](https://lutris.net/games/nba-2k15/)                                                                      |
+| [Need For Speed: Payback](https://lutris.net/games/need-for-speed-payback/)                                         |
+| [NieR: Automata](https://lutris.net/games/nierautomata/)                                                            |
+| [Overwatch](https://lutris.net/games/overwatch/)                                                                    |
+| [Path of Exile](https://lutris.net/games/path-of-exile/)                                                            |
+| [Prey](https://lutris.net/games/prey-2017/)                                                                         |
+| [Project Cars](https://lutris.net/games/project-cars/)                                                              |
+| [Quake Champions](https://lutris.net/games/quake-champions/)                                                        |
+| [Quantum Break](https://lutris.net/games/quantum-break/)                                                            |
+| [Realm Royale](https://lutris.net/games/realm-royale/)                                                              |
+| [Session Demo v002](https://lutris.net/games/session/)                                                              |
+| [Skyrim: Special Edition](https://lutris.net/games/the-elder-scrolls-v-skyrim-special-edition/)                     |
+| [Sleeping Dogs Definitive Edition](https://lutris.net/games/sleeping-dogs-definitive-edition/)                      |
+| [Snow](https://lutris.net/games/snow/)                                                                              |
+| [Totally Accurate Battlegrounds](https://lutris.net/games/totally-accurate-battlegrounds/)                          |
+| [The Solus Project](https://lutris.net/games/the-solus-project/)                                                    |
+| [The Witcher 3](https://lutris.net/games/the-witcher-3-wild-hunt/)                                                  |
+| [Titanfall 2](https://lutris.net/games/titanfall-2/)                                                                |
+| [Vampyr](https://lutris.net/games/vampyr/)                                                                          |
+| [World of Warcraft](https://lutris.net/games/world-of-warcraft/)                                                    |
+| [World of Tanks](https://lutris.net/games/world-of-tanks/)                                                          |
+| [World of Warships](https://lutris.net/games/world-of-warships/)                                                    |
