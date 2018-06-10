@@ -15,7 +15,7 @@ DX11 translated into Vulkan, see [How to: DXKV](https://github.com/lutris/lutris
 For NVidia users. Environment variables can be set per game in Configure > System Options > Environment variabables. 
 
 ### Driver
-Latest driver for NVidia helps. Right now 396.24.02 (Vulkan Beta).
+Latest driver for NVidia helps. Right now 396.24.02 (Vulkan Beta). Though latest driver could freeze if you get too much fps, and you have flipping enabled without vsync.
 
 ### __GL_THREADED_OPTIMIZATION
 Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
