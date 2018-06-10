@@ -16,7 +16,8 @@ Currently no repo exists for Ubuntu 18.04 so to workaround that do the following
     sudo add-apt-repository https://dl.winehq.org/wine-builds/ubuntu/
     sudo nano /etc/apt/sources.list
 
-Replace `bionic` with `artful` in the `/etc/apt/sources.list` entry: `deb http://dl.winehq.org/wine-builds/ubuntu/ artful main`
+Replace `bionic` with `artful` in the `/etc/apt/sources.list` entry: 
+`deb http://dl.winehq.org/wine-builds/ubuntu/ artful main`
 
     sudo apt update
     sudo apt install --install-recommends winehq-staging
