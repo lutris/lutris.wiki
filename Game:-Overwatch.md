@@ -10,6 +10,7 @@ Works with NVidia/AMD, Intel won't work.
 
 ### Nvidia
 * Requires Vulkan 32/64 bit installed for DXVK. Newest Nvidia drivers 396.24.02 (vulkan beta).
+* You might need to disable flipping for Overwatch to not freeze. See nvidia-settings. (framelimit can work aswell)
 
 ### AMD
 The options right now are: 
