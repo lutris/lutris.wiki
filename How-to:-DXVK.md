@@ -6,7 +6,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Requirements:
 
-* Wine 3.5 or higher
+* Wine >= 3.5
 * [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine:-Install-Wine-Staging) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
 * [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
 
@@ -35,6 +35,8 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
       sudo apt install libvulkan1 libvulkan1:i386 
 
 ## Using Locally Compiled DXVK
+
+**Warning! You must use Wine >= 3.10 if using DXVK [f8650c1](https://github.com/doitsujin/dxvk/commit/f8650c1c9f6ad39fb32bfa552248c7136f7be4df) or higher.**
 
 1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
 2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > DXVK version: `foldername`
