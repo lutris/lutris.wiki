@@ -5,8 +5,8 @@ The ability to run the game is achieved by applying the patch from [wine bug rep
 For Origin app and The Sims 2 to properly install and work on your system, it is required to get these necessary libraries from the following list.
 
 ### System dependencies required for Origin installation:
-* Arch: lib32-gnutls lib32-libldap lib32-libgpg-error lib32-libxml2 lib32-alsa-plugins lib32-sdl2 lib32-freetype2
-* Ubuntu: libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386
+* Arch: lib32-gnutls lib32-libldap lib32-libgpg-error lib32-libxml2 lib32-alsa-plugins lib32-sdl2 lib32-freetype2 lib32-dbus
+* Ubuntu: libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386
 
 ## Origin In-Game problems
 In some cases, The Sims 2 may not be able to start due to Orign In-Game not working properly in Wine. To disable it, you need to open Origin>Application Settings in the top menu, then open Origin In-Game tab and uncheck "Enable Origin In-Game". This should fix the problem and allow The Sims 2 to start.
