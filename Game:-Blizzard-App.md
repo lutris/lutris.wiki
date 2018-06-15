@@ -8,7 +8,7 @@ Install Wine-Staging, see: [Wine:-Install-Wine-Staging](https://github.com/lutri
 
 ### System dependencies for fixing font rendering errors:
 This is needed for Blizzard App social chat. And also to stop a spinning Blizzard icon
-* Arch: ttf-ms-fonts
+* Arch: ttf-ms-fonts (AUR)
 * Ubuntu / Debian: ttf-mscorefonts-installer
 * Solus: sudo eopkg bi --ignore-safety https://raw.githubusercontent.com/solus-project/3rd-party/master/desktop/font/mscorefonts/pspec.xml (You must enter "Yes" when asked.) / sudo eopkg it mscorefonts*.eopkg;sudo rm mscorefonts*.eopkg
 * Fedora / OpenSuse: First, you need to install some dependencies : curl cabextract xorg-x11-font-utils fontconfig / And now : rpm -i https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
