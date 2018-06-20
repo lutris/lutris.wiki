@@ -27,6 +27,7 @@ These dependencies you usually get from other software you install, but it could
 * Fedora: libsqlite (Or libsqlite.so.0)
 * Gentoo: sqlite
 * Arch Linux: lib32-sqlite (Need the multilib repo activated in /etc/pacman.conf)
+* Solus: sqlite3 sqlite3-32bit
 * Other distros: Something like that (your debug will complain)
 
 ## Issues with Blizzard App
@@ -53,4 +54,5 @@ See: https://us.battle.net/support/en/article/32248
 ## 32-bit Nvidia
 When you install the nvidia-driver package, it might not necessarily install the 32-bit libraries, which is a problem because Battle.net is a 32-bit app. 
 * Ubuntu/Debian: libgl1-nvidia-glvnd-glx:i386 nvidia-vulkan-common 
+* Solus: nvidia-glx-driver-32bit
 * Other Distros: Ask around
