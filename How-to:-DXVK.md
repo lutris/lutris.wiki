@@ -34,9 +34,9 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
       sudo apt install libvulkan1 libvulkan1:i386 
 
-## Using Locally Compiled DXVK
+## Using Locally Compiled DXVK and Nightly Builds
 
-**Warning! You must use Wine >= 3.10 if you're compiling the latest DXVK.**
+**Warning! You must use Wine >= 3.10 if using latest DXVK.**
 
 1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
 2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > DXVK version: `foldername`
@@ -46,11 +46,13 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 ## Manually Updating DXVK
 
 - Don't feel like compiling DXVK yourself and want to stick to official releases instead?
-- Don't like waiting for Lutris to update to a new DXVK release?
+- Does Lutris not have the release version you want to use?
 
-No problem! Simply add the release number e.g. `0.54` into the text field as shown above and Lutris will download the dlls for you!
+No problem! Simply add the release number, e.g. `0.60`, into the text field and Lutris will download the dlls for you!
 
-![Manually update DXVK.](https://i.imgur.com/NGxZ82E.gif)
+**Note: If using `0.60` it is required to use the latest available GPU drivers along with Wine >= 3.10.*
+
+![Manually update DXVK.](https://i.imgur.com/St2v8xs.gif)
 
 ## DXVK Extras
 
