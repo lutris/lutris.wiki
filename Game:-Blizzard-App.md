@@ -52,7 +52,4 @@ For the Battle.net Client to work, you need the 32-bit version of WINE because t
 See: https://us.battle.net/support/en/article/32248
 
 ## 32-bit Nvidia
-When you install the nvidia-driver package, it might not necessarily install the 32-bit libraries, which is a problem because Battle.net is a 32-bit app. 
-* Ubuntu/Debian: libgl1-nvidia-glvnd-glx:i386 nvidia-vulkan-common 
-* Solus: nvidia-glx-driver-32bit
-* Other Distros: Ask around
+When you install the nvidia-driver package, it might not necessarily install the 32-bit libraries, which is a problem because Battle.net is a 32-bit app. Check your distro documentation for the correct packages.
