@@ -16,7 +16,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 - AMD:
 
-      sudo pacman -S vulkan-radeon lib32-vulkan-radeon
+      sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-vulkan-icd-loader
 
 - Nvidia:
 
