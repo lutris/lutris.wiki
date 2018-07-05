@@ -48,11 +48,15 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - Don't feel like compiling DXVK yourself and want to stick to official releases instead?
 - Does Lutris not have the release version you want to use?
 
-No problem! Simply add the release number, e.g. `0.60`, into the text field and Lutris will download the dlls for you!
-
-**Note: If using `0.60` it is required to use the latest available GPU drivers along with Wine >= 3.10.*
+No problem! Simply add the release number, e.g. `0.60`, into the text field and Lutris will download the dlls for you
 
 ![Manually update DXVK.](https://i.imgur.com/St2v8xs.gif)
+
+**Minimum requirements for DXVK 0.60+:**
+
+- Nvidia 396.24.02
+- Mesa 18.1.2
+- Wine >= 3.10
 
 ## DXVK Extras
 
