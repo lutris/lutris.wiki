@@ -1,0 +1,9 @@
+# Wine
+For running Windows games on Linux, you need [Wine](https://www.winehq.org/). Most of the time, you want to use the most recent version of wine-staging, this should be the "best" wine for your game. In specific cases you might need to run a older/patched version of wine(staging) for a game. These older/patched wine versions is exactly what Lutris can provide for you. Installer scripts for certain games can make sure you get that older/patched wine version for that specific game. You can manage these Wine versions installed in your system, by right clicking "Wine" and select "Manage Versions"
+
+## Wine dependencies
+Wine is the base system to run Windows games. Some games require specific .dlls to be implemented in Wine. Since Wine is a re-implementation of the Windows API, the Wine implementation has its own dependencies. 
+
+To avoid running into issue it is recommended to install Wine using your package manager. See [WineHQ](https://wiki.winehq.org/Download) for distribution specific details.
+
+If Wine isn't installed on your system, the Lutris provided Wine build will require on the [Lutis-runtime](https://github.com/lutris/lutris/wiki/Lutris-Runtime). The runtime is a collection of 64 and 32 bit Linux libraries often required by games. It is partly based on the Steam runtime and shares the same concept. However, the runtime doesn't  provide every Wine dependency and some games won't run. If you notice issues, try installing Wine on your system. This won't prevent you from using Wine builds from Lutris, having Wine installed system-wide provide necessary dependencies for all builds.
