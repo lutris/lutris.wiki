@@ -4,6 +4,7 @@
 * Dirt 3
 * Nier: Automata
 * Life Is Strange
+* Little Witch Academia: Chamber of Time
 * Mass Effect: Andromeda
 * Ghostbusters: The Video Game <sup>1</sup> 
 * Oddworld: Stranger's Wrath HD <sup>1</sup>
