@@ -4,9 +4,9 @@ Eysnc removes wineserver overhead for synchronization objects. This can help som
 
 ## How to use Esync with Lutris.
 
-Edit `/etc/security/limits.conf` with your text editor of choice. This is necessary to avoid running into problems. Restart your session for the change to take effect.
+Edit `/etc/security/limits.conf` with your text editor of choice. This is necessary to avoid running into problems. 
 
-***Important:** Must be run with `sudo`. Change `username` to your actual username.
+***Important:** Must be run with `sudo`. Change `username` to your actual username. Restart your session for the change to take effect.
 
     username soft nofile 204800
     username hard nofile 204800
