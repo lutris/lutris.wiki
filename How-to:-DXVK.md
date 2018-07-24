@@ -54,9 +54,11 @@ No problem! Simply add the release number, e.g. `0.60`, into the text field and 
 
 **Minimum requirements for DXVK 0.60+:**
 
-- Nvidia 396.24.02
+- Nvidia 396.24.02*
 - Mesa 18.1.2
 - Wine >= 3.10
+
+**Nvidia driver 396.45 is missing a Vulkan extension because of this using anything lower than 0.63 for DXVK will not work.*
 
 ## DXVK Extras
 
