@@ -45,12 +45,12 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Manually Updating DXVK
 
-- Don't feel like compiling DXVK yourself and want to stick to official releases instead?
-- Does Lutris not have the release version you want to use?
+- Don't feel like compiling DXVK yourself and prefer to stick to official releases instead?
+- Does Lutris not provide the release version you want to use?
 
-No problem! Simply add the release number, e.g. `0.60`, into the text field and Lutris will download the dlls for you
+No problem! Simply type [the release number](https://github.com/doitsujin/dxvk/releases), e.g. `0.63`, into the text field and Lutris will download the dlls for you.
 
-![Manually update DXVK.](https://i.imgur.com/St2v8xs.gif)
+![Manually update DXVK.](https://i.imgur.com/5UIXDty.gif)
 
 **Minimum requirements for DXVK 0.60+:**
 
