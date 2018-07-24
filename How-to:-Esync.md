@@ -2,9 +2,9 @@
 
 Eysnc removes wineserver overhead for synchronization objects. This can help some games, that are CPU bound, run faster. [To learn more about Esync follow this link.](https://github.com/zfigura/wine/blob/esync/README.esync)
 
-## How to use Esync with Lutris.
+## How to use Esync with Lutris
 
-Edit `/etc/security/limits.conf` with your text editor of choice. This is necessary to avoid running into problems. 
+Edit `/etc/security/limits.conf` with your text editor of choice. Editing this file is necessary to avoid running into problems. 
 
 ***Important:** Must be run with `sudo`. Change `username` to your actual username. Restart your session for the change to take effect.
 
@@ -21,6 +21,6 @@ Add `WINEESYNC` as an environment variable under your game's System options.
 
 ![https://i.imgur.com/nRZwhrd.png](https://i.imgur.com/nRZwhrd.png)
 
-## Why doesn't Lutris provide Esync ready installers?
+## Why doesn't Lutris provide Esync installers?
 
-Esync requires the user to edit a file with root privileges, as a consequence, Lutris cannot do this for you. Lutris can, however, provide Esync ready Wine versions but that's at most what it can do.
+Esync requires the user to edit a file with root privileges, as a consequence, Lutris cannot do this for you. Lutris can, however, provide "Esync ready" Wine versions and installers but that's at most what it can do.
