@@ -1,6 +1,6 @@
 # What is Esync?
 
-Eysnc removes wineserver overhead for synchronization objects. This can help some games, that are CPU bound, run faster. [To learn more about Esync follow this link.](https://github.com/zfigura/wine/blob/esync/README.esync)
+Esync removes wineserver overhead for synchronization objects. This can help some games, that are CPU bound, run faster. [To learn more about Esync follow this link.](https://github.com/zfigura/wine/blob/esync/README.esync)
 
 ## How to use Esync with Lutris
 
