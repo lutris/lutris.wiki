@@ -7,7 +7,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 ## Requirements:
 
 * Wine >= 3.5
-* [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine:-Install-Wine-Staging) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
+* [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
 * [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
 
 ## Installing Vulkan:
@@ -58,7 +58,7 @@ No problem! Simply type [the release number](https://github.com/doitsujin/dxvk/r
 - Mesa 18.1.2
 - Wine >= 3.10
 
-**Nvidia driver 396.45 is missing a Vulkan extension because of this using anything lower than 0.63 for DXVK will not work.*
+**Nvidia driver 396.45 is missing a Vulkan extension and because of this using anything lower than 0.63 for DXVK will not work.*
 
 ## DXVK Extras
 
