@@ -33,3 +33,6 @@ To find out what sibling a cpu might have:
 ```cat /sys/devices/system/cpu/cpu*/topology/thread_siblings_list```
 
 AMD Ryzen users can use this aswell to limit the cores the game runs on to improve performance, and perhaps paying attention to which CCX the core is limited on. Some [benchmarks](https://www.reddit.com/r/Amd/comments/5z33el/ryzen_gaming_and_thread_affinity_benchmarks/), and some [explanation](https://www.anandtech.com/show/11726/retesting-amd-ryzen-threadrippers-game-mode-halving-cores-for-more-performance).
+
+## Streaming Error
+Is an issue with your WoW cache, replace it with: https://github.com/1thumbbmcc/wowcache.git
