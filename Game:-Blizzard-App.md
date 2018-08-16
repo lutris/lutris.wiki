@@ -36,6 +36,9 @@ Even though Blizzard App works perfectly for installing and launching games when
 ### Spinning Icon, no login buttons
 Go to options for Blizzard App - disable hardware acceleration.
 
+### Black screen when starting game
+Go to options for Blizzard App - disable streaming
+
 ### Issues with installing / updating / sleeping Agent:
 Delete `C:\ProgramData\Battle.net` folder (first close Blizzard App fully.)
 
