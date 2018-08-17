@@ -33,6 +33,10 @@ These dependencies you usually get from other software you install, but it could
 ## Issues with Blizzard App
 Even though Blizzard App works perfectly for installing and launching games when you have the above dependencies installed. There are some things to note.
 
+### A required DLL could not be found
+If using OpenGL: Make sure you have 32 bit drivers installed (Blizzard App is 32 bit)
+If using DXVK, and it works with OpenGL: Make sure you install Vulkan correctly, including 32 bit.
+
 ### Spinning Icon, no login buttons
 Go to options for Blizzard App - disable hardware acceleration.
 
