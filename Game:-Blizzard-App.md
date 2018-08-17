@@ -35,6 +35,7 @@ Even though Blizzard App works perfectly for installing and launching games when
 
 ### A required DLL could not be found
 If using OpenGL: Make sure you have 32 bit drivers installed (Blizzard App is 32 bit)
+
 If using DXVK, and it works with OpenGL: Make sure you install Vulkan correctly, including 32 bit.
 
 ### Spinning Icon, no login buttons
@@ -45,6 +46,7 @@ Go to options for Blizzard App - disable streaming
 
 ### Issues with installing / updating / sleeping Agent:
 Delete `C:\ProgramData\Battle.net` folder (first close Blizzard App fully.)
+
 Try newer version of wine: staging-3.13+ / esync-3.13+
 
 ### Various .exe errors
