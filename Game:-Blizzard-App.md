@@ -45,6 +45,7 @@ Go to options for Blizzard App - disable streaming
 
 ### Issues with installing / updating / sleeping Agent:
 Delete `C:\ProgramData\Battle.net` folder (first close Blizzard App fully.)
+Try newer version of wine: staging-3.13+ / esync-3.13+
 
 ### Various .exe errors
 The following .exes will throw errors:
