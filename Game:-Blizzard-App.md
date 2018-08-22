@@ -45,9 +45,9 @@ Go to options for Blizzard App - disable hardware acceleration.
 Go to options for Blizzard App - disable streaming
 
 ### Issues with installing / updating / sleeping Agent:
-First, close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Agent.exe and wineserver with: 
+First, close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
 
-`killall Agent.exe wineserver` 
+`killall Agent.exe Battle.net.exe wineserver` 
 
 Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Battle.net` and `Blizzard Entertainment`. Open Blizzard App again and wait a little bit, the error should disappear.
 
