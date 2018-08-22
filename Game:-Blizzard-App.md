@@ -45,9 +45,13 @@ Go to options for Blizzard App - disable hardware acceleration.
 Go to options for Blizzard App - disable streaming
 
 ### Issues with installing / updating / sleeping Agent:
-Delete `C:\ProgramData\Battle.net` folder (first close Blizzard App fully.)
+First, close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Agent.exe and wineserver with: 
 
-Try newer version of wine: staging-3.13+ / esync-3.13+
+`killall Agent.exe wineserver` 
+
+Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Battle.net` and `Blizzard Entertainment`. Open Blizzard App again and wait a little bit, the error should disappear.
+
+It's also highly suggest to use newer version of wine: staging-3.13+ / esync-3.13+
 
 ### Various .exe errors
 The following .exes will throw errors:
