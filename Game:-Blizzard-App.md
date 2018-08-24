@@ -51,6 +51,8 @@ First, close Blizzard App fully and wait a bit until all its processes exit. But
 
 Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Battle.net` and `Blizzard Entertainment`. Open Blizzard App again and wait a little bit, the error should disappear.
 
+To restore your existing game installations, simply open Settings>Game Install/Update and click "Scan for Games".
+
 It's also highly suggest to use newer version of wine: staging-3.13+ / esync-3.13+
 
 ### Various .exe errors
