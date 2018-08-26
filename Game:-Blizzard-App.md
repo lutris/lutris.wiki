@@ -45,7 +45,8 @@ Go to options for Blizzard App - disable hardware acceleration.
 Go to options for Blizzard App - disable streaming
 
 ### Issues with installing / updating / sleeping Agent:
-First, close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
+There are 2 things you can try: 
+1. First, close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
 
 `killall Agent.exe Battle.net.exe wineserver` 
 
@@ -53,7 +54,9 @@ Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData`
 
 To restore your existing game installations, simply open Settings>Game Install/Update and click "Scan for Games".
 
-It's also highly suggest to use newer version of wine: staging-3.13+ / esync-3.13+
+It's also highly suggest to use newer version of wine: staging-3.14+ / esync-3.14+
+
+2. Try setting a different Wine version: rightclick game > Wine configuration > Change windows version to Windows 2008 R2 / Windows 7 / Windows 2008 and try again.
 
 ### Various .exe errors
 The following .exes will throw errors:
