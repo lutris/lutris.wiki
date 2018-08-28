@@ -59,6 +59,9 @@ To restore your existing game installations, simply open Settings>Game Install/U
 
 It's also highly suggest to use newer version of wine: staging-3.14+ / esync-3.14+
 
+### It simply won't start
+Try to change executable from `Battle.net Launcher.exe` to `Battle.net.exe`, and try again.
+
 ### Various .exe errors
 The following .exes will throw errors:
 * SystemSurvey.exe
