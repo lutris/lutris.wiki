@@ -46,6 +46,21 @@ Go to options for Blizzard App - disable hardware acceleration.
 Go to options for Blizzard App - disable streaming
 
 ### Issues with installing / updating / sleeping Agent:
+<details>
+<summary>Click to view screenshots</summary>
+<br>
+
+Greyed out install button:
+
+![](https://cdn.discordapp.com/attachments/288951868082749441/482531076712169472/unknown.png)
+
+Blizzard Agent went to sleep:
+
+![](https://i.imgur.com/ZJnpWRD.png)
+
+</details>
+<br>
+
 There are 3 things you can try:
 1. Close Blizzard App, press the "Stop" square button stop all process in the prefix, wait 5 seconds, try again. 
 2. The same as 1, but also closing Lutris and reopening it.
