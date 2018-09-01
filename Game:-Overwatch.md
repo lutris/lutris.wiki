@@ -24,6 +24,14 @@ Blizzard App will be installed when you install Overwatch from: https://lutris.n
 ## Known issues 
 * First few games you will be filling a shader cache, this gives stutter, just play it gets better.
 * Starting from Blizzard App crashes the game - Disable streaming in Blizzard App
+* The game may start with very low video settings. This is normal, just change it to how you like it.
 * Roadhog gun glare - Just go to hero gallery and change skin, check if the weapon glows.
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning. This is due to the window size not matching the game's aspect ratio. You can solve this by resizing the window manually. For example, a 16:9 user can run the game in windowed mode via wmctrl -r Overwatch -e 0,180,140,1792,1008
+* The game may start in a much smaller window than the resolution the game is set to. 
+Simply add
+`WindowedHeight = "1080"`
+`WindowedWidth = "1920"`
+lines under `[Render.13]` in the configuration file located in `~Games/overwatch/drive_c/users/alex/My Documents/Overwatch/Settings/`. This may also help with mouse issues mentioned above. Example:
+
+  ![](https://i.imgur.com/wcz8YuA.png?1)
