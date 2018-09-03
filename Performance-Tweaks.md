@@ -2,12 +2,13 @@
 Test for yourself!! Some installers use some of the tweaks. You should always test what works best for your own system.
 ## Changing Windows version
 Sometimes games work different if they see a different Wine version set. Change it with "Wine Configuration".
-## Wine-PBA
-A big performance gain for Wine DX9 and DX11 is [Wine-PBA](https://github.com/acomminos/wine-pba). Lutris has Wine-PBA enabled Wine included in the "ge-3.6" build. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
+## Wine-PBA for DX9/DX11 with OpenGL
+A big performance gain for Wine DX9 and DX11 is [Wine-PBA](https://github.com/acomminos/wine-pba). If you cannot use DXVK for some reason, PBA can speed up your DX11 still. Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
 1. __PBA_GEO_HEAP (default: 512)
 2. __PBA_CB_HEAP (default: 128 - not needed on DX9)
 If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
-NOTE: If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it.
+NOTE1: __PBA_DISABLE=1, if it is set, means PBA is disabled, to enable PBA, set that to 0.
+NOTE2: If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it.
 ## DXVK
 DX11 translated into Vulkan, see [How to: DXKV](https://github.com/lutris/lutris/wiki/How-to:-DXVK).
 
