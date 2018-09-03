@@ -7,7 +7,9 @@ A big performance gain for Wine DX9 and DX11 is [Wine-PBA](https://github.com/ac
 1. __PBA_GEO_HEAP (default: 512)
 2. __PBA_CB_HEAP (default: 128 - not needed on DX9)
 If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
+
 NOTE1: __PBA_DISABLE=1, if it is set, means PBA is disabled, to enable PBA, set that to 0.
+
 NOTE2: If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it.
 ## DXVK
 DX11 translated into Vulkan, see [How to: DXKV](https://github.com/lutris/lutris/wiki/How-to:-DXVK).
