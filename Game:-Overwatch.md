@@ -28,10 +28,10 @@ Blizzard App will be installed when you install Overwatch from: https://lutris.n
 * Roadhog gun glare - Just go to hero gallery and change skin, check if the weapon glows.
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Certain keys may not save when bound in the settings menu. One workaround is to change the keybindings from outside of the game. For example, if you can't assign Left Control to crouch, try assigning Right Control in-game, and then temporarily swapping them by running:
-'xmodmap -e "keycode 37 = Control_R"'
-'xmodmap -e "keycode 105 = Control_L"'
+`xmodmap -e "keycode 37 = Control_R"`
+`xmodmap -e "keycode 105 = Control_L"`
 * Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning. First, try going to the in-game menu (Escape). If this doesn't fit it, make sure  the window size matches the game's aspect ratio. You can solve this by resizing the window manually. For example, a 16:9 user can run the game in windowed mode via 
-'wmctrl -r Overwatch -e 0,180,140,1792,1008'
+`wmctrl -r Overwatch -e 0,180,140,1792,1008`
 * The game may start in a much smaller window than the resolution the game is set to. 
 Simply add
 `WindowedHeight = "1080"`
