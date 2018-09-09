@@ -68,11 +68,9 @@ There are 3 things you can try:
 
 `killall Agent.exe Battle.net.exe wineserver` 
 
-Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Battle.net` and `Blizzard Entertainment`. Open Blizzard App again and wait a little bit, the error should disappear.
+Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Blizzard Entertainment` (and `Battle.net` too if doesn't help). Open Blizzard App again and wait a little bit, the error should disappear.
 
-To restore your existing game installations, simply open Settings>Game Install/Update and click "Scan for Games".
-
-It's also highly suggest to use newer version of wine: staging-3.14+ / esync-3.14+
+If you removed `Battle.net` folder, to restore your existing game installations, simply open Settings>Game Install/Update and click "Scan for Games".
 
 ### It simply won't start
 Try to change executable from `Battle.net Launcher.exe` to `Battle.net.exe`, and try again.
