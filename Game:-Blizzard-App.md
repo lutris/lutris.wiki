@@ -61,10 +61,11 @@ Blizzard Agent went to sleep:
 </details>
 <br>
 
-There are 3 things you can try:
+There are 4 things you can try:
 1. Close Blizzard App, press the "Stop" square button stop all process in the prefix, wait 5 seconds, try again. 
 2. The same as 1, but also closing Lutris and reopening it.
 3. Close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
+4. (Greyed out install button) Go to winetricks and install windows-dll "ie8" and "vcrun2015"
 
 `killall Agent.exe Battle.net.exe wineserver` 
 
