@@ -3,8 +3,15 @@ Blizzard App is the game launcher for Blizzard. It works with DX11, and expects 
 
 ## Dependencies for Blizzard App
 
-### Wine dependencies that fix some errors:
-Install Wine-Staging, see: [Wine](https://github.com/lutris/lutris/wiki/Wine). The following is a list of known dependencies that need to be installed on your system to make Blizzard App work.
+### Wine dependencies
+Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and games.
+* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), install `wine-staging`:
+<br>`sudo pacman -S wine-staging`<br>
+_**Disclaimer:** you should remove `wine-staging` after getting the dependencies with `sudo pacman -R wine-staging` to avoid [bug #1100 in Lutris](https://github.com/lutris/lutris/issues/1100)._
+* To get Wine dependencies on **any other distribution** (like **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
+
+### DXVK dependencies
+If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
 
 ### System dependencies for fixing font rendering errors:
 This is needed for Blizzard App social chat. And also to stop a spinning Blizzard icon
