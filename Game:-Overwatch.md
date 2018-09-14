@@ -1,16 +1,20 @@
 # Overwatch on Linux (Wine)
 Works fully under Linux now, with a performance hit from translating DX11 into OpenGL or Vulkan (with DXVK).
 
-## Wine
-Use Wine 3.5 or higher. Use "pba-3.9-firerat" for PBA. DXVK works fully starting with v0.53.
+### Wine
+Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and games.
+* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), install `wine-staging`:
+<br>`sudo pacman -S wine-staging`<br>
+_**Disclaimer:** you should remove `wine-staging` after getting the dependencies with `sudo pacman -R wine-staging` to avoid [bug #1100 in Lutris](https://github.com/lutris/lutris/issues/1100)._
+* To get Wine dependencies on **any other distribution** (like **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
 
 ## GPU
 Works with NVidia/AMD, Intel won't work.
 * OpenGL: Requires OpenGL 4.5 or higher. Check with glxinfo | grep version (glxinfo command from mesa-demos package).
 
 ### Nvidia
-* Requires Vulkan 32/64 bit installed for DXVK. Newest Nvidia drivers 396.24.02 (vulkan beta).
-* You might need to disable flipping for Overwatch to not freeze. See nvidia-settings. (framelimit can work aswell)
+* Requires Vulkan 32/64 bit installed for DXVK and latest NVIDIA drivers (as of September 14th 2018, it's 396.54).
+* You might need to disable flipping for Overwatch to not freeze. See nvidia-settings (framelimit can work aswell).
 
 ### AMD
 The options right now are: 
@@ -22,10 +26,9 @@ The options right now are:
 Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
 
 ## Known issues 
-* First few games you will be filling a shader cache, this gives stutter, just play it gets better.
-* Starting from Blizzard App crashes the game - Disable streaming in Blizzard App
+* First few games you will be filling a shader cache, this gives stutter, just spectate your friends/play a bit and it will get better.
+* If starting from Blizzard App crashes the game, you need to disable Streaming feature in Blizzard App
 * The game may start with very low video settings. This is normal, just change it to how you like it.
-* Roadhog gun glare - Just go to hero gallery and change skin, check if the weapon glows.
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Certain keys may not save when bound in the settings menu. One workaround is to change the keybindings from outside of the game. For example, if you can't assign Left Control to crouch, try assigning Right Control in-game, and then temporarily swapping them by running:
 `xmodmap -e "keycode 37 = Control_R"`
