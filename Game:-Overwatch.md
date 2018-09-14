@@ -2,7 +2,7 @@
 Works fully under Linux now, with a performance hit from translating DX11 into OpenGL or Vulkan (with DXVK).
 
 ### Wine
-Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and games.
+Wine dependencies are **REQUIRED** for proper functionality of Overwatch, Battle.Net and other games.
 * To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), install `wine-staging`:
 <br>`sudo pacman -S wine-staging`<br>
 _**Disclaimer:** you should remove `wine-staging` after getting the dependencies with `sudo pacman -R wine-staging` to avoid [bug #1100 in Lutris](https://github.com/lutris/lutris/issues/1100)._
