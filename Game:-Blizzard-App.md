@@ -20,7 +20,6 @@ This is needed for Blizzard App social chat. And also to stop a spinning Blizzar
 * Solus: sudo eopkg bi --ignore-safety https://raw.githubusercontent.com/solus-project/3rd-party/master/desktop/font/mscorefonts/pspec.xml (You must enter "Yes" when asked.) / sudo eopkg it mscorefonts*.eopkg;sudo rm mscorefonts*.eopkg
 * Fedora / OpenSuse: First, you need to install some dependencies : curl cabextract xorg-x11-font-utils fontconfig / And now : rpm -i https://downloads.sourceforge.net/project/mscorefonts2/rpms/msttcore-fonts-installer-2.6-1.noarch.rpm
 * Gentoo: corefonts
-* Or installing corefonts from winetricks inside lutris
 
 ### System dependencies required for Battle.net online access:
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
