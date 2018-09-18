@@ -75,9 +75,9 @@ There are 4 things you can try:
 
 `killall Agent.exe Battle.net.exe wineserver` 
 
-Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Blizzard Entertainment` (and if doesn't help, both ``Battle.net` and `Blizzard Entertainment`). Open Blizzard App again and wait a little bit, the error should disappear.
+Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete both `Battle.net` and `Blizzard Entertainment`. Open Blizzard App again and wait a little bit, the error should disappear.
 
-If you removed `Battle.net` folder, to restore your existing game installations, simply open Settings>Game Install/Update and click "Scan for Games".
+To restore your existing game installations  after this, simply open Settings>Game Install/Update and click "Scan for Games".
 
 ### It simply won't start
 Try to change executable from `Battle.net Launcher.exe` to `Battle.net.exe`, and try again.
