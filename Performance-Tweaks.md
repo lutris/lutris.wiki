@@ -25,7 +25,7 @@ Allow the NVidia driver to work multi threaded. This speeds up when the drivers 
 ### __GL_SHADER_CACHE
 Shaders have to be created on the fly on Linux, this gives stuttering. These shaders are stored in a cache. The NVidia cache has a maximum of 128mb shared across all games if you do not set anything. It is better to use a cache per game. Use __GL_SHADER_DISK_CACHE= 0 or 1 to disable / enable, and __GL_SHADER_DISK_CACHE_PATH=/path/to/location to set the location.
 ### __GL_SHADER_DISK_CACHE_SKIP_CLEANUP
-Unlocks the limit of 128mb shader cache size. The game will take as much cache as it needs. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
+Unlocks the limit of 128mb shader cache size. The game will use as much cache as it needs. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
 
 ## AMD GPU
 
