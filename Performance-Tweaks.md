@@ -24,6 +24,8 @@ Latest driver for NVidia helps. Right now 396.54.02 (Vulkan Beta). Though latest
 Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
 ### __GL_SHADER_CACHE
 Shaders have to be created on the fly on Linux, this gives stuttering. These shaders are stored in a cache. The NVidia cache has a maximum of 128mb shared across all games if you do not set anything. It is better to use a cache per game. Use __GL_SHADER_DISK_CACHE= 0 or 1 to disable / enable, and __GL_SHADER_DISK_CACHE_PATH=/path/to/location to set the location.
+### __GL_SHADER_DISK_CACHE_SKIP_CLEANUP
+Unlocks the limit of 128mb of cache size. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
 
 ## AMD GPU
 
