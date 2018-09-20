@@ -4,6 +4,12 @@ Esync removes wineserver overhead for synchronization objects. This can help som
 
 ## How to use Esync with Lutris
 
+**Note:** On distributions using systemd, the settings in `/etc/security/limits.conf`
+will be overridden by systemd's own settings. If you run `ulimit -Hn` and it
+returns a lower number than the one you've previously set, then you can set `DefaultLimitNOFILE=1048576`
+
+***
+
 Edit `/etc/security/limits.conf` with your text editor of choice. Editing this file is necessary to avoid running into problems. 
 
 ***Important:** Must be run with `sudo`. Change `username` to your actual username. Restart your session for the change to take effect.
