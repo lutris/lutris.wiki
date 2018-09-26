@@ -29,3 +29,5 @@ Add `WINEESYNC` as an environment variable under your game's System options and 
 ## Why doesn't Lutris provide Esync installers?
 
 Esync requires the user to edit a file with root privileges, as a consequence, Lutris cannot do this for you. Lutris can, however, provide "Esync ready" Wine versions and installers but that's at most what it can do.
+
+Most of the Blizzard Games now enable it by default, assuming the users have heard enough about esync to increase their limits. Performance gains are significant in Blizzard Games.
