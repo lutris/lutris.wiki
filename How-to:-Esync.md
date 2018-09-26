@@ -6,7 +6,7 @@ Esync removes wineserver overhead for synchronization objects. This can help som
 
 * **Systemd systems:**<br> 
 On distributions using systemd (**Arch**, **Ubuntu**, **Linux Mint** and many other popular distributions), you need to edit both `/etc/systemd/system.conf` and `/etc/systemd/user.conf` by adding `DefaultLimitNOFILE=1048576` (requires root privileges, or `sudo`).<br>
-Reboot for the changes to take affect. To check if they got applied, run `ulimit -r`. It should return the number you set previosly.
+Reboot for the changes to take affect. To check if they got applied, run `ulimit -n` to see open files limit. It should return the number you set previosly.
 
 ***
 * **Non-systemd systems:**<br> 
