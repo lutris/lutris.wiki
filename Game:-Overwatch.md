@@ -5,8 +5,7 @@ Works fully under Linux now, with a performance hit from translating DX11 into O
 Wine dependencies are **REQUIRED** for proper functionality of Overwatch, Battle.Net and other games.
 * To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), install `wine-staging`:
 <br>`sudo pacman -S wine-staging`<br>
-_**Disclaimer:** you should remove `wine-staging` after getting the dependencies with `sudo pacman -R wine-staging` to avoid [bug #1100 in Lutris](https://github.com/lutris/lutris/issues/1100)._
-* To get Wine dependencies on **any other distribution** (like **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
+* To get Wine dependencies on **any other distribution** (including **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
 
 ### DXVK dependencies
 If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
