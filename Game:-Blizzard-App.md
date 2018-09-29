@@ -81,6 +81,9 @@ To restore your existing game installations  after this, simply open Settings>Ga
 ### It simply won't start
 Try to change executable from `Battle.net Launcher.exe` to `Battle.net.exe`, and try again.
 
+### Blizzard Error: The Application Encountered an unexpected error
+This can be caused by bad fonts (for example, `all-repository-fonts` from AUR). Try removing them.
+
 ### Various .exe errors
 The following .exes will throw errors:
 * SystemSurvey.exe
