@@ -13,8 +13,8 @@ On Ubuntu 18.04 (and above) this is set in the same manner as described in **Non
 Edit `/etc/security/limits.conf` with your text editor of choice. Editing this file is necessary to avoid running into problems. <br>
 Important:** Must be run with `sudo`. Change `username` to your actual username. Restart your session for the change to take effect.
 
->      username soft nofile 204800
->      username hard nofile 204800
+>      username soft nofile 1048576
+>      username hard nofile 1048576
 
 ![https://i.imgur.com/iISH4Nl.png](https://i.imgur.com/iISH4Nl.png)
 
