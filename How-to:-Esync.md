@@ -16,7 +16,7 @@ Important:** Must be run with `sudo`. Change `username` to your actual username.
 >      username soft nofile 1048576
 >      username hard nofile 1048576
 
-![https://i.imgur.com/iISH4Nl.png](https://i.imgur.com/iISH4Nl.png)
+![https://i.imgur.com/Yv2Lnvy.png](https://i.imgur.com/Yv2Lnvy.png)
 
 Use our esync wine versions.
 
