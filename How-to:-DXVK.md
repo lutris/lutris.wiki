@@ -14,6 +14,39 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
+#### Gentoo:
+
+- Enable multilib:
+
+  https://wiki.gentoo.org/wiki/Multilib#Installation
+
+- AMD-AMDGPU
+-- Kernel configuration
+--- in `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
+--- Recompile the kernel and make sure that correct kernel is selected.
+-- Make.conf configuration
+--- Add `USE="vulkan"` to `/etc/portage/make.conf`.
+--- Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
+--- Add `VIDEO_CARDS="amdgpu radeonsi"` or `VIDEO_CARDS="amdgpu radeoncik"` to `/etc/portage/make.conf`.
+-- emerge required packages using `emerge --ask media-libs/vulkan-loader sys-kernel/linux-firmware`.
+--- Depending on the configuration media-libs/mesa may also be required.
+-- Check the functionality using dev-util/vulkan-tools with vulkan-info USE flag.
+
+- ATI-Radeon (legacy)
+-- Kernel configuration
+--- in `/usr/src/linux/.config` change `CONFIG_DRM_Radeon` on `m`. 
+--- Recompile the kernel and make sure that correct kernel is selected.
+-- Make.conf configuration
+--- Add `USE="vulkan"` to `/etc/portage/make.conf`.
+--- Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
+--- Add `VIDEO_CARDS="radeon radeonsi"` or `VIDEO_CARDS="radeon radeoncik"` to `/etc/portage/make.conf`.
+
+- Nvidia:
+Vulkan is part of proprietary drivers on Gentoo. 
+
+* Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
+* Support: IRC #gentoo, [Gentoo Discord](https://discordapp.com/invite/gentoo).
+
 #### Arch (Antegros/Manjaro):
 
 - Enable multilib: 
