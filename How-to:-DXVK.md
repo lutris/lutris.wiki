@@ -14,7 +14,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
-#### Gentoo:
+#### Gentoo Linux (Gentoo-based?):
 
 - Enable multilib:
 
