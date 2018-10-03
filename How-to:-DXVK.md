@@ -20,19 +20,19 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
   https://wiki.gentoo.org/wiki/Multilib#Installation
 
-- AMD-AMDGPU
--- Kernel configuration
---- in `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
---- Recompile the kernel and make sure that correct kernel is selected.
--- Make.conf configuration
---- Add `USE="vulkan"` to `/etc/portage/make.conf`.
---- Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
---- Add `VIDEO_CARDS="amdgpu radeonsi"` or `VIDEO_CARDS="amdgpu radeoncik"` to `/etc/portage/make.conf`.
--- emerge required packages using `emerge --ask media-libs/vulkan-loader sys-kernel/linux-firmware`.
---- Depending on the configuration media-libs/mesa may also be required.
--- Check the functionality using dev-util/vulkan-tools with vulkan-info USE flag.
+AMD-AMDGPU
+1. Kernel configuration
+1.1 in `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
+1.2 Recompile the kernel and make sure that correct kernel is selected.
+2. Make.conf configuration
+2.1 Add `USE="vulkan"` to `/etc/portage/make.conf`.
+2.2 Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
+2.3 Add `VIDEO_CARDS="amdgpu radeonsi"` or `VIDEO_CARDS="amdgpu radeoncik"` to `/etc/portage/make.conf`.
+3. emerge required packages using `emerge --ask media-libs/vulkan-loader sys-kernel/linux-firmware`.
+3.1 Depending on the configuration media-libs/mesa may also be required.
+4. Check the functionality using dev-util/vulkan-tools with vulkan-info USE flag.
 
-- ATI-Radeon (legacy)
+ATI-Radeon (legacy)
 -- Kernel configuration
 --- in `/usr/src/linux/.config` change `CONFIG_DRM_Radeon` on `m`. 
 --- Recompile the kernel and make sure that correct kernel is selected.
