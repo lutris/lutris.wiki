@@ -48,6 +48,8 @@ If using DXVK, and it works with OpenGL: Make sure you install Vulkan correctly,
 ### Spinning Icon, no login buttons
 Go to options for Blizzard App - disable hardware acceleration.
 
+You might also have success if you try [deleting the app's cache directory](https://us.battle.net/support/en/article/34721), which will be in the wine prefix's `drive_c/ProgramData/` directory.
+
 ### Black screen when starting game
 Go to options for Blizzard App - disable streaming
 
