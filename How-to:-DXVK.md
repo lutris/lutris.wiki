@@ -29,8 +29,8 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 * Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
 * Add `VIDEO_CARDS="amdgpu radeonsi"` or `VIDEO_CARDS="amdgpu radeoncik"` to `/etc/portage/make.conf`.
 3. emerge required packages using `emerge --ask media-libs/vulkan-loader sys-kernel/linux-firmware`.
-* Depending on the configuration media-libs/mesa may also be required.
-4. Check the functionality using dev-util/vulkan-tools with vulkan-info USE flag.
+* Depending on the configuration `media-libs/mesa` may also be required.
+4. Check the functionality using `dev-util/vulkan-tools` with `vulkan-info` USE flag.
 
 ##### ATI-Radeon (legacy)
 1. Kernel configuration
