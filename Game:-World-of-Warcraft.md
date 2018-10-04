@@ -14,4 +14,4 @@ The following tweaks should be set in Config.wtf by hand. Some of them can be se
 This reduces loading times when switching zones. Source: [Blue Post](https://us.battle.net/forums/en/wow/topic/20749718759?page=151#post-3014)
 
 ## Streaming Error (WOW51900322)
-Is an issue with your WoW cache, replace it with a copy of a clean and working Windows cache. If you don't have windows, you could try to use this: https://github.com/1thumbbmcc/wowcache.
+Is an issue with your WoW cache, replace it with a copy of a clean and working Windows cache. If you don't have windows, you could try to use this: https://github.com/Bromeego/WoW-Cache. (Old legion cache: https://github.com/1thumbbmcc/wowcache.)
