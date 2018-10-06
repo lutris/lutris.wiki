@@ -14,7 +14,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
-#### Gentoo Linux (Gentoo-based?):
+#### Gentoo Linux (Possibly same for Gentoo-based):
 
 ##### Enable multilib:
 1. multilib for `media-libs/vulkan-loader` AND/OR `media-libs/mesa` is required.
