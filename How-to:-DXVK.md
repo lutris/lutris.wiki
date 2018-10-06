@@ -16,7 +16,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 #### Gentoo Linux (Gentoo-based?):
 
-- Enable multilib:
+##### Enable multilib:
 1. multilib for media-libs/vulkan-loader AND/OR media-libs/mesa is required.
 a) Add `abi_x64_32` USEFlag to a package.use/custom for those packages to emerge 64 and 32 bit version.
 b) Add `ABI_X86="64 32"` to make.conf to allow multilib for whole system.
