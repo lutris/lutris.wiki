@@ -6,14 +6,14 @@ This section is dedicated for users to share their problems and solution with lu
 
 1. Follow the template:
 
-`## <SUMMARY_OF_AN_ISSUE>`
-`<INFO_ABOUT_THE_ISSUE>`
-
-`**PROBLEM:**`
-`<PROBLEM_DESCRIPTION>`
-
-`**SOLUTION:**`
-`<SOLUTION_DESCRIPTION>`
+`## <SUMMARY_OF_AN_ISSUE>`<br />
+`<INFO_ABOUT_THE_ISSUE>`<br />
+<br />
+`**PROBLEM:**`<br />
+`<PROBLEM_DESCRIPTION>`<br />
+<br />
+`**SOLUTION:**`<br />
+`<SOLUTION_DESCRIPTION>`<br />
 
 2. Do not babysit the end-user
 Provide the info as effective as possible.
