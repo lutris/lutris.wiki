@@ -2,7 +2,7 @@ This sidebar is Work in progres..
 
 This section is dedicated for users to share their problems and solution with lutris.
 
-# wine: cannot find winemenubuilder.exe
+## wine: cannot find winemenubuilder.exe
 
 wine's using winemenubuilder.exe to transfer windows shortcuts to linux application menu. This option is not recommended to use with Lutris since lutris has it's own way of dealing with shortcuts. Using winemenubuilder might cause semi-functioning or invalid shortcuts.
 
