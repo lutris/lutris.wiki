@@ -2,6 +2,22 @@ This sidebar is Work in progres..
 
 This section is dedicated for users to share their problems and solution with lutris.
 
+## INFO
+
+1. Follow the template:
+
+`## <SUMMARY_OF_AN_ISSUE>`
+`<INFO_ABOUT_THE_ISSUE>`
+
+`**PROBLEM:**`
+`<PROBLEM_DESCRIPTION>`
+
+`**SOLUTION:**`
+`<SOLUTION_DESCRIPTION>`
+
+2. Do not babysit the end-user
+Provide the info as effective as possible.
+
 ## wine: cannot find winemenubuilder.exe
 
 wine's using winemenubuilder.exe to transfer windows shortcuts to linux application menu. This option is not recommended to use with Lutris since lutris has it's own way of dealing with shortcuts. Using winemenubuilder might cause semi-functioning or invalid shortcuts.
