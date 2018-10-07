@@ -1,4 +1,4 @@
-This sidebar is Work in progres..
+This sidebar is **Work in progress**..
 
 This section is dedicated for users to share their problems and solution with lutris.
 
