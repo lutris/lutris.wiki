@@ -1,3 +1,9 @@
+# TLDR
+1. Output of `lutris -d`
+2. Right-click the game in lutris > Configure > Runner options > Output debugging info > Enabled. -> Output of Lutris > Game > View last game's log.
+
+Sent it via pastebin.com or simmilar service!
+
 # Providing info
 We cannot help you if you don't provide logs or your system info. Things like distro version, desktop environment, window manager, and graphics card/driver help us narrow down the issue you're having. Use [neofetch](https://github.com/dylanaraps/neofetch) to gather this information.
 
