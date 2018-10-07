@@ -27,7 +27,9 @@ b) Add `ABI_X86="64 32"` to make.conf to allow multilib for whole system.
 
 ##### AMD-AMDGPU
 1. Kernel configuration
-* in `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
+* In `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
+* In `/usr/src/linux/.config` change `DRM_AMDGPU_SI` OR `DRM_AMDGPU_CIK` on `y`. 
+** Changing grub might also be required in `/etc/default/grub` add `GRUB_CMDLINE_LINUX=radeon.si_support=0 amdgpu.si_support=1` OR `GRUB_CMDLINE_LINUX=radeon.cik_support=0 amdgpu.cik_support=1`. To enable experimental support for radeon SI or CIK.
 * Recompile the kernel and make sure that correct kernel is selected.
 2. Make.conf configuration
 * Add `USE="vulkan"` to `/etc/portage/make.conf`.
