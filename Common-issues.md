@@ -4,7 +4,7 @@ This section is dedicated for users to share their problems and solution with lu
 
 ## INFO
 
-1. Follow the template:
+1. **Follow the template:**
 
 `## <SUMMARY_OF_AN_ISSUE>`<br />
 `<INFO_ABOUT_THE_ISSUE>`<br />
@@ -15,7 +15,7 @@ This section is dedicated for users to share their problems and solution with lu
 `**SOLUTION:**`<br />
 `<SOLUTION_DESCRIPTION>`<br />
 
-2. Do not babysit the end-user<br />
+2. **Do not babysit the end-user**<br />
 Provide the info as effective as possible.
 
 ### wine: cannot find winemenubuilder.exe
