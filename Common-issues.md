@@ -8,10 +8,10 @@ This section is dedicated for users to share their problems and solution with lu
 
 `## <SUMMARY_OF_AN_ISSUE>`<br />
 `<INFO_ABOUT_THE_ISSUE>`<br />
-<br />
+
 `**PROBLEM:**`<br />
 `<PROBLEM_DESCRIPTION>`<br />
-<br />
+
 `**SOLUTION:**`<br />
 `<SOLUTION_DESCRIPTION>`<br />
 
