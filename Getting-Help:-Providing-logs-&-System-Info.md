@@ -1,6 +1,7 @@
 # TLDR
 1. Output of `lutris -d`
-2. Right-click the game in lutris > Configure > Runner options > Output debugging info > Enabled. -> Output of Lutris > Game > View last game's log or run in in terminal and sent the output of terminal.
+2. Neofetch
+3. Right-click the game in lutris > Configure > Runner options > Output debugging info > Enabled. -> Output of Lutris > Game > View last game's log or run in in terminal and sent the output of terminal.
 
 Sent it via pastebin.com or simmilar service!
 
