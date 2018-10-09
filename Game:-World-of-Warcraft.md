@@ -15,3 +15,6 @@ This reduces loading times when switching zones. Source: [Blue Post](https://us.
 
 ## Streaming Error (WOW51900322)
 Is an issue with your WoW cache, replace it with a copy of a clean and working Windows cache. If you don't have windows, you could try to use this: https://github.com/Bromeego/WoW-Cache. (Old legion cache: https://github.com/1thumbbmcc/wowcache.)
+
+## Blizzard App blurry texts
+Go to winetricks and install Arial font
