@@ -14,6 +14,35 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ## Installing Vulkan:
 
+#### Arch (Antegros/Manjaro):
+
+- Enable multilib: 
+
+  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
+
+- AMD:
+
+      sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-vulkan-icd-loader
+
+- Nvidia:
+
+      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
+
+
+#### Ubuntu:
+
+- Enable 32-bit architecture:
+
+      sudo dpkg --add-architecture i386
+
+- AMD:
+
+      sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+
+- Nvidia:
+
+      sudo apt install libvulkan1 libvulkan1:i386 
+
 #### Gentoo Linux (Possibly same for Gentoo-based):
 
 ##### Enable multilib:
@@ -52,36 +81,6 @@ b) Add `ABI_X86="64 32"` to make.conf to allow multilib for whole system.
 Vulkan is part of proprietary drivers on Gentoo. 
 
 * Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
-* Support: IRC #gentoo, [Gentoo Discord](https://discordapp.com/invite/gentoo).
-
-#### Arch (Antegros/Manjaro):
-
-- Enable multilib: 
-
-  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
-
-- AMD:
-
-      sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-vulkan-icd-loader
-
-- Nvidia:
-
-      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
-
-
-#### Ubuntu:
-
-- Enable 32-bit architecture:
-
-      sudo dpkg --add-architecture i386
-
-- AMD:
-
-      sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
-
-- Nvidia:
-
-      sudo apt install libvulkan1 libvulkan1:i386 
 
 ## Using Locally Compiled DXVK and Nightly Builds
 
