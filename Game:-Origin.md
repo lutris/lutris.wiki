@@ -8,9 +8,9 @@ The following is a list of issues and workarounds found when using it under Wine
 
 ### Updates:
 
-We provide [this handy script](https://raw.githubusercontent.com/DrDoctor13/wine-origin-updater/master/updateorigin.sh) with all of our Origin installers. This is to be used *only when an Origin update is required*. To run use it simply open a terminal and do: `./updateorigin.sh`
+We provide [this handy script](https://raw.githubusercontent.com/DrDoctor13/wine-origin-updater/master/updateorigin.sh) with all of our Origin installers. This is to be used *only when an Origin update is required*. To use it open a terminal and do: `./updateorigin.sh`
 
-Thanks to DrDoctor13/WhatTheBuck for creating this! More detailed instructions can be found by [following this link.](https://github.com/DrDoctor13/wine-origin-updater) 
+Thanks to DrDoctor13/WhatTheBuck for creating this! More detailed instructions can be found by [following this link.](https://github.com/DrDoctor13/wine-origin-updater#wine-origin-updater) 
 
 ### Game Installs:
 
