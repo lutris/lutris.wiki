@@ -8,7 +8,9 @@ The following is a list of issues and workarounds found when using it under Wine
 
 ### Updates:
 
-Origin breaks every time it wants to update to workaround this bug we use [wine-origin-updater](https://github.com/DrDoctor13/wine-origin-updater) made by DrDoctor13/WhatTheBuck. Instructions can be found through the provided link.
+We provide [this handy script](https://raw.githubusercontent.com/DrDoctor13/wine-origin-updater/master/updateorigin.sh) with all of our Origin installers. This is to be used *only when an Origin update is required*. To run use it simply open a terminal and do: `./updateorigin.sh`
+
+Thanks to DrDoctor13/WhatTheBuck for creating this! More detailed instructions can be found by [following this link.](https://github.com/DrDoctor13/wine-origin-updater) 
 
 ### Game Installs:
 
