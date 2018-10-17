@@ -25,13 +25,14 @@ This is needed for Blizzard App social chat. And also to stop a spinning Blizzar
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error
 * Ubuntu: libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386
 * Solus: libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel openldap-devel openldap-32bit-devel libgpg-error-devel libgpg-error-32bit libgpg-error-32bit-devel
-* Fedora / OpenSuse: libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error (Or libgpg-error.so.0)
+* OpenSuse: libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error (Or libgpg-error.so.0)
+* Fedora: gnutls gnutls-devel openldap openldap-devel libgpg-error (Both i686 and x86_64 versions)
 * Gentoo: gnutls libgpg-error
 
 ## Other dependencies
 These dependencies you usually get from other software you install, but it could still be missing on a fresh install:
 * Ubuntu / Debian: libsqlite3-0:i386
-* Fedora: libsqlite (Or libsqlite.so.0)
+* Fedora: sqlite2.i686 sqlite2.x86_64 
 * Gentoo: sqlite
 * Arch Linux: lib32-sqlite (Need the multilib repo activated in /etc/pacman.conf)
 * Solus: sqlite3 sqlite3-32bit
