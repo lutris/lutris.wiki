@@ -95,11 +95,6 @@ The following .exes will throw errors:
 
 You can just close the error. If you want to get rid of the errors, use winetricks and change a setting "nocrashdialog".
 
-## Wine32
-For the Battle.net Client to work, you need the 32-bit version of WINE because the client is 32-bit, even though the games it launches are 64-bit. But for this to work, you need to add the 32-bit architecture.
-* Ubuntu, run this in your terminal: `dpkg --add-architecture i386`
-* Other distros: look at your documentation
-
 ## Limit FPS ingame from Blizzard App
 See: https://us.battle.net/support/en/article/32248
 
