@@ -86,8 +86,8 @@ To restore your existing game installations  after this, simply open Settings>Ga
 Try to change executable from `Battle.net Launcher.exe` to `Battle.net.exe`, and try again.
 
 ### Blizzard Error: The Application Encountered an unexpected error
-This can be caused by bad fonts (for example, `all-repository-fonts` from AUR). Try removing them.
-
+This can be caused by bad fonts (for example, `all-repository-fonts` from AUR). Try removing them.<br><br>
+It can also be caused by missing 32-bit Vulkan loader. Refer to [How-To:-DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK) for instructions.
 ### Various .exe errors
 The following .exes will throw errors:
 * SystemSurvey.exe
