@@ -7,7 +7,7 @@ Blizzard App is the game launcher for Blizzard. It works with DX11, and expects 
 Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and games.
 <br>_**NOTE: While Lutris does provide its own Wine, it doesn't provide the dependencies for it by default.<BR>You NEED TO install them manually.**_
 
-* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), install `wine-staging`:
+* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), [enable multilib](https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib) and then install `wine-staging`:
 <br>`sudo pacman -S wine-staging`<br>
 * To get Wine dependencies on **any other distribution** (including **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
 ### DXVK dependencies
