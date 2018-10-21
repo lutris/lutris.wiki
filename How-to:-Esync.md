@@ -22,9 +22,8 @@ Use our `esync` wine versions.
 
 ![https://i.imgur.com/84n8OB8.png](https://i.imgur.com/84n8OB8.png)
 
-Add `WINEESYNC` as an environment variable under your game's System options and set it to the value of `1` to enable it.
-
-![https://i.imgur.com/nRZwhrd.png](https://i.imgur.com/nRZwhrd.png)
+Enable Esync through the toggle in configuration:
+![screenshot from 2018-10-22 02-00-48](https://user-images.githubusercontent.com/10602045/47273522-573d8a00-d59e-11e8-8762-fea9f5537110.png)
 
 ## Why doesn't Lutris provide Esync installers?
 
