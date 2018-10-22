@@ -20,11 +20,11 @@ Change `username` to your actual username. Once the file is edited, reboot for t
 
 Use our `esync` wine versions (it's recommended to use latest versions):
 
-![https://i.imgur.com/84n8OB8.png](https://i.imgur.com/84n8OB8.png)
+![screenshot from 2018-10-22 02-04-54](https://user-images.githubusercontent.com/10602045/47287928-93073c80-d5fc-11e8-8a4f-d46f4393a26e.png)
 
-Add `WINEESYNC` as an environment variable under your game's System options and set it to the value of `1` to enable it.
+Enable Esync through the toggle in configuration:
 
-![https://i.imgur.com/nRZwhrd.png](https://i.imgur.com/nRZwhrd.png)
+![screenshot from 2018-10-22 02-00-48](https://user-images.githubusercontent.com/10602045/47273522-573d8a00-d59e-11e8-8762-fea9f5537110.png)
 
 ## Why doesn't Lutris provide Esync installers?
 
