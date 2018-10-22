@@ -25,7 +25,3 @@ Use our `esync` wine versions (it's recommended to use latest versions):
 Enable Esync through the toggle in configuration:
 
 ![screenshot from 2018-10-22 02-00-48](https://user-images.githubusercontent.com/10602045/47273522-573d8a00-d59e-11e8-8762-fea9f5537110.png)
-
-## Why doesn't Lutris provide Esync installers?
-
-Esync requires the user to increase system-wide limits (likely beyond their distro's preset value) with root privileges, which Lutris cannot do for you. However, Lutris can provide Wine packages that are built with Esync patches, and game installers that enable it.
