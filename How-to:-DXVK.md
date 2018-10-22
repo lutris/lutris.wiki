@@ -1,3 +1,5 @@
+**Warning: 0.4.21 contains a bug that prevents it from detecting 32-bit Vulkan loader on some distributions. This issue has been addressed and will be fixed through an update soon.**
+
 # What is DXVK?
 
 [DXVK](https://github.com/doitsujin/dxvk) is a Vulkan-based compatibility layer for Direct3D 11. It allows running 3D applications on Linux using Wine.
