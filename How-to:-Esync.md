@@ -9,8 +9,8 @@ On distros **using** systemd (**Arch**, **Ubuntu**, **Mint** and [others](https:
 Once the files are edited, reboot for the changes to take effect. To verify if the limits were applied, run `ulimit -Hn` to see open files limit (it should report `1048576`).<br><br>
 On Ubuntu 18.04 (and above) this is set in the same manner as described in **Non-systemd systems** below
 ***
-* **Non-systemd:**<br> 
-On distros **not using** systemd (Void, Alpine, and [others](http://without-systemd.org/wiki/index.php/Linux_distributions_without_systemd)) you (with root privileges or `sudo`) need to edit `/etc/security/limits.conf`.<br>
+* **All systems:**<br> 
+On all systems, whether they use systemd or not, you (with root privileges or `sudo`) need to edit `/etc/security/limits.conf`.<br>
 Change `username` to your actual username. Once the file is edited, reboot for the changes to take effect, and verify by running `ulimit -Hn` to see the new limit (`1048576`).
 
 >      username soft nofile 1048576
