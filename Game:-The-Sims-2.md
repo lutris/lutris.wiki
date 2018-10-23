@@ -1,7 +1,4 @@
 # The Sims 2 on Linux (Wine)
-The ability to run the game is achieved by applying the patch from [wine bug report #8051](https://bugs.winehq.org/show_bug.cgi?id=8051#c161) applied to wine-3.7-staging that changes vertex shader constants to 1024, which is required by The Sims 2. This allows it to successfully launch and run quite well.
-
-**The game is not compatible with nvidia-396 driver. Please install nvidia-390 version to be able to play it.**
 
 ## Wine dependencies needed for Origin installation:
 For Origin app and The Sims 2 to properly install and work on your system, it is required to get these necessary libraries from the following list.
