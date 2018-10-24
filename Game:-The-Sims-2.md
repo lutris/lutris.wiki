@@ -1,9 +1,15 @@
-# The Sims 2 on Linux (Wine)
+# The Sims 2 on Linux
 
-## Wine dependencies needed for Origin installation:
-For Origin app and The Sims 2 to properly install and work on your system, it is required to get these necessary libraries from the following list.
+### Wine dependencies
+Wine dependencies are **REQUIRED** for proper functionality of The Sims 2 and Origin.
+<br>_**NOTE: While Lutris does provide its own Wine, it doesn't provide the dependencies for it by default.<BR>You NEED TO install them manually.**_
 
-### System dependencies required for Origin installation:
+* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), [enable multilib](https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib) and then install `wine-staging`:
+<br>`sudo pacman -S wine-staging`<br>
+* To get Wine dependencies on **any other distribution** (including **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
+
+
+### Additional system dependencies required for Origin installation:
 * Arch: lib32-gnutls lib32-libldap lib32-libgpg-error lib32-libxml2 lib32-alsa-plugins lib32-sdl2 lib32-freetype2 lib32-dbus
 * Ubuntu: libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386
 
@@ -14,6 +20,7 @@ In some cases, The Sims 2 may not be able to start due to Orign In-Game not work
 At the first launch, The Sims 2 will start in fullscreen and quite low resolution (1024:768), so for your first time, you may want to run it in a windowed mode. To do that, simply open the game preferences and in the argument area, enter `-W`.
 
 ## Known Issues
-* At the moment, in the Ultimate Collection version, almost all thumbnails and family previews render incorrectly.
+* Almost all thumbnails and family previews render incorrectly.
 * Changing resolution on public lots may result in a black screen. Avoid doing that and simply change it in the town mode.
+* Icons above sim’s head (like the one you get for a new friend) cause temporary polygon explosion. 
 * The game may fail to launch with Origin-In-Game enabled. Please disable it in Origin's preferences to launch The Sims 2.
