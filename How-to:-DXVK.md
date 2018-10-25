@@ -1,5 +1,3 @@
-**Warning: 0.4.21 contains a bug that prevents it from detecting 32-bit Vulkan loader on some distributions. This issue has been addressed and will be fixed through an update soon.**
-
 # What is DXVK?
 
 [DXVK](https://github.com/doitsujin/dxvk) is a Vulkan-based compatibility layer for Direct3D 11. It allows running 3D applications on Linux using Wine.
@@ -11,7 +9,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - Wine >= 3.10
 - [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
-- [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support) With AMD you can check which driver is used by running <br> `lspci -k`. If it shows `radeon` your system **will not** be able to use DXVK.
+- [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support) With AMD you can check which driver is used by running <br> `lspci -k`. If `radeon` is displayed your system **will not** be able to use DXVK.
 - Vulkan loader, **both** 64-bit and 32-bit.
 
 ## Installing Vulkan:
@@ -30,8 +28,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
       sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
 
-
-#### Ubuntu:
+#### Ubuntu (Ubuntu-based distros):
 
 - Enable 32-bit architecture:
 
@@ -47,42 +44,55 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 #### Gentoo Linux (Possibly same for Gentoo-based):
 
+<details>
+<summary>Click to expand</summary>
+
 ##### Enable multilib:
-1. multilib for `media-libs/vulkan-loader` AND/OR `media-libs/mesa` is required.
 
-a) Add `abi_x64_32` USEFlag to a package.use/custom for those packages to emerge 64 and 32 bit version.
+- Multilib for `media-libs/vulkan-loader` AND/OR `media-libs/mesa` is required.
 
-b) Add `ABI_X86="64 32"` to make.conf to allow multilib for whole system.
+  - Add `abi_x64_32` USEFlag to a package.use/custom for those packages to emerge 64 and 32 bit version.
 
-* Games on lutris may require additional 32-bit libraris which can be defined using **e-file** which is part of **app-portag/pfl** and then linked/placed in `/home/$USER/.local/share/lutris/runtime/lib*`.
+  - Add `ABI_X86="64 32"` to make.conf to allow multilib for whole system.
+
+- Games on Lutris may require additional 32-bit libraries which can be defined using **e-file** which is part of **app-portag/pfl** and then linked/placed in `/home/$USER/.local/share/lutris/runtime/lib*`.
 
 ##### AMD-AMDGPU
-1. Kernel configuration
-* In `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
-* In `/usr/src/linux/.config` change `DRM_AMDGPU_SI` OR `DRM_AMDGPU_CIK` on `y`. 
-** Changing grub might also be required in `/etc/default/grub` add `GRUB_CMDLINE_LINUX=radeon.si_support=0 amdgpu.si_support=1` OR `GRUB_CMDLINE_LINUX=radeon.cik_support=0 amdgpu.cik_support=1`. To enable experimental support for radeon SI or CIK.
-* Recompile the kernel and make sure that correct kernel is selected.
-2. Make.conf configuration
-* Add `USE="vulkan"` to `/etc/portage/make.conf`.
-* Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
-* Add `VIDEO_CARDS="amdgpu radeonsi"` or `VIDEO_CARDS="amdgpu radeoncik"` to `/etc/portage/make.conf`.
-3. emerge required packages using `emerge --ask media-libs/vulkan-loader sys-kernel/linux-firmware`.
-* Depending on the configuration `media-libs/mesa` may also be required.
+
+1. Kernel configuration:
+
+    - In `/usr/src/linux/.config` change `CONFIG_DRM_AMDGPU` on `m`. 
+    - In `/usr/src/linux/.config` change `DRM_AMDGPU_SI` OR `DRM_AMDGPU_CIK` on `y`. 
+    - Changing grub might also be required in `/etc/default/grub` add `GRUB_CMDLINE_LINUX=radeon.si_support=0 amdgpu.si_support=1` OR `GRUB_CMDLINE_LINUX=radeon.cik_support=0 amdgpu.cik_support=1`. To enable experimental support for radeon SI or CIK.
+    - Recompile the kernel and make sure that correct kernel is selected.
+2. Make.conf configuration:
+
+    - Add `USE="vulkan"` to `/etc/portage/make.conf`.
+    - Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
+    - Add `VIDEO_CARDS="amdgpu radeonsi"` or `VIDEO_CARDS="amdgpu radeoncik"` to `/etc/portage/make.conf`.
+3. Emerge required packages using `emerge --ask media-libs/vulkan-loader sys-kernel/linux-firmware`.
+
+    - Depending on the configuration `media-libs/mesa` may also be required.
 4. Check the functionality using `dev-util/vulkan-tools` with `vulkan-info` USE flag.
 
 ##### ATI-Radeon (legacy)
-1. Kernel configuration
-* in `/usr/src/linux/.config` change `CONFIG_DRM_Radeon` on `m`. 
-* Recompile the kernel and make sure that correct kernel is selected.
-2. Make.conf configuration
-* Add `USE="vulkan"` to `/etc/portage/make.conf`.
-* Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
-* Add `VIDEO_CARDS="radeon radeonsi"` or `VIDEO_CARDS="radeon radeoncik"` to `/etc/portage/make.conf`.
+
+1. Kernel configuration:
+
+    - In `/usr/src/linux/.config` change `CONFIG_DRM_Radeon` on `m`. 
+    - Recompile the kernel and make sure that correct kernel is selected.
+2. Make.conf configuration:
+
+    - Add `USE="vulkan"` to `/etc/portage/make.conf`.
+    - Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
+    - Add `VIDEO_CARDS="radeon radeonsi"` or `VIDEO_CARDS="radeon radeoncik"` to `/etc/portage/make.conf`.
 
 ##### Nvidia:
+
 Vulkan is part of proprietary drivers on Gentoo. 
 
-* Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
+- Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
+</details>
 
 ## Using Locally Compiled DXVK and Nightly Builds
 
