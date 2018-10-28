@@ -18,7 +18,7 @@ Change `username` to your actual username. Once the file is edited, reboot for t
 
 ![https://i.imgur.com/Yv2Lnvy.png](https://i.imgur.com/Yv2Lnvy.png)
 
-Use our `esync` wine versions (it's recommended to use latest versions):
+Use our `esync` or 'tkg' wine versions (it's recommended to use latest versions):
 
 ![screenshot from 2018-10-22 02-04-54](https://user-images.githubusercontent.com/10602045/47287928-93073c80-d5fc-11e8-8a4f-d46f4393a26e.png)
 
