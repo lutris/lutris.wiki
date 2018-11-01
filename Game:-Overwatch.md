@@ -32,8 +32,7 @@ Blizzard App will be installed when you install Overwatch from: https://lutris.n
 - On the first launch with DXVK version, the game may stutter A LOT and have way worse FPS. This is only temporary and is a result of DXVK building shader cache in advance (using Lutris-provided state cache file). Be patient and the performance will be back to normal.
 - The stuttering may persist/reappear if you play with settings higher than Low or there was a release of new content. Just spectate your friends/play a bit and it will disappear.
 - Highlights won't save (results in error). To workaround that, switch the format to WebM, as the issue is MP4 specific.
-* If starting from Blizzard App crashes the game, you need to disable Streaming feature in Blizzard App
-* The game may start with very low video settings. This is normal, just change it to how you like it.
+* If starting from Blizzard App crashes the game/you only see a black screen for quite a while now, you need to disable Streaming feature in Blizzard App
 * If you find the game to run slow, set everything to LOW/OFF and set Render Scale to 100% or lower.
 * Certain keys may not save when bound in the settings menu. One workaround is to change the keybindings from outside of the game. For example, if you can't assign Left Control to crouch, try assigning Right Control in-game, and then temporarily swapping them by running:
 `xmodmap -e "keycode 37 = Control_R"`
