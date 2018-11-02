@@ -40,6 +40,8 @@ Blizzard App will be installed when you install Overwatch from: https://lutris.n
 `xmodmap -e "keycode 105 = Control_L"`
 * Some people have issues with the mouse/camera moving by itself or stuck looking up/down and spinning. First, try going to the in-game menu (Escape). If this doesn't fix it, make sure  the window size matches the game's aspect ratio. You can solve this by resizing the window manually. For example, a 16:9 user can run the game in windowed mode via 
 `wmctrl -r Overwatch -e 0,180,140,1792,1008`
+Changes to your mouse sensitivity via xset can also cause issues, so make sure to reset everything to default when troubleshooting
+ 
 * The game may start in a much smaller window than the resolution the game is set to. To quickly make it display at full resolution, press Alt+Enter 2 times.
 <br>To permanently fix that, either enable **Borderless Windowed** mode, or keep it in Fullscreen and simply add<br>
 `WindowedHeight = "1080"`
