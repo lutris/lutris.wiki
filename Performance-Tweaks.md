@@ -4,8 +4,8 @@ Test for yourself!! Some installers use some of the tweaks. You should always te
 ## Changing Windows version
 Sometimes games work different if they see a different Wine version set. Change it with "Wine Configuration".
 
-## Wine-PBA for DX9/DX11 with OpenGL
-A big performance gain for Wine DX9 and DX11 is [Wine-PBA](https://github.com/acomminos/wine-pba). If you cannot use DXVK for some reason, PBA can speed up your DX11 still. Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
+## Wine-PBA for DX with OpenGL
+A big performance gain for any game that doesn't use vulkan is [Wine-PBA](https://github.com/acomminos/wine-pba). Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
 1. __PBA_GEO_HEAP (default: 512)
 2. __PBA_CB_HEAP (default: 128 - not needed on DX9)
 If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
@@ -28,9 +28,17 @@ Allow the NVidia driver to work multi threaded. This speeds up when the drivers 
 ### __GL_SHADER_CACHE
 Shaders have to be created on the fly on Linux, this gives stuttering. These shaders are stored in a cache. The NVidia cache has a maximum of 128mb shared across all games if you do not set anything. It is better to use a cache per game. Use __GL_SHADER_DISK_CACHE= 0 or 1 to disable / enable, and __GL_SHADER_DISK_CACHE_PATH=/path/to/location to set the location.
 ### __GL_SHADER_DISK_CACHE_SKIP_CLEANUP
-Unlocks the limit of 128mb shader cache size. The game will use as much cache as it needs. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
+Unlocks the limit of 128MB shader cache size. The game will use as much cache as it needs. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
 
 ## AMD GPU
 
 ### mesa_glthread
 Similar to nvidia, set to "true" or "false", see: [Performance impact of Mesa_glthread](https://www.gamingonlinux.com/wiki/Performance_impact_of_Mesa_glthread)
+
+## Frametimes optimization
+If your game uses DXVK, you can tweak your game to make it run smoother. You only need to set DXVK_HUD=frametimes. The next time you run your game you will se a frametimes graph. Now you can change the settings of your game until:
+
+* The difference between "MIN frametime" and "MAX frametime" is as small as possible. Ideally, the graph should look almost flat.
+* You get the same amount of FPS as your screen refresh rate + 4% (62FPS). Having more FPS than that has no effect at all.
+
+This optimization solve most stuttering problems in any game. The most important options to tweak inside of the game are "Limit FPS" and "V-Sync".
