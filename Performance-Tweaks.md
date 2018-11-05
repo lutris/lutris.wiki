@@ -36,7 +36,7 @@ Unlocks the limit of 128MB shader cache size. The game will use as much cache as
 Similar to nvidia, set to "true" or "false", see: [Performance impact of Mesa_glthread](https://www.gamingonlinux.com/wiki/Performance_impact_of_Mesa_glthread)
 
 ## Frametimes optimization
-If your game uses DXVK, you can tweak your it to make it run smoother. You only need to set DXVK_HUD=frametimes. The next time you run your game you will se a frametimes graph. Now you can change the settings of your game until:
+If your game uses DXVK, you can tweak it to make it run smoother. You only need to set DXVK_HUD=frametimes. The next time you run your game you will se a frametimes graph. Now you can change the settings of your game until:
 
 * The difference between "MIN frametime" and "MAX frametime" is as small as possible. Ideally, the graph should look almost flat.
 * You get the same amount of FPS as your screen refresh rate + 4% (62FPS). Having more FPS than that has no effect at all.
