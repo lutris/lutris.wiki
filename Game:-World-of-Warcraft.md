@@ -18,3 +18,6 @@ Is an issue with your WoW cache, replace it with a copy of a clean and working W
 
 ## Blizzard App blurry texts
 Go to winetricks and install Arial font
+
+## Cursor reset to center after click
+to game chat write `/console rawMouseEnable 1`
