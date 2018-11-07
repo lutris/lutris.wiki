@@ -20,4 +20,4 @@ Is an issue with your WoW cache, replace it with a copy of a clean and working W
 Go to winetricks and install Arial font
 
 ## Cursor reset to center after click
-to game chat write `/console rawMouseEnable 1`
+to game chat write `/console rawMouseEnable 1`, if rotate is block by screen, set `Lock Cursor to Window` (Interface -> Mouse)
