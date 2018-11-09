@@ -39,6 +39,6 @@ Similar to nvidia, set to "true" or "false", see: [Performance impact of Mesa_gl
 If your game uses DXVK, you can tweak it to make it run smoother. You only need to set DXVK_HUD=frametimes. The next time you run your game you will se a frametimes graph. Now you can change the settings of your game until:
 
 * The difference between "MIN frametime" and "MAX frametime" is as small as possible. Ideally, the graph should look almost flat.
-* You get the same amount of FPS as your screen refresh rate + 4% (62FPS). Having more FPS than that has no effect at all.
+* You get the same amount of FPS as your screen refresh rate + 5 (65FPS). Having more FPS than that has no effect at all.
 
 This optimization solve most stuttering problems in any game. The most important options to tweak inside of the game are "Limit FPS" and "V-Sync".
