@@ -26,11 +26,8 @@ If your game uses DXVK, you can tweak it to make it run smoother. You only need 
 
 This optimization solve most stuttering problems in any game. The most important options to tweak inside of the game are "Limit FPS" and "V-Sync".
 
-## NVidia GPU
-For NVidia users. Environment variables can be set per game in Configure > System Options > Environment variabables. 
-
-### Driver
-Latest driver for NVidia helps. Right now 396.54.06 (Vulkan Beta). Though latest driver could freeze if you get too much fps, and you have flipping enabled without vsync.
+## NVidia GPU only optimization
+For NVidia users. Environment variables can be set per game in Configure > System Options > Environment variabables. Latest driver for NVidia helps. Right now 396.54.06 (Vulkan Beta). Though latest driver could freeze if you get too much fps, and you have flipping enabled without vsync.
 
 ### __GL_THREADED_OPTIMIZATION
 This optimization has no effect with Vulkan games. Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
@@ -39,7 +36,7 @@ Shaders have to be created on the fly on Linux, this gives stuttering. These sha
 ### __GL_SHADER_DISK_CACHE_SKIP_CLEANUP
 Unlocks the limit of 128MB shader cache size. The game will use as much cache as it needs. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
 
-## AMD GPU
+## AMD GPU only optimization
 
 ### mesa_glthread
 Similar to nvidia, set to "true" or "false", see: [Performance impact of Mesa_glthread](https://www.gamingonlinux.com/wiki/Performance_impact_of_Mesa_glthread)
