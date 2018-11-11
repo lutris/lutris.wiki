@@ -63,10 +63,8 @@ Blizzard Agent went to sleep:
 <br>
 
 There are 4 things you can try:
-1. Close Blizzard App, press the "Stop" square button stop all process in the prefix, wait 5 seconds, try again. 
-2. The same as 1, but also closing Lutris and reopening it.
-3. (Greyed out install button) Go to winetricks and install windows-dll "ie8" and "vcrun2015" (don't forget to change the windows version back to the one you want in wine configuration if needed)
-4. Close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
+1. (Only for Overwatch installer): close the game, press square to stop all processes in the prefix, and then right click on the game and choose `Execute Script` in the context menu. Launch the game again and the sleeping agent dialog should disappear after some time.
+2. Close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
 
 `killall Agent.exe Battle.net.exe wineserver` 
 
