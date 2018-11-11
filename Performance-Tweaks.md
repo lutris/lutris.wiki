@@ -19,7 +19,7 @@ If you have rendering issues with PBA, you could switch to default staging to se
 Game Mode set your CPU gobernor to max performance while you are playing, and can improve FPS in some cases. It's be automatically enabled for all your games if you have game mode installed on your system. The only thing to have into consideration is that you must install gamemode, and and lib32-gamemode. If you can't install this libraries, make sure your operative system has multiarch (ubuntu) or multilib (arch linux) enabled. You need Lutris 0.4.23 or upper. You can read more information [here](https://github.com/FeralInteractive/gamemode).
 
 ## Frametimes optimization
-If your game uses DXVK, you can tweak it to make it run smoother. You only need to set DXVK_HUD=frametimes. The next time you run your game you will se a frametimes graph. Now you can change the settings of your game until:
+If your game uses DXVK, you can tweak it to make it run smoother. You only need to set DXVK_HUD=frametimes. The next time you run your game you will see a frametimes graph. Now you can change the settings of your game until:
 
 * The difference between "MIN frametime" and "MAX frametime" is as small as possible. Ideally, the graph should look almost flat.
 * You get the same amount of FPS as your screen refresh rate + 5 (65FPS). Having more FPS than that has no effect at all.
