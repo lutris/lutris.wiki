@@ -13,11 +13,7 @@ This optimization has no effect with Vulkan games. A big performance gain for an
 * __PBA_CB_HEAP (default: 128 - not needed on DX9)
 If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
 
-If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it. 
-
-If PBA_DISABLE=1 is set, means PBA is disabled, to enable PBA, set it to 0. (From esync-3.16 builds, we reverse this logic, and use PBA_ENABLE=1 to turn it on).
-
-NOTE2: 
+If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it. Also, if PBA_DISABLE=1 is set, means PBA is disabled, to enable PBA, set it to 0. (From esync-3.16 builds, we reverse this logic, and use PBA_ENABLE=1 to turn it on).
 
 ## Enable Game Mode
 Game Mode set your CPU gobernor to max performance while you are playing, and can improve FPS in some cases. It's be automatically enabled for all your games if you have game mode installed on your system. The only thing to have into consideration is that you must install gamemode, and and lib32-gamemode. If you can't install this libraries, make sure your operative system has multiarch (ubuntu) or multilib (arch linux) enabled. You can read more information [here](https://github.com/FeralInteractive/gamemode).
