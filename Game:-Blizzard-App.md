@@ -33,6 +33,11 @@ These dependencies you usually get from other software you install, but it could
 ## Issues with Blizzard App
 Even though Blizzard App works perfectly for installing and launching games when you have the above dependencies installed. There are some things to note.
 
+### The installer freezes at ~25% and then returns an error
+This is caused by broken or missing installation of 32-bit `nvidia-utils` (or `mesa`). 
+
+It's a very common problem among users who attemped to install Nvidia driver using `.run` file. To fix it, it's suggested to _completely_ reinstall your system and get drivers from repositories instead.
+
 ### A required DLL could not be found
 If using OpenGL: Make sure you have 32 bit drivers installed (Blizzard App is 32 bit)
 
