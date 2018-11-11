@@ -32,7 +32,7 @@ For NVidia users. Environment variables can be set per game in Configure > Syste
 ### __GL_THREADED_OPTIMIZATION
 This optimization has no effect with Vulkan games. Allow the NVidia driver to work multi threaded. This speeds up when the drivers has a lot to do, but when your CPU is filled to the max, it can lower fps. It is standard on when the driver thinks it can improve performance. You can set it to 1 to force it on, or 0 to turn it off.
 ### __GL_SHADER_CACHE
-Shaders have to be created on the fly on Linux, this gives stuttering. These shaders are stored in a cache. The NVidia cache has a maximum of 128mb shared across all games if you do not set anything. It is better to use a cache per game. Use __GL_SHADER_DISK_CACHE= 0 or 1 to disable / enable, and __GL_SHADER_DISK_CACHE_PATH=/path/to/location to set the location.
+Shaders have to be created on the fly on Linux, this gives stuttering. These shaders are stored in a cache. The NVidia cache has a maximum of 128mb shared across all games if you do not set anything. It is better to use a cache per game. Use __GL_SHADER_DISK_CACHE= 0 or 1 to disable / enable, and __GL_SHADER_DISK_CACHE_PATH=/path/to/location to set the location. If you give a value to __GL_SHADER_DISK_CACHE_PATH, then __GL_SHADER_DISK_CACHE is set to 1 automatically.
 ### __GL_SHADER_DISK_CACHE_SKIP_CLEANUP
 Unlocks the limit of 128MB shader cache size. The game will use as much cache as it needs. Use __GL_SHADER_DISK_CACHE_SKIP_CLEANUP= 0 or 1 to disable / enable.
 
