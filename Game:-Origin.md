@@ -8,7 +8,13 @@ The following is a list of issues and workarounds found when using it under Wine
 
 ### Updates:
 
-We provide [this handy script](https://raw.githubusercontent.com/DrDoctor13/wine-origin-updater/master/updateorigin.sh) with all of our Origin installers. This is to be used *only when an Origin update is required*. To use it open a terminal and do: `./updateorigin.sh`
+Origin has a tendency to break when it requires an update so to help with this we provide [this handy script](https://github.com/DrDoctor13/wine-origin-updater) with all our Origin installers.
+
+<img src="https://i.imgur.com/3Bvvq5x.png" width="404" height="329">
+
+If you see this window close your Wine instance, open a terminal, and run: `./updateorigin.sh`
+
+The script can be found in the `drive_c/Program Files (x86)/Origin` folder.
 
 Thanks to DrDoctor13/WhatTheBuck for creating this! More detailed instructions can be found by [following this link.](https://github.com/DrDoctor13/wine-origin-updater#wine-origin-updater) 
 
