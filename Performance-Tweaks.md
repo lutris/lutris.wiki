@@ -5,7 +5,7 @@ Test for yourself!! Some installers use some of the tweaks. You should always te
 Sometimes games work different if they see a different Wine version set. Change it with "Wine Configuration".
 
 ## DXVK
-DX11 translated into Vulkan, see [How to: DXKV](https://github.com/lutris/lutris/wiki/How-to:-DXVK).
+DX11 translated into Vulkan, see [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).
 
 ## Wine-PBA for DX with OpenGL
 This optimization has no effect with Vulkan games. A big performance gain for any other game is [Wine-PBA](https://github.com/acomminos/wine-pba). Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
