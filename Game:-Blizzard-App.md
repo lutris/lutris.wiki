@@ -67,8 +67,8 @@ Blizzard Agent went to sleep:
 </details>
 <br>
 
-There are 4 things you can try:
-1. (Only for Overwatch installer): close the game, press square to stop all processes in the prefix, and then right click on the game and choose `Execute Script` in the context menu. Launch the game again and the sleeping agent dialog should disappear after some time.
+Here is what you can try:
+1. Use wine version 3.20 or newer.
 2. Close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
 
 `killall Agent.exe Battle.net.exe wineserver` 
