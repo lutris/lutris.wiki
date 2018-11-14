@@ -26,7 +26,7 @@ If your game uses DXVK, you can tweak it to make it run smoother. You only need 
 
 This optimization solve most stuttering problems in any game. The most important options to tweak inside of the game are "Limit FPS" and "V-Sync".
 
-## NVidia GPU only optimization
+## NVIDIA GPU only optimization
 For NVidia users. Environment variables can be set per game in Configure > System Options > Environment variabables. Latest driver for NVidia helps. Right now 396.54.06 (Vulkan Beta). Though latest driver could freeze if you get too much fps, and you have flipping enabled without vsync.
 
 ### __GL_THREADED_OPTIMIZATION
