@@ -26,7 +26,7 @@ These dependencies you usually get from other software you install, but it could
 * Ubuntu / Debian: libsqlite3-0:i386
 * Fedora: sqlite2.i686 sqlite2.x86_64 
 * Gentoo: sqlite
-* Arch Linux: lib32-sqlite (Need the multilib repo activated in /etc/pacman.conf)
+* Arch Linux: lib32-sqlite (Need the multilib repo activated in /etc/pacman.conf), lib32-libpulse
 * Solus: sqlite3 sqlite3-32bit
 * Other distros: Something like that (your debug will complain)
 
