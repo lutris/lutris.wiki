@@ -13,7 +13,7 @@ Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and ga
 ### DXVK dependencies
 If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
 
-### Additional dependencies required for Battle.net online access:
+### Additional dependencies required specifically for Battle.net:
 These dependencies may already be installed on your system, but it won't hurt to ensure you have them.
 * Ubuntu: `libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libsqlite3-0:i386`
 * Arch: `lib32-gnutls lib32-libldap lib32-libgpg-error lib32-sqlite lib32-libpulse`
