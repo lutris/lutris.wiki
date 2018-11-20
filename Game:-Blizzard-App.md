@@ -13,21 +13,14 @@ Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and ga
 ### DXVK dependencies
 If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
 
-### System dependencies required for Battle.net online access:
-* Ubuntu: `libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386`
-* Arch: `lib32-gnutls lib32-libldap lib32-libgpg-error`
-* Fedora: `gnutls gnutls-devel openldap openldap-devel libgpg-error` (Both i686 and x86_64 versions)
-* Solus: `libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel openldap-devel openldap-32bit-devel libgpg-error-devel libgpg-error-32bit libgpg-error-32bit-devel`
+### Additional dependencies required for Battle.net online access:
+These dependencies may already be installed on your systems, but it doesn't hurt to ensure you have them.
+* Ubuntu: `libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libsqlite3-0:i386`
+* Arch: `lib32-gnutls lib32-libldap lib32-libgpg-error lib32-sqlite lib32-libpulse`
+* Fedora: `gnutls gnutls-devel openldap openldap-devel libgpg-error sqlite2.i686 sqlite2.x86_64` (Both i686 and x86_64 versions)
+* Solus: `libgnutls libgnutls-devel libgnutls-32bit libgnutls-32bit-devel openldap-devel openldap-32bit-devel libgpg-error-devel libgpg-error-32bit libgpg-error-32bit-devel sqlite3 sqlite3-32bit`
 * OpenSuse: `libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error` (Or libgpg-error.so.0)
-* Gentoo: `gnutls libgpg-error`
-
-## Other dependencies
-These dependencies you usually get from other software you install, but it could still be missing on a fresh install:
-* Ubuntu / Debian: `libsqlite3-0:i386`
-* Arch Linux: `lib32-sqlite lib32-libpulse` (Need the multilib repo activated in /etc/pacman.conf)
-* Fedora: `sqlite2.i686 sqlite2.x86_64`
-* Solus: `sqlite3 sqlite3-32bit`
-* Gentoo: `sqlite`
+* Gentoo: `gnutls libgpg-error sqlite`
 
 ## Issues with Blizzard App
 Even though Blizzard App usually works perfectly for installing and launching games when you have the above dependencies installed, there are some things to note.
