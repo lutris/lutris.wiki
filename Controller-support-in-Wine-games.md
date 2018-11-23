@@ -6,6 +6,7 @@
 * Life Is Strange
 * Little Witch Academia: Chamber of Time
 * Sonic Adventure DX (Steam)
+* Killer is Dead - Nightmare Edition
 * Mass Effect: Andromeda
 * Ghostbusters: The Video Game <sup>1</sup> 
 * Oddworld: Stranger's Wrath HD <sup>1</sup>
