@@ -1,7 +1,9 @@
-# Blizzard App
-Blizzard App is the game launcher for Blizzard. It works with DX11, and expects you to use Windows 7 or higher, or it will start complaining that your operating system is too old.
+# Battle.Net
+Battle.Net is the game launcher for Blizzard and Activision games.<br>
 
-## Dependencies for Blizzard App
+**_Note: Battle.Net won't work correctly if it was installed on an NTFS partition. Please choose an Ext4 drive as destination instead._**
+
+## Dependencies for Battle.Net
 
 ### Wine dependencies
 Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and games.
@@ -22,8 +24,8 @@ These dependencies may already be installed on your system, but it won't hurt to
 * OpenSuse: `libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error` (Or libgpg-error.so.0)
 * Gentoo: `gnutls libgpg-error sqlite`
 
-## Issues with Blizzard App
-Even though Blizzard App usually works perfectly for installing and launching games when you have the above dependencies installed, there are some things to note.
+## Issues with Battle.Net
+Even though Battle.Net usually works perfectly for installing and launching games when you have the above dependencies installed, there are some things to note.
 
 ### The installer freezes at ~25% and then returns an error
 This is caused by broken or missing installation of 32-bit `nvidia-utils` (or `mesa`). 
@@ -31,17 +33,17 @@ This is caused by broken or missing installation of 32-bit `nvidia-utils` (or `m
 It's a very common problem among users who attemped to install Nvidia driver using `.run` file. To fix it, it's suggested to _completely_ reinstall your system and get drivers from repositories instead.
 
 ### A required DLL could not be found
-If using OpenGL: Make sure you have 32 bit drivers installed (Blizzard App is 32 bit)
+If using OpenGL: Make sure you have 32 bit drivers installed (Battle.Net is 32 bit)
 
 If using DXVK, and it works with OpenGL: Make sure you install Vulkan correctly, including 32 bit.
 
 ### Spinning Icon, no login buttons
-Go to options for Blizzard App - disable hardware acceleration.
+Go to options for Battle.Net - disable hardware acceleration.
 
 You might also have success if you try [deleting the app's cache directory](https://us.battle.net/support/en/article/34721), which will be in the wine prefix's `drive_c/ProgramData/` directory.
 
 ### Black screen when starting game
-Go to options for Blizzard App - disable streaming
+Go to options for Battle.Net- disable streaming
 
 ### Sleeping Agent / issues with installing / updating :
 <details>
@@ -61,11 +63,11 @@ Blizzard Agent went to sleep:
 
 Here is what you can try:
 1. Use wine version 3.20 or newer.
-2. Close Blizzard App fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
+2. Close Battle.Net fully and wait a bit until all its processes exit. But just in case, terminate Battle.Net, Agent.exe and wineserver with: 
 
 `killall Agent.exe Battle.net.exe wineserver` 
 
-Then, inside the prefix Blizzard App is installed in, find `drive_c/ProgramData` folder and delete `Battle.net`. Open Blizzard App again and wait a little bit, the error should disappear.
+Then, inside the prefix Battle.Net is installed in, find `drive_c/ProgramData` folder and delete `Battle.net`. Open Battle.Net again and wait a little bit, the error should disappear.
 
 To restore your existing game installations  after this, simply open Settings>Game Install/Update and click "Scan for Games".
 
@@ -82,7 +84,7 @@ The following .exes will throw errors:
 
 You can just close the error. If you want to get rid of the errors, use winetricks and change a setting "nocrashdialog".
 
-## Limit FPS ingame from Blizzard App
+## Limit FPS ingame from Battle.Net
 See: https://us.battle.net/support/en/article/32248
 
 ## 32-bit Nvidia
