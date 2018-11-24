@@ -1,5 +1,7 @@
 # Overwatch on Linux (Wine)
-Works fully under Linux now, with a performance hit from translating DX11 into OpenGL or Vulkan (with DXVK).
+Works fully under Linux now, with a performance hit from translating DX11 into Vulkan.<br>
+
+**_Note: The game won't work correctly if it was installed on an NTFS partition. Please choose an Ext4 drive as destination instead._**
 
 ### Wine dependencies
 Wine dependencies are **REQUIRED** for proper functionality of Overwatch, Battle.Net and other games.
