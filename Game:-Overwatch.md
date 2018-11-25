@@ -20,7 +20,7 @@ Works with NVidia/AMD. Intel is unknown. It should work with Skylake and newer, 
 * Requires Vulkan 32/64 bit installed for DXVK and latest NVIDIA drivers (as of September 14th 2018, it's 396.54).
 * You might need to disable flipping for Overwatch to not freeze. See nvidia-settings.
 
-### AMD
+### AMD/Intel
 LLVM 6.0 is broken. LLVM 7.0 and higher is suggested. Preferably, use mesa-git.
 
 ## Blizzard App
