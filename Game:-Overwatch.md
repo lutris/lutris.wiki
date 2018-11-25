@@ -13,18 +13,15 @@ Wine dependencies are **REQUIRED** for proper functionality of Overwatch, Battle
 If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
 
 ## GPU
-Works with NVidia/AMD, Intel won't work.
+Works with NVidia/AMD. Intel is unknown. It should work with Skylake and newer, but no guarantees.
 * OpenGL: Requires OpenGL 4.5 or higher. Check with glxinfo | grep version (glxinfo command from mesa-demos package).
 
 ### Nvidia
 * Requires Vulkan 32/64 bit installed for DXVK and latest NVIDIA drivers (as of September 14th 2018, it's 396.54).
-* You might need to disable flipping for Overwatch to not freeze. See nvidia-settings (framelimit can work aswell).
+* You might need to disable flipping for Overwatch to not freeze. See nvidia-settings.
 
 ### AMD
-The options right now are: 
-1) Wine pba-3.3 with MESA_GL_VERSION_OVERRIDE=4.0COMPAT. Anything over 3.3 can't be used until the pink bug in mesa gets fixed (for which I can't find a bug report so idk - someone find it and edit this page). To get Blizzard App to work with 3.3, set `mscvcp140` and `vcruntime140` to `native,builtin`. This will work, but the Blizzard App will load very very very slooooow. You can also bypass Blizzard App and start Overwatch.exe directly (and update Overwatch with a standalone Blizzard App on Staging 3.9 when needed)
-2) Latest wine with DXVK, but only with llvm 5.x.x because with 6 Overwatch hangs (https://github.com/doitsujin/dxvk/issues/252)
-3) Update June 8th 2018: Mesa 18.1.1 with LLVM 6.0.0 and DXVK 0.54 works.
+LLVM 6.0 is broken. LLVM 7.0 and higher is suggested. Preferably, use mesa-git.
 
 ## Blizzard App
 Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
