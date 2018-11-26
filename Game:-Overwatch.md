@@ -21,7 +21,7 @@ Works with NVidia/AMD. Intel is unknown. It should work with Skylake and newer, 
 * You might need to disable flipping for Overwatch to not freeze. See nvidia-settings.
 
 ### AMD/Intel
-LLVM 6.0 is broken. LLVM 7.0 and higher is suggested. Preferably, use mesa-git.
+Use RADV (vulkan-radeon) Vulkan driver, and LLVM 7.0 or higher is suggested (LLVM 6.0 is broken). Preferably, use mesa-git.
 
 ## Blizzard App
 Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
