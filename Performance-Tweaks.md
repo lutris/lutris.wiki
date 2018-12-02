@@ -1,19 +1,8 @@
 # Performance Tweaks
 Test for yourself!! Some installers use some of the tweaks. You should always test what works best for your own system.
 
-## Changing Windows version
-Sometimes games work different if they see a different Wine version set. Change it with "Wine Configuration".
-
-## DXVK
+## Enable DXVK
 DX11 translated into Vulkan, see [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).
-
-## Wine-PBA for DX with OpenGL
-This optimization has no effect with Vulkan games. A big performance gain for any other game is [Wine-PBA](https://github.com/acomminos/wine-pba). Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
-* __PBA_GEO_HEAP (default: 512)
-* __PBA_CB_HEAP (default: 128 - not needed on DX9)
-If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
-
-If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it. Also, if PBA_DISABLE=1 is set, means PBA is disabled, to enable PBA, set it to 0. (From esync-3.16 builds, we reverse this logic, and use PBA_ENABLE=1 to turn it on).
 
 ## Enable Game Mode
 Game Mode set your CPU gobernor to max performance while you are playing, and can improve FPS in some cases. It's automatically enabled for all your games when you have game mode installed on your system. The only thing to have in consideration is that you must install gamemode, and and lib32-gamemode. If you can't install this libraries, make sure your operative system has multiarch (ubuntu) or multilib (arch linux) enabled. You need Lutris 0.4.23 or upper. More information available [here](https://github.com/FeralInteractive/gamemode).
@@ -25,6 +14,17 @@ If your game uses DXVK, you can tweak it to make it run smoother. You only need 
 * You get the same amount of FPS as your screen refresh rate + 5 (65FPS). Having more FPS than that has no effect at all.
 
 This optimization solve most stuttering problems in any game. The most important options to tweak inside of the game are "Limit FPS" and "V-Sync".
+
+## Wine-PBA for DX with OpenGL
+This optimization has no effect with Vulkan games. A big performance gain for any other game is [Wine-PBA](https://github.com/acomminos/wine-pba). Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
+* __PBA_GEO_HEAP (default: 512)
+* __PBA_CB_HEAP (default: 128 - not needed on DX9)
+If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
+
+If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it. Also, if PBA_DISABLE=1 is set, means PBA is disabled, to enable PBA, set it to 0. (From esync-3.16 builds, we reverse this logic, and use PBA_ENABLE=1 to turn it on).
+
+## Changing Windows version
+Sometimes games work different if they see a different Wine version set. Change it with "Wine Configuration".
 
 ## NVIDIA GPU only optimization
 For NVidia users. Environment variables can be set per game in Configure > System Options > Environment variabables. Latest driver for NVidia helps. Right now 396.54.06 (Vulkan Beta). Though latest driver could freeze if you get too much fps, and you have flipping enabled without vsync.
