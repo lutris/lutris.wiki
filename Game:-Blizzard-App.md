@@ -1,7 +1,8 @@
 # Battle.Net
 Battle.Net is the game launcher for Blizzard and Activision games.<br>
 
-**_Note: Battle.Net won't work correctly if it was installed on an NTFS or BTRFS partition. Please choose an Ext4 drive as destination instead._**
+## Important Note! 
+**_Battle.Net won't work correctly if it was installed on an NTFS or BTRFS partition. Please choose an Ext4 drive as destination instead._**
 
 ## Dependencies for Battle.Net
 
