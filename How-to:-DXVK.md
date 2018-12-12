@@ -9,7 +9,8 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - Wine >= 3.10
 - [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
-- [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support) With AMD you can check which driver is used by running <br> `lspci -k`. If `radeon` is displayed your system **will not** be able to use DXVK.
+- [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support) With AMD you can check which driver is used by running `lspci -k`. If `radeon` is shown to be **in use** your system **will not** be able to use DXVK.<br>
+With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
 - Vulkan loader, **both** 64-bit and 32-bit.
 
 ## Installing Vulkan:
