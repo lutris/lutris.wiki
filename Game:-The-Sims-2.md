@@ -23,4 +23,3 @@ At the first launch, The Sims 2 will start in fullscreen and quite low resolutio
 * Almost all thumbnails and family previews render incorrectly (can be fixed [using a mod](https://github.com/tannisroot/installer-fixes/raw/master/sims2_fixes.tar.xz))
 * Changing resolution on public lots may result in a black screen. Avoid doing that and simply change it in the town mode.
 * Icons above sim’s head (like the one you get for a new friend) cause temporary polygon explosion. 
-* The game may fail to launch with Origin-In-Game enabled. Please disable it in Origin's preferences to launch The Sims 2.
