@@ -20,7 +20,7 @@ In some cases, The Sims 2 may not be able to start due to Orign In-Game not work
 At the first launch, The Sims 2 will start in fullscreen and quite low resolution (1024:768), so for your first time, you may want to run it in a windowed mode. To do that, simply open the game preferences and in the argument area, enter `-W`.
 
 ## Known Issues
-* Almost all thumbnails and family previews render incorrectly.
+* Almost all thumbnails and family previews render incorrectly (can be fixed [using a mod](https://github.com/tannisroot/installer-fixes/raw/master/sims2_fixes.tar.xz))
 * Changing resolution on public lots may result in a black screen. Avoid doing that and simply change it in the town mode.
 * Icons above sim’s head (like the one you get for a new friend) cause temporary polygon explosion. 
 * The game may fail to launch with Origin-In-Game enabled. Please disable it in Origin's preferences to launch The Sims 2.
