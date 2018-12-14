@@ -44,7 +44,7 @@ Changes to your mouse sensitivity via xset can also cause issues, so make sure t
 <br>To permanently fix that, either enable **Borderless Windowed** mode, or keep it in Fullscreen and simply add<br>
 `WindowedHeight = "1080"`
 `WindowedWidth = "1920"`<br>
-lines under `[Render.13]` in the configuration file located in <br>`~Games/overwatch/drive_c/users/alex/My Documents/Overwatch/Settings/`<br>This may also help with mouse issues mentioned above. Example:
+lines under `[Render.13]` in the configuration file located in <br>`~Games/overwatch/drive_c/users/USERNAME/My Documents/Overwatch/Settings/`<br>This may also help with mouse issues mentioned above. Example:
 
   ![](https://i.imgur.com/wcz8YuA.png?1)
 
