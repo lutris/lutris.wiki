@@ -28,15 +28,18 @@ These dependencies may already be installed on your system, but it won't hurt to
 ## Issues with Battle.Net
 Even though Battle.Net usually works perfectly for installing and launching games when you have the above dependencies installed, there are some things to note.
 
+### The installer window does not show up, installation is stuck
+Usually it's caused by missing wine dependencies, but sometimes it's a result of an unknown bug in KDE.
+There are no known workarounds to this, so the only solution is to use another DE.
+
 ### The installer freezes at ~25% and then returns an error
 This is caused by broken or missing installation of 32-bit `nvidia-utils` (or `mesa`). 
 
 It's a very common problem among users who attemped to install Nvidia driver using `.run` file. To fix it, it's suggested to _completely_ reinstall your system and get drivers from repositories instead.
 
 ### A required DLL could not be found
-If using OpenGL: Make sure you have 32 bit drivers installed (Battle.Net is 32 bit)
-
-If using DXVK, and it works with OpenGL: Make sure you install Vulkan correctly, including 32 bit.
+If the message appears when DXVK is in use, and it works with DXVK disabled, make sure you installed Vulkan correctly, including 32 bit packages. Thi
+If the issue persists, try removing Lutris's DXVK catalog in `.local/share/lutris/runtime/dxvk` (.local is a hidden folder inside your `Home` directory).
 
 ### Spinning Icon, no login buttons
 Go to options for Battle.Net - disable hardware acceleration.
