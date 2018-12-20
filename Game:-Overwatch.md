@@ -40,6 +40,8 @@ Blizzard App will be installed when you install Overwatch from: https://lutris.n
 `wmctrl -r Overwatch -e 0,180,140,1792,1008`
 Changes to your mouse sensitivity via xset can also cause issues, so make sure to reset everything to default when troubleshooting
  
+* On Vega cards, the hair on characters may appear broken. [Example](https://i.imgur.com/RmWCuCs.jpg) . This is caused by an issue in LLVM 7.0. Simply update to `mesa-git` and LLVM 8.0.
+
 * The game may start in a much smaller window than the resolution the game is set to. To quickly make it display at full resolution, press Alt+Enter 2 times.
 <br>To permanently fix that, either enable **Borderless Windowed** mode, or keep it in Fullscreen and simply add<br>
 `WindowedHeight = "1080"`
