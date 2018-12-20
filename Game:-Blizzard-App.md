@@ -37,6 +37,9 @@ This is caused by broken or missing installation of 32-bit `nvidia-utils` (or `m
 
 It's a very common problem among users who attemped to install Nvidia driver using `.run` file. To fix it, it's suggested to _completely_ reinstall your system and get drivers from repositories instead.
 
+### We're having trouble launching the Blizzard Update Agent
+Same issue as the previous one, caused by missing 32 bit `nvidia-utils` (or `mesa`).
+
 ### A required DLL could not be found
 If the message appears when DXVK is in use, and it works with DXVK disabled, make sure you installed Vulkan correctly, including 32 bit packages. Thi
 If the issue persists, try removing Lutris's DXVK catalog in `.local/share/lutris/runtime/dxvk` (.local is a hidden folder inside your `Home` directory).
