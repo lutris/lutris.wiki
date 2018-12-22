@@ -98,7 +98,7 @@ Vulkan is part of proprietary drivers on Gentoo.
 ## Using Locally Compiled DXVK and Nightly Builds
 
 1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
-2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > DXVK version: `foldername`
+2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > Type in DXVK version: `foldername`
 
 ![](https://i.imgur.com/1ZlroXv.png)
 
