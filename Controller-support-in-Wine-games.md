@@ -11,6 +11,8 @@
 * Ghostbusters: The Video Game <sup>1</sup> 
 * Oddworld: Stranger's Wrath HD <sup>1</sup>
 * Ultra Street Fighter IV
+* Need for Speed: Payback
+* Lego City Undercover
 
 <sup>1</sup> Mapped for Logitech Dual Action or other DInput joypad without analog triggers, XBox 360 mappings are messed up, one possible workaround is to use xboxdrv
 
