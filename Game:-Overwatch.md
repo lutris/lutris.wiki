@@ -54,4 +54,4 @@ lines under `[Render.13]` in the configuration file located in <br>`~Games/overw
 
   ![](https://i.imgur.com/7985pXP.png)
 
-* On nvidia cards to reduce input lag launch game with 'vblank_mode=0'
+* On nvidia cards to reduce input lag launch game with `vblank_mode=0`
