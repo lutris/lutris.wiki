@@ -53,3 +53,5 @@ lines under `[Render.13]` in the configuration file located in <br>`~Games/overw
 * There are problems with ultrawide support (21:9 aspect ratio) in [Wine/Overwatch](https://bugs.winehq.org/show_bug.cgi?id=42675#c11) so a workaround is required. Use wmctrl as shown here:
 
   ![](https://i.imgur.com/7985pXP.png)
+
+* On nvidia cards to reduce input lag launch game with 'vblank_mode=0'
