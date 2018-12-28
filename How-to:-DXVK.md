@@ -37,6 +37,10 @@ With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
 
 - AMD:
 
+_**Users of Ubuntu 18.04** (and derivatives of that Ubuntu version) with **non-Vega** graphics: since Ubuntu ships with LLVM version that is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. 
+**Same applies to Vega users**, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa) instead, and the requirement covers Ubuntu 18.10 too._
+
+
       sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 - Nvidia:
