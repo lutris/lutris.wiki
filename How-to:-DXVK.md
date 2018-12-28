@@ -21,13 +21,14 @@ With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
 
   https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
 
+- Nvidia:
+
+      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
+
 - AMD:
 
       sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-vulkan-icd-loader
 
-- Nvidia:
-
-      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
 
 #### Ubuntu (Ubuntu-based distros):
 
@@ -35,17 +36,19 @@ With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
 
       sudo dpkg --add-architecture i386
 
-- AMD:
-
-_**Users of Ubuntu 18.04** (and derivatives of that Ubuntu version) with **non-Vega** graphics: since Ubuntu ships with LLVM version that is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. 
-**Same applies to Vega users**, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa) instead, and the requirement covers Ubuntu 18.10 too._
-
-
-      sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 - Nvidia:
 
       sudo apt install libvulkan1 libvulkan1:i386 
+
+- AMD:
+
+_**Users of Ubuntu 18.04** (and derivatives of that Ubuntu version) with **non-Vega** graphics: since Ubuntu ships with LLVM version that is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. 
+**Same applies to Vega**, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa) instead, and the requirement covers Ubuntu 18.10 too._
+
+
+      sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+
 
 #### Gentoo Linux (Possibly same for Gentoo-based):
 
@@ -98,13 +101,6 @@ Vulkan is part of proprietary drivers on Gentoo.
 
 - Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
 </details>
-
-## Using Locally Compiled DXVK and Nightly Builds
-
-1. Place the x32 and x64 folders that you compiled in a new folder inside Lutris' DXVK folder. `~/.local/share/lutris/runtime/dxvk` 
-2. Right-click game in your library > Configure > Runner options > Make sure Enable DXVK is checked > Type in DXVK version: `foldername`
-
-![](https://i.imgur.com/1ZlroXv.png)
 
 ## DXVK Extras
 
