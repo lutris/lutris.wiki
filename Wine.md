@@ -9,7 +9,7 @@ sudo pacman -Sy wine-staging giflib lib32-giflib libpng lib32-libpng libldap lib
 ```
 
 ### Ubuntu/Linux Mint/Other Ubuntu derivatives
-Look for instructions on [WineHQ Ubuntu](https://wiki.winehq.org/Ubuntu) page
+Look for instructions on [WineHQ Ubuntu](https://wiki.winehq.org/Ubuntu) page.
 
 ### Solus
 Execute following command:
