@@ -1,27 +1,13 @@
 # Overwatch on Linux (Wine)
-Works fully under Linux now, with a performance hit from translating DX11 into Vulkan.<br>
 
 **_Note: The game won't work correctly if it was installed on an NTFS or BTRFS partition. Please choose an Ext4 drive as destination instead._**
 
 ### Wine dependencies
-Wine dependencies are **REQUIRED** for proper functionality of Overwatch, Battle.Net and other games.
-* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), install `wine-staging`:
-<br>`sudo pacman -S wine-staging`<br>
-* To get Wine dependencies on **any other distribution** (including **Ubuntu**, **Linux Mint**), install Wine Staging by following instructions [at WineHQ](https://wiki.winehq.org/Download).
+Wine dependencies are **required** for Overwatch to work. Please follow the instructions on [Wine](https://github.com/lutris/lutris/wiki/Wine) page to get them.
 
 ### DXVK dependencies
-If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
-
-## GPU
-Works with NVidia/AMD. Intel is unknown. It should work with Skylake and newer, but no guarantees.
-* OpenGL: Requires OpenGL 4.5 or higher. Check with glxinfo | grep version (glxinfo command from mesa-demos package).
-
-### Nvidia
-* Requires Vulkan 32/64 bit installed for DXVK and latest NVIDIA drivers (as of September 14th 2018, it's 396.54).
-* You might need to disable flipping for Overwatch to not freeze. See nvidia-settings.
-
-### AMD/Intel
-Use RADV (vulkan-radeon) Vulkan driver, and LLVM 7.0 or higher is suggested (LLVM 6.0 is broken). Preferably, use mesa-git.
+As the installer uses DXVK by default, please follow the instructions on this page: [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).<br>
+Otherwise, the game **will not work**.
 
 ## Blizzard App
 Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
