@@ -9,11 +9,11 @@ Wine dependencies are **required** for Overwatch to work. Please follow the inst
 As the installer uses DXVK by default, please follow the instructions on this page: [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).<br>
 Otherwise, the game **will not work**.
 
-## Blizzard App
-Blizzard App will be installed when you install Overwatch from: https://lutris.net/games/overwatch/. Make sure you have the dependencies for Blizzard App installed, see: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App). You use Blizzard App to install/update/start Overwatch.
+## Battle.Net
+Blizzard Battle.Net will be installed when you Lutris Installer for Overwatch.<br> To make it work properly, make sure you follow to instructions on: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App) page before attempting to install Overwatch.
 
 ## Known issues 
-- Sometimes, the game will not detect your native resolution properly and fallback to something much lower, resulting in a blurry image and cursor position not being correct. To fix that, use arrows keys/spacebar/enter to access settings menu and change to your real resolution.
+- Sometimes, the game will not detect your native resolution properly and fallback to something much lower, resulting in a blurry image and incorrect cursor position. To fix that, use arrows keys/spacebar/enter to access settings menu and change to your real resolution.
 - On the first launch with DXVK version, the game may stutter A LOT and have way worse FPS. This is only temporary and is a result of DXVK building shader cache in advance (using Lutris-provided state cache file). Be patient and the performance will be back to normal.
 - The stuttering may persist/reappear if you play with settings higher than Low or there was a release of new content. Just spectate your friends/play a bit and it will disappear.
 - Highlights won't save (results in error). To workaround that, switch the format to WebM, as the issue is MP4 specific.
