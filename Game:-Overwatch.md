@@ -3,7 +3,7 @@
 **_Note: The game won't work correctly if it was installed on an NTFS or BTRFS partition. Please choose an Ext4 drive as destination instead._**
 
 ### Wine dependencies
-Wine dependencies are **required** for Overwatch to work. Please follow the instructions on [Wine](https://github.com/lutris/lutris/wiki/Wine) page to get them.
+Wine dependencies are **required** for Overwatch to work. Please follow the instructions on [Wine Dependencies](https://github.com/lutris/lutris/wiki/Wine-Dependencies) page to get them.
 
 ### DXVK dependencies
 As the installer uses DXVK by default, please follow the instructions on this page: [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).<br>
