@@ -10,8 +10,8 @@ Battle.Net is the game launcher for Blizzard and Activision games.<br>
 Wine dependencies are **required** for Overwatch to work. Please follow the instructions on [Wine Dependencies](https://github.com/lutris/lutris/wiki/Wine-Dependencies) page to get them.
 
 ### DXVK dependencies
-As the installer uses DXVK by default, please follow the instructions on this page: [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).<br>
-Otherwise, the game **will not work**.
+As Battle.Net is a D3D11 app, and some installers use DXVK by default, it's required to install dependencies and right drivers for it. For instructions, refer to [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).<br>
+Otherwise, Battle.Net **may not work**.
 
 ### Additional dependencies required specifically for Battle.net:
 These dependencies may already be installed on your system, but it won't hurt to ensure you have them.
