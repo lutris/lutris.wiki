@@ -1,7 +1,9 @@
 # TLDR
 1. Output of `lutris -d`
 2. Neofetch
-3. Right-click the game in your Lutris library > Configure > Runner options > Output debugging info > Enabled. Output log can be found through Menubar > Game > View last game's log
+3. Output `glxinfo | grep OpenGL`(may require installation of additional package).
+4. Output of `vulkaninfo` if the game uses DXVK (may require installation of additional package).
+5. Right-click the game in your Lutris library > Configure > Runner options > Output debugging info > Enabled, then run it again. Output log can be found through Menubar > Game > View last game's log
 
 Send it via https://paste.ubuntu.com or a similar service.
 
@@ -15,6 +17,9 @@ We can't guess your problems from vague descriptions and/or screenshots alone. A
 
 To get output of an installation start Lutris through the terminal with `lutris -d`. When you install a game the terminal will contain information about the installation. Copy the logs to https://paste.ubuntu.com and post your link along with your issue to the forums or our Discord channel.
 
+## Graphics information
+To provide information about your graphics, drivers, etc, execute `glxinfo | grep OpenGL`. (`mesa-utils` on Ubuntu or `mesa-demos` on Arch is needed).<br.
+Additionally, if the game uses DXVK, also provide output of `vulaninfo` (`vulkan-utils` on Ubuntu or `vulkan-tools` on Arch is needed). If you don't know if the game uses DXVK, provide the output anyway.
 ## Debugging output for a game
 
 Logs can be found through the menubar > Game > View last game's log.
