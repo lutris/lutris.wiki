@@ -1,8 +1,21 @@
-When running Windows games on Linux [Wine](https://www.winehq.org/) is a necessity. Most of the time, you want to use the most recent version of Wine Staging, this should be the "best" Wine for your game. In specific cases you might need to run an older/patched version of Wine(Staging) for a game. These older/patched Wine versions are exactly what Lutris can provide for you. Installer scripts for certain games can make sure you get that older/patched Wine version for that specific game. You can manage these Wine versions installed on your system, by right clicking "Wine" and selecting "Manage Versions"
+While Lutris provides and uses its own Wine builds to run Windows games, it's still **necessary** to have Wine dependencies installed on your system. The easier way to get them is to install Wine _system-wide_.
 
-## Installing dependencies
-Wine is the base system to run Windows games. Some games require specific .dlls to be implemented in Wine. Since Wine is a re-implementation of the Windows API, the Wine implementation has its own dependencies. 
+## Distributions-specific instructions
 
-To avoid running into issues it is recommended you install Wine using your package manager. See [WineHQ](https://wiki.winehq.org/Download) for distribution specific details.
+###  Arch/Antergos/Manjaro/Other Arch derivatives
+First [enable multilib](https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib). Then, execute following command:
+```
+sudo pacman -Sy wine-staging giflib lib32-giflib libpng lib32-libpng libldap lib32-libldap gnutls lib32-gnutls mpg123 lib32-mpg123 openal lib32-openal v4l-utils lib32-v4l-utils libpulse lib32-libpulse alsa-plugins lib32-alsa-plugins alsa-lib lib32-alsa-lib libjpeg-turbo lib32-libjpeg-turbo sqlite lib32-sqlite libxcomposite lib32-libxcomposite libxinerama lib32-libxinerama ncurses lib32-ncurses opencl-icd-loader lib32-opencl-icd-loader libxslt lib32-libxslt libva lib32-libva gtk3 lib32-gtk3 gst-plugins-base-libs lib32-gst-plugins-base-libs vulkan-icd-loader lib32-vulkan-icd-loader cups samba
+```
 
-If Wine isn't installed on your system the Lutris provided Wine build will require the [Lutris-runtime](https://github.com/lutris/lutris/wiki/Lutris-Runtime) be enabled. The runtime is a collection of 64 and 32 bit Linux libraries often required by games. It is partly based on the Steam runtime and shares the same concept. However, the runtime doesn't provide every Wine dependency and because of this some games won't run. If you're having issues, try installing Wine on your system. This won't prevent you from using Wine builds provided by Lutris, however, having Wine installed system-wide provides necessary dependencies for all builds.
+### Ubuntu/Linux Mint/Other Ubuntu derivatives
+Look for instructions on [WineHQ Ubuntu](https://wiki.winehq.org/Ubuntu) page
+
+### Solus
+Execute following command:
+```
+sudo eopkg install wine wine-devel wine-32bit-devel winetricks
+```
+
+### Other distribution
+To get Wine on other distributions, consult with [WineHQ Download](https://wiki.winehq.org/Download) page.
