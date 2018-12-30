@@ -23,7 +23,7 @@ These dependencies may already be installed on your system, but it won't hurt to
 * Gentoo: `gnutls libgpg-error sqlite`
 
 ##  Known issues and troubleshooting
-Misconfigured systems and missing dependencies can cause issues with Battle.Net:
+Bugs, misconfigured systems and missing dependencies can sometimes cause issues with Battle.Net:
 
 ### The installer window does not show up, installation is stuck
 Usually it's caused by missing wine dependencies, but sometimes it's a result of an unknown bug in KDE.
