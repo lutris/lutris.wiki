@@ -7,14 +7,11 @@ Battle.Net is the game launcher for Blizzard and Activision games.<br>
 ## Dependencies for Battle.Net
 
 ### Wine dependencies
-Wine dependencies are **REQUIRED** for proper functionality of Battle.Net and games.
-<br>_**NOTE: While Lutris does provide its own Wine, it doesn't provide the dependencies for it by default.<BR>You NEED TO install them manually.**_
+Wine dependencies are **required** for Overwatch to work. Please follow the instructions on [Wine Dependencies](https://github.com/lutris/lutris/wiki/Wine-Dependencies) page to get them.
 
-* To get Wine dependencies on **Arch** and Arch-based distributions (**Antergos**, **Manjaro**), [enable multilib](https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib) and then install `wine-staging`:
-<br>`sudo pacman -S wine-staging`<br>
-* To get Wine dependencies on **any other distribution** (including **Ubuntu**, **Linux Mint**), install Wine Staging by follwing instructions [at WineHQ](https://wiki.winehq.org/Download).
 ### DXVK dependencies
-If you are using a DXVK or DXVK version of the installer, please get vulkan-loader dependencies as described in [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK). <br> They are **_required_** to make Battle.Net work.
+As the installer uses DXVK by default, please follow the instructions on this page: [How to: DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK).<br>
+Otherwise, the game **will not work**.
 
 ### Additional dependencies required specifically for Battle.net:
 These dependencies may already be installed on your system, but it won't hurt to ensure you have them.
@@ -25,8 +22,8 @@ These dependencies may already be installed on your system, but it won't hurt to
 * OpenSuse: `libgnutls.so.30 libgnutls-devel libgnutls.so.28 libldap libgpg-error` (Or libgpg-error.so.0)
 * Gentoo: `gnutls libgpg-error sqlite`
 
-## Issues with Battle.Net
-Even though Battle.Net usually works perfectly for installing and launching games when you have the above dependencies installed, there are some things to note.
+##  Known issues and troubleshooting
+Misconfigured systems and missing dependencies can cause issues with Battle.Net:
 
 ### The installer window does not show up, installation is stuck
 Usually it's caused by missing wine dependencies, but sometimes it's a result of an unknown bug in KDE.
@@ -41,7 +38,7 @@ It's a very common problem among users who attemped to install Nvidia driver usi
 Same issue as the previous one, caused by missing 32 bit `nvidia-utils` (or `mesa`).
 
 ### A required DLL could not be found
-If the message appears when DXVK is in use, and it works with DXVK disabled, make sure you installed Vulkan correctly, including 32 bit packages. Thi
+If the message appears when DXVK is in use, and it works with DXVK disabled, make sure you installed Vulkan correctly, including 32 bit packages.
 If the issue persists, try removing Lutris's DXVK catalog in `.local/share/lutris/runtime/dxvk` (.local is a hidden folder inside your `Home` directory).
 
 ### Spinning Icon, no login buttons
@@ -85,14 +82,9 @@ Try to change executable from `Battle.net Launcher.exe` to `Battle.net.exe`, and
 This can be caused by bad fonts (for example, `all-repository-fonts` from AUR). Try removing them.<br><br>
 It can also be caused by missing 32-bit Vulkan loader. Refer to [How-To:-DXVK](https://github.com/lutris/lutris/wiki/How-to:-DXVK) for instructions.
 ### Various .exe errors
-The following .exes will throw errors:
-* SystemSurvey.exe
-* Battle.net Helper.exe
 
-You can just close the error. If you want to get rid of the errors, use winetricks and change a setting "nocrashdialog".
-
-## Limit FPS ingame from Battle.Net
+## Limit FPS in-game from Battle.Net
 See: https://us.battle.net/support/en/article/32248
 
 ## 32-bit Nvidia
-When you install the nvidia-driver package, it might not necessarily install the 32-bit libraries, which is a problem because Battle.net is a 32-bit app. Check your distro documentation for the correct packages.
+When you install the nvidia-driver package, it might not necessarily install the 32-bit libraries, which is a problem because Battle.net is a 32-bit app. Check your distribution's documentation for the correct packages.
