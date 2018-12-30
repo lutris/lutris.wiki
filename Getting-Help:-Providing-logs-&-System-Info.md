@@ -27,3 +27,5 @@ Logs can be found through the menubar > Game > View last game's log.
 For Wine and Wine Steam you need to enable this manually:
 
 - Right-click game > Configure > Runner options > Output debugging info > Enabled.
+
+Then, run the game you're having trouble with to regenerate the log with updated level of debugging information.
