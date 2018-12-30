@@ -21,6 +21,12 @@ To add the PPA, execute following command:
 ```
 sudo add-apt-repository ppa:graphics-drivers/ppa
 ```
+
+First, enable 32-bit architecture:
+```
+sudo dpkg --add-architecture i386
+```
+
 Then, install the Nvidia 415.25 driver (latest as of December 30th 2018):
 ```
 sudo apt-get install nvidia-driver-415
@@ -30,6 +36,12 @@ Reboot to apply changes.
 - **AMD**:<br>
 
 Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. Same applies to Vega, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead, and the requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics, but not Vega.<br>
+
+First, enable 32-bit architecture:
+
+```
+sudo dpkg --add-architecture i386
+```
 
 To add stable Padoka PPA to Ubuntu 18.04 for **Non-Vega graphics**, execute following command:
 
