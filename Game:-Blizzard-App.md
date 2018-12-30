@@ -36,6 +36,7 @@ It's a very common problem among users who attemped to install Nvidia driver usi
 
 ### We're having trouble launching the Blizzard Update Agent
 Same issue as the previous one, caused by missing 32 bit `nvidia-utils` (or `mesa`).
+Also may be caused by not rebooting after installing drivers.
 
 ### A required DLL could not be found
 If the message appears when DXVK is in use, and it works with DXVK disabled, make sure you installed Vulkan correctly, including 32 bit packages.
