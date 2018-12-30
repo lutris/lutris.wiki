@@ -1,6 +1,6 @@
 While Lutris provides and uses its own Wine builds to run Windows games, it's still **necessary** to have Wine dependencies installed on your system. The easier way to get them is to install Wine _system-wide_.
 
-## Distributions-specific instructions
+## Distribution-specific instructions
 
 ###  Arch/Antergos/Manjaro/Other Arch derivatives
 First, [enable multilib](https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib). Then, execute following command:
