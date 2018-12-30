@@ -1,9 +1,10 @@
 # TLDR
 1. Output of `lutris -d`
 2. Neofetch
-3. Output `glxinfo | grep OpenGL`(may require installation of additional package) and optionally `nvidia-smi` (Nvidia-only)
+3. Output `glxinfo | grep OpenGL`(may require installation of additional package) and additionally `nvidia-smi` (Nvidia-only)
 4. Output of `vulkaninfo` if the game uses DXVK (may require installation of additional package).
 5. Right-click the game in your Lutris library > Configure > Runner options > Output debugging info > Enabled, then run it again. Output log can be found through Menubar > Game > View last game's log
+6. Optionally, a screenshot.
 
 Send it via https://paste.ubuntu.com or a similar service.
 
@@ -13,10 +14,12 @@ We cannot help you if you don't provide logs or your system info. Things like di
 
 We can't guess your problems from vague descriptions and/or screenshots alone. Adding a screenshot is fine, and sometimes helps to diagnose the problem, but that is usually only if we have seen the problem before.
 
+When you're done gathering the information, preferably copy and paste it to https://paste.ubuntu.com and post your link along with your issue to [our Discord channel on LGG server](https://discord.gg/C3uJjRD) or Lutris forums.
+
+
 ## Lutris debugging output
 
-To get output of an installation start Lutris through the terminal with `lutris -d`. When you install a game the terminal will contain information about the installation. Copy the logs to https://paste.ubuntu.com and post your link along with your issue to the forums or our Discord channel.
-
+To get output of an installation start Lutris through the terminal with `lutris -d`. When you install a game, the terminal will contain information about the installation. 
 ## Graphics information
 To provide information about your graphics, drivers, etc, execute `glxinfo | grep OpenGL`. (`mesa-utils` on Ubuntu or `mesa-demos` on Arch is needed), and also `nvidia-smi` if you have Nvidia graphics. Copy the output.<br.
 Additionally, if the game uses DXVK, also provide output of `vulaninfo` (`vulkan-utils` on Ubuntu or `vulkan-tools` on Arch is needed). If you don't know if the game uses DXVK, provide the output anyway.
