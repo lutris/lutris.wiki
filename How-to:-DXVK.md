@@ -9,9 +9,57 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - Wine >= 3.10
 - [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
-- [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support) With AMD you can check which driver is used by running `lspci -k`. If `radeon` is shown to be **in use** your system **will not** be able to use DXVK.<br>
-With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
+- [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support)
 - Vulkan loader, **both** 64-bit and 32-bit.
+
+## Getting supported drivers:
+### Ubuntu / Linux Mint / Other Ubuntu derivatives
+- **Nvidia**:<br>
+
+To get latest proprietary Nvidia drivers, it is necessary to add [Proprietary GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa).
+To add the PPA, execute following command:
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+```
+Then, install the Nvidia 415.25 driver (latest as of December 30th 2018):
+```
+sudo apt-get install nvidia-driver-415
+```
+Reboot to apply changes.
+
+- **AMD**:<br>
+
+Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. Same applies to Vega, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead, and the requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics, but not Vega.<br>
+
+To add stable Padoka PPA to Ubuntu 18.04 for **Non-Vega graphics**, execute following command:
+
+```
+sudo add-apt-repository ppa:graphics-drivers/ppa
+```
+For **Vega graphics**, add unstable Padoka PPA instead:
+```
+sudo add-apt-repository ppa:paulo-miguel-dias/mesa
+```
+
+Then, upgrade Mesa and LLVM:
+```
+sudo apt upgrade
+```
+
+Reboot to apply changes.
+
+
+_Note: With AMD graphics, only Ubuntu 18.04 and higher is supported._
+### Antergos / Manjaro / Arch derivatives
+- **Nvidia**:<br>
+
+Proprietary driver is required. To install, execute following command:
+```
+sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
+```
+- **AMD / Intel**:<br>
+
+No additional actions are required, right drivers should come out of the box.
 
 ## Installing Vulkan:
 
@@ -29,6 +77,7 @@ With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
 
       sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-vulkan-icd-loader
 
+- Intel:
 
 #### Ubuntu (Ubuntu-based distros):
 
@@ -42,9 +91,6 @@ With Nvidia, only proprietary driver is supported (Nouveau lacks Vulkan support)
       sudo apt install libvulkan1 libvulkan1:i386 
 
 - AMD:
-
-_**Users of Ubuntu 18.04** (and derivatives of that Ubuntu version) with **non-Vega** graphics: since Ubuntu ships with LLVM version that is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. 
-**Same applies to Vega**, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa) instead, and the requirement covers Ubuntu 18.10 too._
 
 
       sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
