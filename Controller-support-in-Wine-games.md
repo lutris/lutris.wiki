@@ -2,6 +2,7 @@
 
 * Burnout Paradise
 * Dirt 3
+* Cuphead
 * Nier: Automata
 * Life Is Strange
 * Little Witch Academia: Chamber of Time
