@@ -22,7 +22,7 @@ When you're done gathering the information, preferably copy and paste it to http
 To get output of an installation start Lutris through the terminal with `lutris -d`. When you install a game, the terminal will contain information about the installation. 
 ## Graphics information
 To provide information about your graphics, drivers, etc, execute `glxinfo | grep OpenGL`. (`mesa-utils` on Ubuntu or `mesa-demos` on Arch is needed), and also `nvidia-smi` if you have Nvidia graphics. Copy the output.<br.
-Additionally, if the game uses DXVK, also provide output of `vulaninfo` (`vulkan-utils` on Ubuntu or `vulkan-tools` on Arch is needed). If you don't know if the game uses DXVK, provide the output anyway.
+Additionally, if the game uses DXVK, also provide output of `vulaninfo` (`vulkan-tools` is needed). If you don't know if the game uses DXVK, provide the output anyway.
 ## Debugging output for a game
 
 Logs can be found through the menubar > Game > View last game's log.
