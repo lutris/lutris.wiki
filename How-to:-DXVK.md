@@ -7,75 +7,74 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 ## Requirements:
 
 - Wine >= 3.10
-- [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine) - Installing latest Wine-Staging into your system to pull in dependencies is recommended.
-- [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)
+- [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine) - Wine Staging is recommended
+- [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) - Note for Intel iGPU users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Anything older is only partial. Although some games might work nothing is guaranteed.
 - [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support)
 - Vulkan loader, **both** 64-bit and 32-bit.
 
 ## Getting supported drivers:
-### Ubuntu / Linux Mint / Other Ubuntu derivatives
-- **Nvidia**:<br>
 
-To get latest proprietary Nvidia drivers, it is necessary to add [Proprietary GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa).
-To add the PPA, execute following command:
-```
-sudo add-apt-repository ppa:graphics-drivers/ppa
-```
+### Ubuntu / Linux Mint / Other Ubuntu-based distros:
 
-First, enable 32-bit architecture:
-```
-sudo dpkg --add-architecture i386
-```
+- Nvidia:
 
-Then, install the Nvidia 415.25 driver (latest as of December 30th 2018):
-```
-sudo apt-get install nvidia-driver-415
-```
-Reboot to apply changes.
+Enable 32-bit architecture:
 
-- **AMD**:<br>
+    sudo dpkg --add-architecture i386
 
-Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. Same applies to Vega, except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead, and the requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics, but not Vega.<br>
+To get the latest Nvidia drivers it is necessary to add the [Proprietary GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa):
 
-First, enable 32-bit architecture:
+    sudo add-apt-repository ppa:graphics-drivers/ppa
 
-```
-sudo dpkg --add-architecture i386
-```
+Update to refresh packages:
 
-To add stable Padoka PPA to Ubuntu 18.04 for **Non-Vega graphics**, execute following command:
+    sudo apt update
 
-```
-sudo add-apt-repository ppa:graphics-drivers/ppa
-```
-For **Vega graphics**, add unstable Padoka PPA instead:
-```
-sudo add-apt-repository ppa:paulo-miguel-dias/mesa
-```
+Install the 415.25 driver (latest as of December 30th 2018):
 
-Then, upgrade Mesa and LLVM:
-```
-sudo apt upgrade
-```
+    sudo apt-get install nvidia-driver-415
 
 Reboot to apply changes.
 
+- AMD / Intel:
 
-_Note: With AMD graphics, only Ubuntu 18.04 and higher is supported._
-### Antergos / Manjaro / Arch derivatives
-- **Nvidia**:<br>
+Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add the [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. The same applies to Vega GPUs except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead. The requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics but not Vega.
+
+Enable 32-bit architecture:
+
+    sudo dpkg --add-architecture i386
+
+Add the stable Padoka PPA to Ubuntu 18.04 for **Non-Vega GPUs**:
+
+    sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+
+**Vega GPU users** add the unstable Padoka PPA instead:
+
+    sudo add-apt-repository ppa:paulo-miguel-dias/mesa
+
+Upgrade Mesa and LLVM:
+
+    sudo apt update && upgrade
+
+Reboot to apply changes.
+
+_Note: Only Ubuntu 18.04 and higher is supported for AMD graphics._
+
+### Arch / Antergos / Manjaro / Other Arch derivatives:
+
+- Nvidia:
 
 Proprietary driver is required. To install, execute following command:
-```
-sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
-```
-- **AMD / Intel**:<br>
 
-No additional actions are required, right drivers should come out of the box.
+    sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
+
+- AMD / Intel:
+
+No additional actions are required. The proper drivers should come out of the box.
 
 ## Installing Vulkan:
 
-#### Arch (Antegros/Manjaro):
+#### Arch / Antegros / Manjaro / Other Arch derivatives:
 
 - Enable multilib: 
 
@@ -87,13 +86,15 @@ No additional actions are required, right drivers should come out of the box.
 
 - AMD:
 
-      sudo pacman -S vulkan-radeon lib32-vulkan-radeon lib32-vulkan-icd-loader
+      sudo pacman -S vulkan-radeon lib32-vulkan-radeon vulkan-icd-loader lib32-vulkan-icd-loader
 
 - Intel:
 
-#### Ubuntu (Ubuntu-based distros):
+      sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
 
-- Enable 32-bit architecture:
+#### Ubuntu / Linux Mint / Ubuntu-based distros:
+
+- Enable 32-bit architecture (skip if you've already done this):
 
       sudo dpkg --add-architecture i386
 
@@ -102,7 +103,7 @@ No additional actions are required, right drivers should come out of the box.
 
       sudo apt install libvulkan1 libvulkan1:i386 
 
-- AMD:
+- AMD / Intel:
 
 
       sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
@@ -160,7 +161,11 @@ Vulkan is part of proprietary drivers on Gentoo.
 - Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
 </details>
 
-## DXVK Extras
+## DXVK Extras:
+
+#### Common issues when using DXVK:
+
+https://github.com/doitsujin/dxvk/wiki/Common-issues
 
 #### DXVK YouTube Playlist:
 
@@ -170,4 +175,4 @@ https://www.youtube.com/playlist?list=PLghCwIBikt5hqXHHlKKkA_bertuvcwjgl
 
 https://lutris.net/games/?q=DXVK&search-installers=on
 
-\*Disclaimer: Not all games listed are playable.
+_\*Disclaimer: Not all games listed are playable._
