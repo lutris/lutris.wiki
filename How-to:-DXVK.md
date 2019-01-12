@@ -54,7 +54,7 @@ Add the stable Padoka PPA to Ubuntu 18.04 for **Non-Vega GPUs**:
 
 Upgrade Mesa and LLVM:
 
-    sudo apt update && upgrade
+    sudo apt update && sudo apt upgrade
 
 Reboot to apply changes.
 
