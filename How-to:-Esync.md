@@ -21,7 +21,7 @@ Change `username` to your actual username. Once the file is edited, reboot for t
 
 >      username hard nofile 524288
 
-![https://i.imgur.com/Yv2Lnvy.png](https://i.imgur.com/Yv2Lnvy.png)
+**Using Esync Wine builds**
 
 Use our `esync` or `tkg` wine versions (it's recommended to use latest versions):
 
