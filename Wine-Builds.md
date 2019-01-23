@@ -23,3 +23,15 @@ This build uses the fullscreen patch from Proton to run older games at the nativ
 
 Contains a fix for The Sim 2, [disables wined3d-WINED3D_RS_COLORWRITEENABLE and wined3d-Indexed_Vertex_Blending patchsets](https://bugs.winehq.org/show_bug.cgi?id=8051)
 
+### tkg-starcitizen
+
+Fixes [performance issues](https://bugs.winehq.org/show_bug.cgi?id=46252) in Star Citizen
+
+### tkg-unity
+
+Fixes [networking/downloading issues](https://bugs.winehq.org/show_bug.cgi?id=45546) with Unity games such as Magic The Gathering: Arena.
+
+### tkg-oldnvidia-sims3 
+
+This build is only needed to play The Sims 3 on an [older Nvidia graphics card](https://bugs.winehq.org/show_bug.cgi?id=45361)
+
