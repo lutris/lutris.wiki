@@ -33,5 +33,5 @@ Fixes [networking/downloading issues](https://bugs.winehq.org/show_bug.cgi?id=45
 
 ### tkg-oldnvidia-sims3 
 
-This build is only needed to play The Sims 3 on an [older Nvidia graphics card](https://bugs.winehq.org/show_bug.cgi?id=45361)
+This build is only needed to play The Sims 3 on an [Nvidia graphics drivers older than 415.xx](https://bugs.winehq.org/show_bug.cgi?id=45361) 
 
