@@ -3,7 +3,7 @@ Lutris offers a few different Wine builds that can help in specific scenarios.
 
 ### tkg
 
-This is the base build we offer. Made by [@Tk-Glitch](https://github.com/Tk-Glitch), it contains both the [Staging](https://github.com/wine-staging/wine-staging) and [esync](https://github.com/zfigura/wine/tree/esync) patchsets, as well as a few other utility patches such as the fix to enabled Path of Exile DX11 to run. On older versions, you also have the [PBA](https://github.com/acomminos/wine-pba) patches (Wine 3.16 and lower). 
+This is the base build we offer. Made by [@Tk-Glitch](https://github.com/Tk-Glitch), it contains both the [Staging](https://github.com/wine-staging/wine-staging) and [esync](https://github.com/zfigura/wine/tree/esync) patchsets, as well as a few other utility patches such as the fix enabling Path of Exile to run in D3D11 mode. On older versions, you also have the [PBA](https://github.com/acomminos/wine-pba) patches (Wine 3.16 and lower). 
 This build also contains a patch to see the store page in the Steam client. All the builds beginning with "tkg" have all those patches.
  
 ### tkg-fo4
