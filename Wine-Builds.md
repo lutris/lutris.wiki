@@ -13,7 +13,7 @@ It also contains a patch to fix [Fallout 4 (and Skyrim) Script Extender](https:/
 
 ### tkg-nopulse
 
-This build disables pulseaudio in wine, which fixes some sound related issues (FIXME: which issues?).
+This build disables the staging pulseaudio patchset in wine, which fixes some sound issues on specific hardware and buggy Pulseaudio defaults of some distros. Your audio is glitchy whatever you've tried before? Give this build a go.
 
 ### tkg-protonified
 
