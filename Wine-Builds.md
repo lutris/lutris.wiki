@@ -17,7 +17,7 @@ This build disables pulseaudio in wine, which fixes some sound related issues (F
 
 ### tkg-protonified
 
-This build uses the fullscreen patch from Proton to run older games at the native desktop resolution (For example, games running only at 800x600 will be stretched to the native resolution, without deforming the aspect ratio)
+This build uses the fullscreen patch from Proton to run older games at the native desktop resolution (For example, games running only at 800x600 will be stretched to the native resolution, without deforming the aspect ratio). On supported setups, this also disable the desktop compositor (FIXME: Which compositors are compatible?)
 
 ### tkg-sims2
 
