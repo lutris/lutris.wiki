@@ -1,0 +1,25 @@
+Lutris offers a few different Wine builds that can help in specific scenarios.
+
+
+### tkg
+
+This is the base build we offer, it a build made by [@Tk-Glitch](https://github.com/Tk-Glitch), which contains the [Staging](https://github.com/wine-staging/wine-staging) and [esync](https://github.com/zfigura/wine/tree/esync). On older versions, you also have the [PBA](https://github.com/acomminos/wine-pba) patches (Wine 3.16 and lower). 
+This build also contains a patch to see the store page in the Steam client. All the builds beginning with "tkg" have all those patches.
+
+### tkg-fo4
+
+This builds contains a patch for a [Fallout 4 Direct Sound bug](https://bugs.winehq.org/show_bug.cgi?id=41271)
+It also contains a patch to fix [Fallout 4 (and Skyrim) Script Extender](https://github.com/hdmap/wine-hackery/tree/master/f4se)
+
+### tkg-nopulse
+
+This build disables pulseaudio in wine, which fixes some sound related issues (FIXME: which issues?).
+
+### tkg-protonified
+
+This build uses the fullscreen patch from Proton to run older games at the native desktop resolution (For example, games running only at 800x600 will be stretched to the native resolution, without deforming the aspect ratio)
+
+### tkg-sims2
+
+Contains a fix for The Sim 2, [disables wined3d-WINED3D_RS_COLORWRITEENABLE and wined3d-Indexed_Vertex_Blending patchsets](https://bugs.winehq.org/show_bug.cgi?id=8051)
+
