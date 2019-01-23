@@ -6,6 +6,12 @@ This Lutris Wiki features additional information on how to use Lutris.
 
 Lutris can interact with different systems, enhancing your gaming experience.
 
+### GOG
+
+Starting with the 0.5.0, you can connect your GOG account with the Lutris client. This will let you import your GOG library in Lutris and automatically download the games without having to get them from GOG.com.
+
+To connect your GOG account, open the "Import games" dialog and select the GOG tab. Here you will have a connect button which will let you enter your GOG credentials.
+
 ### Steam
 
 Running Lutris games from [Steam](http://store.steampowered.com/) allows you to easily both install and run games directly from [Steam Big Picture](http://store.steampowered.com/bigpicture). Perform the following steps to add Lutris games to Steam:
