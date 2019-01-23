@@ -3,7 +3,7 @@ Lutris offers a few different Wine builds that can help in specific scenarios.
 
 ### tkg
 
-This is the base build we offer, it's a build made by [@Tk-Glitch](https://github.com/Tk-Glitch), which contains the [Staging](https://github.com/wine-staging/wine-staging) and [esync](https://github.com/zfigura/wine/tree/esync) patches. On older versions, you also have the [PBA](https://github.com/acomminos/wine-pba) patches (Wine 3.16 and lower). 
+This is the base build we offer, it a build made by [@Tk-Glitch](https://github.com/Tk-Glitch), which contains the [Staging](https://github.com/wine-staging/wine-staging) and [esync](https://github.com/zfigura/wine/tree/esync) patches. On older versions, you also have the [PBA](https://github.com/acomminos/wine-pba) patches (Wine 3.16 and lower). 
 This build also contains a patch to see the store page in the Steam client. All the builds beginning with "tkg" have all those patches.
  
 ### tkg-fo4
@@ -17,7 +17,7 @@ This build disables pulseaudio in wine, which fixes some sound related issues (F
 
 ### tkg-protonified
 
-This build uses the fullscreen patch from Proton to run older games at the native desktop resolution (For example, games running only at 800x600 will be stretched to the native resolution, without deforming the aspect ratio). On supported setups, this also disable the desktop compositor (FIXME: Which compositors are compatible?)
+This build uses the fullscreen patch from Proton to run older games at the native desktop resolution (For example, games running only at 800x600 will be stretched to the native resolution, without deforming the aspect ratio). On supported setups, this also disable the desktop compositor (Kwin, Mutter, Compton and possibly other compositors are compatible)
 
 ### tkg-sims2
 
