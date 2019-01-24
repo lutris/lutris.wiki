@@ -1,4 +1,4 @@
-While Lutris provides and uses its own Wine builds to run Windows games, it's still **necessary** to have Wine dependencies installed on your system. The easier way to get them is to install Wine _system-wide_.
+While Lutris provides and uses its own Wine builds to run Windows games, it's still required to install all Wine dependencies on your system to ensure a working experience. The easiest way to get them is to install Wine system-wide through your package manager. The version of Wine installed should not matter, it is not even required for wine to be present as long as all dependencies are satisfied, although Lutris will display a warning message if it cannot detect an existing installation of Wine.
 
 ## Distribution-specific instructions
 
