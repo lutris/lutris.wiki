@@ -31,7 +31,14 @@ Fixes [performance issues](https://bugs.winehq.org/show_bug.cgi?id=46252) in Sta
 
 Fixes [networking/downloading issues](https://bugs.winehq.org/show_bug.cgi?id=45546) with Unity games such as Magic The Gathering: Arena.
 
-### tkg-oldnvidia-sims3 
+### tkg-oldnvidia-sims3
 
 This build is only needed to play The Sims 3 on an [Nvidia graphics drivers older than 415.xx](https://bugs.winehq.org/show_bug.cgi?id=45361) 
 
+### tkg-mwo
+
+This build is only needed to play Mechwarrior Online (https://mwomercs.com/forums/topic/268847-running-the-game-on-ubuntu-steam-play/page__st__20__p__6195387#entry6195387)
+
+### tkg-legacy
+
+This build is based on Wine-Staging 3.18 to enable PBA usage, but comes with Proton fullscreen hack and compositor bypass, as well as the 3.21/4.0 python patches enabling The Sims 4 to run.
