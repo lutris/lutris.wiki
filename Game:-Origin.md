@@ -6,7 +6,11 @@ The following is a list of issues and workarounds found when using it under Wine
 
 ## Issues with Origin:
 
-### Updates:
+**Update:** The following might not be necessary anymore. If you still have problems then go ahead and use the script.
+
+***
+
+### Updating Origin:
 
 Origin has a tendency to break when it requires an update so to help with this we provide [this handy script](https://github.com/DrDoctor13/wine-origin-updater) with all our Origin installers.
 
