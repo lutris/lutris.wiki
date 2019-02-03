@@ -14,14 +14,14 @@ We cannot help you if you don't provide logs or your system info. Things like di
 
 We can't guess your problems from vague descriptions and/or screenshots alone. Adding a screenshot is fine, and sometimes helps to diagnose the problem, but that is usually only if we have seen the problem before.
 
-When you're done gathering the information, preferably copy and paste it to https://paste.ubuntu.com and post your link along with your issue to [our Discord channel on LGG server](https://discord.gg/C3uJjRD) or Lutris forums.
+When you're done gathering the information, preferably copy and paste it to https://paste.ubuntu.com and post your link along with your issue to [our Discord server](https://discord.gg/Pnt5CuY) or [Lutris forums](https://forums.lutris.net/).
 
 
 ## Lutris debugging output
 
 To get output of an installation start Lutris through the terminal with `lutris -d`. When you install a game, the terminal will contain information about the installation. 
 ## Graphics information
-To provide information about your graphics, drivers, etc, execute `glxinfo | grep OpenGL`. (`mesa-utils` on Ubuntu or `mesa-demos` on Arch is needed), and also `nvidia-smi` if you have Nvidia graphics. Copy the output.<br.
+To provide information about your graphics, drivers, etc, execute `glxinfo | grep OpenGL`. (`mesa-utils` on Ubuntu or `mesa-demos` on Arch is needed), and also `nvidia-smi` if you have Nvidia graphics. Copy the output.
 Additionally, if the game uses DXVK, also provide output of `vulaninfo` (`vulkan-tools` is needed). If you don't know if the game uses DXVK, provide the output anyway.
 ## Debugging output for a game
 
