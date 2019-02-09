@@ -32,7 +32,7 @@ Update to refresh packages:
 
 Install the 415.27 driver (latest as of January 15th 2019):
 
-    sudo apt-get install nvidia-graphics-drivers-415
+    sudo apt-get install nvidia-driver-415
 
 Reboot to apply changes.
 
