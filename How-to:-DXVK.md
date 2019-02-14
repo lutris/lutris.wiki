@@ -173,6 +173,6 @@ https://www.youtube.com/playlist?list=PLghCwIBikt5hqXHHlKKkA_bertuvcwjgl
 
 #### Available DXVK Lutris Installers\*:
 
-https://lutris.net/games/?q=DXVK&search-installers=on
+https://lutris.net/games/?q=dxvk%3A+true&search-installers=on
 
 _\*Disclaimer: Not all games listed are playable._
