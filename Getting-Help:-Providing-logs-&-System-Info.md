@@ -10,7 +10,7 @@ Send it via https://paste.ubuntu.com or a similar service.
 
 # Providing info
 
-We cannot help you if you don't provide logs or your system info. Things like distro version, desktop environment, window manager, and graphics card/driver help us narrow down the issue you're having. Use [neofetch](https://github.com/dylanaraps/neofetch) to gather this information.
+We cannot help you if you don't provide logs or your system info. Things like distro version, desktop environment, window manager, and graphics card/driver help us narrow down the issue you're having.
 
 We can't guess your problems from vague descriptions and/or screenshots alone. Adding a screenshot is fine, and sometimes helps to diagnose the problem, but that is usually only if we have seen the problem before.
 
