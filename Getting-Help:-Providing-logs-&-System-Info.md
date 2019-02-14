@@ -1,11 +1,10 @@
 # TLDR
 
 1. Output of `lutris -d`
-2. Neofetch
-3. Output of `glxinfo | grep OpenGL` (may require installation of additional package) and additionally `nvidia-smi` (Nvidia-only)
-4. Output of `vulkaninfo` if the game uses DXVK (may require installation of additional package).
-5. Click the Configure button > Runner options > Output debugging info > Enabled and launch your game. Output log can be found by clicking the log button on the right sidebar.
-6. Optionally, a screenshot.
+2. Output of `glxinfo | grep OpenGL` (may require installation of additional package) and additionally `nvidia-smi` (Nvidia-only)
+3. Output of `vulkaninfo` if the game uses DXVK (may require installation of additional package).
+4. Click the Configure button > Runner options > Output debugging info > Enabled and launch your game. Output log can be found by clicking the log button on the right sidebar.
+5. Optionally, a screenshot.
 
 Send it via https://paste.ubuntu.com or a similar service.
 
