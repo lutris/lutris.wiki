@@ -40,11 +40,11 @@ Origin tends to have a tough time installing some things. Here's a list of worka
 
 - Directx fails to install when finalizing a download: 
 
-<img src="https://i.imgur.com/2j6y0u3.png">
-
   - Open `/drive_c/Program Files (x86)/Origin Games/Game Name/__Installer/directx/redist` and remove all the `.cab` files.
   - Only these three files should remain: `dsetup32.dll` `DSETUP.dll` and `DXSETUP.exe`
   - Proceed with the installation.
+
+<img src="https://i.imgur.com/2j6y0u3.png">
 
 - .NET fails to download (using FIFA 19 as an example):
 
