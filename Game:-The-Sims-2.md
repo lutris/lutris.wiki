@@ -20,6 +20,7 @@ In some cases, The Sims 2 may not be able to start due to Orign In-Game not work
 At the first launch, The Sims 2 will start in fullscreen and quite low resolution (1024:768), so for your first time, you may want to run it in a windowed mode. To do that, simply open the game preferences and in the argument area, enter `-W`.
 
 ## Known Issues
+* Sim models may explode if Sims 2 won't have your graphics card in its database (and it most certainly won't). To fix this, [save and copy this file](https://raw.githubusercontent.com/tannisroot/installer-fixes/master/userstartup.cheat) into `/home/alex/Games/the-sims-22/drive_c/users/alex/My Documents/EA Games/The Sims™ 2 Ultimate Collection/Config`. The folder inside `EA GAMES` may not be called `The Sims™ 2 Ultimate Collection` so adjust it according to what you have.
 * Almost all thumbnails and family previews render incorrectly (can be fixed [using a mod](https://github.com/tannisroot/installer-fixes/raw/master/sims2_fixes.tar.xz))
 * Changing resolution on public lots may result in a black screen. Avoid doing that and simply change it in the town mode.
 * Icons above sim’s head (like the one you get for a new friend) cause temporary polygon explosion. 
