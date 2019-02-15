@@ -36,9 +36,11 @@ Origin tends to have a tough time installing some things. Here's a list of worka
 
 - VCrun errors out:
 
-  - VCRun tends to fail when installing from Origin if the Lutris runtime is disabled. This can be avoided by making sure "Disable Lutris runtime" is unchecked in the game's system options tab <b>before</b> downloading any games that call for it.
+  - VCRun tends to fail when installing from Origin if the Lutris runtime is disabled. This can be avoided by making sure "Disable Lutris Runtime" is unticked in the game's system options tab <b>before</b> downloading any games that call for it.
 
 - Directx fails to install when finalizing a download: 
+
+<img src="https://i.imgur.com/2j6y0u3.png">
 
   - Open `/drive_c/Program Files (x86)/Origin Games/Game Name/__Installer/directx/redist` and remove all the `.cab` files.
   - Only these three files should remain: `dsetup32.dll` `DSETUP.dll` and `DXSETUP.exe`
