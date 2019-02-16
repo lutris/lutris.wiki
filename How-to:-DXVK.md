@@ -70,7 +70,9 @@ Proprietary driver is required. To install, execute following command:
 
 - AMD / Intel:
 
-No additional actions are required. The proper drivers should come out of the box.
+Only installation of 32-bit mesa is required:
+
+    sudo pacman -Sy lib32-mesa
 
 ## Installing Vulkan:
 
