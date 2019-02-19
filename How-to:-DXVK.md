@@ -58,7 +58,7 @@ Upgrade Mesa and LLVM:
 
 Reboot to apply changes.
 
-_Note: Only Ubuntu 18.04 and higher is supported for AMD graphics._
+_Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 ### Arch / Antergos / Manjaro / Other Arch derivatives:
 
