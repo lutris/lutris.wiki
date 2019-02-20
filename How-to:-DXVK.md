@@ -16,7 +16,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 
 ### Ubuntu / Linux Mint / Other Ubuntu-based distros:
 
-- Nvidia:
+#### Nvidia:
 
 Enable 32-bit architecture:
 
@@ -36,7 +36,7 @@ Install the 415.27 driver (latest as of January 15th 2019):
 
 Reboot to apply changes.
 
-- AMD / Intel:
+#### AMD / Intel:
 
 Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add the [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. The same applies to Vega GPUs except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead. The requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics but not Vega.
 
@@ -62,13 +62,13 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 ### Arch / Antergos / Manjaro / Other Arch derivatives:
 
-- Nvidia:
+#### Nvidia:
 
 Proprietary driver is required. To install, execute following command:
 
     sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
 
-- AMD / Intel:
+#### AMD / Intel:
 
 Only installation of 32-bit mesa is required:
 
@@ -82,15 +82,15 @@ Only installation of 32-bit mesa is required:
 
   https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
 
-- Nvidia:
+#### Nvidia:
 
       sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
 
-- AMD:
+#### AMD:
 
       sudo pacman -S vulkan-radeon lib32-vulkan-radeon vulkan-icd-loader lib32-vulkan-icd-loader
 
-- Intel:
+#### Intel:
 
       sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
 
@@ -101,11 +101,11 @@ Only installation of 32-bit mesa is required:
       sudo dpkg --add-architecture i386
 
 
-- Nvidia:
+#### Nvidia:
 
       sudo apt install libvulkan1 libvulkan1:i386 
 
-- AMD / Intel:
+#### AMD / Intel:
 
 
       sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
