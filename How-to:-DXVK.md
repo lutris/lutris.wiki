@@ -48,13 +48,17 @@ Add the stable Padoka PPA to Ubuntu 18.04 for **Non-Vega GPUs**:
 
     sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 
-**Vega GPU users** add the unstable Padoka PPA instead:
+**Vega GPU users** need to add the unstable Padoka PPA instead:
 
     sudo add-apt-repository ppa:paulo-miguel-dias/mesa
 
 Upgrade Mesa and LLVM:
 
     sudo apt update && sudo apt upgrade
+
+Install 32-bit mesa:
+
+    sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
 
 Reboot to apply changes.
 
