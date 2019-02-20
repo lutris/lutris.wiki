@@ -56,10 +56,6 @@ Upgrade Mesa and LLVM:
 
     sudo apt update && sudo apt upgrade
 
-Install 32-bit mesa:
-
-    sudo apt install mesa:i386
-
 Reboot to apply changes.
 
 _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
