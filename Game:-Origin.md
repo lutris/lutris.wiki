@@ -26,6 +26,16 @@ Thanks to DrDoctor13/WhatTheBuck for creating this! More detailed instructions c
 
 Origin's overlay, Origin In-Game, doesn't run well under Wine and because of this we recommend you disable it to avoid any potential issues. If a game requires it for certain features go ahead and enable it but no guarantees!
 
+### Blank window with i3 WM
+
+Origin is composed of multiple smaller windows so i3 will tile that making the main Origin window look empty.
+
+To fix this add the following to your i3 config file:
+
+```
+for_window [instance="origin.exe"] floating enable
+```
+
 ### Game Installs:
 
 Origin tends to have a tough time installing some things. Here's a list of workarounds:
