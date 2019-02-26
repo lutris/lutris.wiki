@@ -56,13 +56,13 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 Proprietary driver is required. To install, execute following command:
 
-    sudo pacman -Sy nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
+    sudo pacman -S nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
 
 #### AMD / Intel:
 
 Only installation of 32-bit mesa is required:
 
-    sudo pacman -Sy lib32-mesa
+    sudo pacman -S lib32-mesa
 
 ## Installing Vulkan:
 
