@@ -74,6 +74,6 @@ GPUScaler = "70.000000"
 GPUVenderID = "32902"
 ```
 
-- On Vega cards, the hair on characters may appear broken. [Example](https://i.imgur.com/RmWCuCs.jpg) . This is caused by an issue in LLVM 7.0. Simply update to `mesa-git` and LLVM 8.0.
+- On Vega cards, the hair on characters may appear broken. [Example](https://i.imgur.com/RmWCuCs.jpg). This is caused by an issue in LLVM 7.0. Simply update to `mesa-git` and LLVM 8.0.
 
 - To reduce input lag on Nvidia cards add vblank_mode=0 to System options. With `vblank_mode` being the key and `0` the value.
