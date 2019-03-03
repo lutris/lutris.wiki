@@ -11,7 +11,7 @@ This build also contains a patch to see the store page in the Steam client. All 
 This builds contains a patch for a [Fallout 4 Direct Sound bug](https://bugs.winehq.org/show_bug.cgi?id=41271)
 It also contains a patch to fix [Fallout 4 (and Skyrim) Script Extender](https://github.com/hdmap/wine-hackery/tree/master/f4se)
 
-### tkg-nopulse
+### tkg-nopulse - Deprecated
 
 This build disables the staging pulseaudio patchset in wine, which fixes some sound issues on specific hardware and buggy Pulseaudio defaults of some distros. Your audio is glitchy whatever you've tried before? Give this build a go.
 
@@ -23,7 +23,7 @@ This build uses the fullscreen patch from Proton to run older games at the nativ
 
 Contains a fix for The Sim 2, [disables wined3d-WINED3D_RS_COLORWRITEENABLE and wined3d-Indexed_Vertex_Blending patchsets](https://bugs.winehq.org/show_bug.cgi?id=8051)
 
-### tkg-starcitizen
+### tkg-starcitizen - Deprecated
 
 Fixes [performance issues](https://bugs.winehq.org/show_bug.cgi?id=46252) in Star Citizen
 
@@ -42,3 +42,5 @@ This build is only needed to play Mechwarrior Online (https://mwomercs.com/forum
 ### tkg-legacy
 
 This build is based on Wine-Staging 3.18 to enable PBA usage, but comes with Proton fullscreen hack and compositor bypass, as well as the 3.21/4.0 python patches enabling The Sims 4 to run.
+
+You can find the changelog for these builds [HERE](https://github.com/Tk-Glitch/PKGBUILDS/blob/master/wine-tkg-git/wine-tkg-profiles/wine-tkg-lutris.changelog).
