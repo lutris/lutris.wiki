@@ -1,4 +1,5 @@
 Lutris offers a few different Wine builds that can help in specific scenarios.
+You can find the changelog for these builds [here](https://github.com/Tk-Glitch/PKGBUILDS/blob/master/wine-tkg-git/wine-tkg-profiles/wine-tkg-lutris.changelog).
 
 
 ### tkg
@@ -10,37 +11,35 @@ This build also contains a patch to see the store page in the Steam client. All 
 
 This builds contains a patch for a [Fallout 4 Direct Sound bug](https://bugs.winehq.org/show_bug.cgi?id=41271)
 It also contains a patch to fix [Fallout 4 (and Skyrim) Script Extender](https://github.com/hdmap/wine-hackery/tree/master/f4se)
-
+ 
 ### tkg-nopulse - Deprecated
 
 This build disables the staging pulseaudio patchset in wine, which fixes some sound issues on specific hardware and buggy Pulseaudio defaults of some distros. Your audio is glitchy whatever you've tried before? Give this build a go.
-
+ 
 ### tkg-protonified
 
 This build uses the fullscreen patch from Proton to run older games at the native desktop resolution (For example, games running only at 800x600 will be stretched to the native resolution, without deforming the aspect ratio). On supported setups, this also disable the desktop compositor (Kwin, Mutter, Compton and possibly other compositors are compatible)
-
+ 
 ### tkg-sims2
 
 Contains a fix for The Sim 2, [disables wined3d-WINED3D_RS_COLORWRITEENABLE and wined3d-Indexed_Vertex_Blending patchsets](https://bugs.winehq.org/show_bug.cgi?id=8051)
-
+ 
 ### tkg-starcitizen - Deprecated
 
 Fixes [performance issues](https://bugs.winehq.org/show_bug.cgi?id=46252) in Star Citizen
-
+ 
 ### tkg-unity
 
 Fixes [networking/downloading issues](https://bugs.winehq.org/show_bug.cgi?id=45546) with Unity games such as Magic The Gathering: Arena.
-
+ 
 ### tkg-oldnvidia-sims3
 
 This build is only needed to play The Sims 3 on an [Nvidia graphics drivers older than 415.xx](https://bugs.winehq.org/show_bug.cgi?id=45361) 
-
+ 
 ### tkg-mwo
 
 This build is only needed to play Mechwarrior Online (https://mwomercs.com/forums/topic/268847-running-the-game-on-ubuntu-steam-play/page__st__20__p__6195387#entry6195387)
-
+ 
 ### tkg-legacy
 
 This build is based on Wine-Staging 3.18 to enable PBA usage, but comes with Proton fullscreen hack and compositor bypass, as well as the 3.21/4.0 python patches enabling The Sims 4 to run.
-
-You can find the changelog for these builds [HERE](https://github.com/Tk-Glitch/PKGBUILDS/blob/master/wine-tkg-git/wine-tkg-profiles/wine-tkg-lutris.changelog).
