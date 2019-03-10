@@ -16,7 +16,7 @@ Update to refresh packages:
 
     sudo apt update
 
-Install the 418.43 driver (latest as of Match 10th 2019):
+Install the 418.43 driver (latest as of March 10th 2019):
 
     sudo apt install nvidia-driver-418
 
