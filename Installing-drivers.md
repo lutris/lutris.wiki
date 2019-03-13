@@ -56,7 +56,7 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 Proprietary driver is required. To install, execute following command:
 
-    sudo pacman -S nvidia-dkms nvidia-utils lib32-nvidia-utils nvidia-settings
+    sudo pacman -S nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
 
 #### AMD / Intel:
 
