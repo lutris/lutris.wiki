@@ -1,4 +1,4 @@
-[Lutris](http://lutris.net) is an open gaming platform for Linux. It helps you install and manage your games in a unified interface. Our goal is to support every game which runs on Linux, from native to Windows games (via Wine) to emulators and browser games. The desktop application and the website are libre software, your contributions are welcome! More information in the [About](http://lutris.net/about/) page.
+[Lutris](http://lutris.net) is an open gaming platform for Linux. It helps you install and manage your games in a unified interface. Our goal is to support every game that runs on Linux, from native to Windows games (via Wine) to emulators and browser games. The desktop application and the website are libre software, your contributions are welcome! More information can be found in the [About](https://lutris.net/about/) page.
 
 This Lutris Wiki features additional information on how to use Lutris.
 
@@ -8,7 +8,7 @@ Lutris can interact with different systems, enhancing your gaming experience.
 
 ### GOG
 
-Starting with the 0.5.0, you can connect your GOG account with the Lutris client. This will let you import your GOG library in Lutris and automatically download the games without having to get them from GOG.com.
+Starting with the 0.5.0, you can connect your GOG account with the Lutris client. This will let you import your GOG library in Lutris and automatically download the games without having to get them from GOG.com yourself.
 
 To connect your GOG account, open the "Import games" dialog and select the GOG tab. Here you will have a connect button which will let you enter your GOG credentials.
 
