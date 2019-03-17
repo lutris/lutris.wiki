@@ -14,7 +14,9 @@ The following is a list of issues and workarounds found when using it under Wine
 
 Origin has a tendency to break when it requires an update so to help with this we provide [this handy script](https://github.com/DrDoctor13/wine-origin-updater) with all our Origin installers.
 
-<img src="https://i.imgur.com/3Bvvq5x.png" width="404" height="329">
+<p align="center">
+  <img width="404" height="329" src="https://i.imgur.com/3Bvvq5x.png">
+</p>
 
 If you see this window close your Wine instance, open a terminal, and run: `./updateorigin.sh`
 
@@ -54,7 +56,9 @@ Origin tends to have a tough time installing some things. Here's a list of worka
   - Only these three files should remain: `dsetup32.dll` `DSETUP.dll` and `DXSETUP.exe`
   - Proceed with the installation.
 
-<img src="https://i.imgur.com/2j6y0u3.png">
+<p align="center">
+  <img width="328" height="131" src="https://i.imgur.com/2j6y0u3.png">
+</p>
 
 - .NET fails to download (using FIFA 19 as an example):
 
@@ -62,3 +66,7 @@ Origin tends to have a tough time installing some things. Here's a list of worka
   - Place `vc_redist.x64.exe` into the dotnet redist folder `__Installer/dotnet/dotnet4client/redist`
   - Rename `dotNetFx40_Client_x86_x64.exe` to `dotNetFx40_Client_x86_x64.exe.bak` and rename `vc_redist.x64.exe` to `dotNetFx40_Client_x86_x64.exe`
   - Continue with your install
+
+<p align="center">
+  <img width="400" height="212" src="https://i.imgur.com/4aRPdGD.png">
+</p>
