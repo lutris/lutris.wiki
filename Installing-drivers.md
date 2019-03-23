@@ -52,6 +52,10 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 ### Arch / Antergos / Manjaro / Other Arch derivatives:
 
+Enable multilib: 
+
+  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
+
 #### Nvidia:
 
 Proprietary driver is required. To install, execute following command:
@@ -69,24 +73,6 @@ Only installation of 32-bit mesa is required:
 ### Requirements:
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) - Note for Intel iGPU users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Anything older is only partial. Although some games might work nothing is guaranteed.
 
-### Arch / Antegros / Manjaro / Other Arch derivatives:
-
-Enable multilib: 
-
-  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
-
-#### Nvidia:
-
-      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
-
-#### AMD:
-
-      sudo pacman -S vulkan-radeon lib32-vulkan-radeon vulkan-icd-loader lib32-vulkan-icd-loader
-
-#### Intel:
-
-      sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
-
 ### Ubuntu / Linux Mint / Ubuntu-based distros:
 
 Enable 32-bit architecture (skip if you've already done this):
@@ -102,6 +88,24 @@ Enable 32-bit architecture (skip if you've already done this):
 
 
       sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+
+### Arch / Antegros / Manjaro / Other Arch derivatives:
+
+Enable multilib (skip if you've already done this): 
+
+  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
+
+#### Nvidia:
+
+      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
+
+#### AMD:
+
+      sudo pacman -S vulkan-radeon lib32-vulkan-radeon vulkan-icd-loader lib32-vulkan-icd-loader
+
+#### Intel:
+
+      sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
 
 
 #### Gentoo Linux (Possibly same for Gentoo-based):
