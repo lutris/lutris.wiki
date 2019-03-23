@@ -16,7 +16,7 @@ If the value printed still says something like 4096, try the ulimits method belo
 
 
 **Modifying ulimits.conf**<br> 
-On Linux distributions not using Systemd or distributions using pam-limits.conf (Arch Linux, Fedora, ... ), you (with root privileges or `sudo`) need to edit `/etc/security/limits.conf`.<br>
+On Linux distributions not using Systemd or distributions using pam-limits.conf (Arch Linux, Fedora, Solus,... ), you (with root privileges or `sudo`) need to edit `/etc/security/limits.conf`.<br>
 Change `username` to your actual username. Once the file is edited, reboot for the changes to take effect, and verify by running `ulimit -Hn` to see the new limit (`524288`).
 
 >      username hard nofile 524288
