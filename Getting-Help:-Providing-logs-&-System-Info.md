@@ -2,7 +2,7 @@
 
 1. The file created by running `lutris --submit-issue` in a terminal.
 2. Output of `lutris -d`. Kill Lutris and run `lutris -d` through a terminal. Reproduce your problem and share the output.
-3. Debug log of your game. [Output log can be found by clicking the log button on the right sidebar.](#obtaining-log-files-for-games)
+3. Debug log of your game. [Output log can be found by clicking the log button on the right sidebar.](#obtaining-log-output-for-games)
 4. Optionally, a screenshot of the issue.
 
 Send your logs via https://paste.ubuntu.com or a similar service.
