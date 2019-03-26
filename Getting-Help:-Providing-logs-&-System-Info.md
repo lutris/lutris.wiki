@@ -1,6 +1,6 @@
 # What we need to help you (TLDR):
 
-1. The file created by running `lutris --submit-issue` in a terminal
+1. The file created by running `lutris --submit-issue` in a terminal.
 2. Output of `lutris -d`. Kill Lutris and run `lutris -d` through a terminal. Reproduce your problem and share the output.
 3. Debug log of your game. [Output log can be found by clicking the log button on the right sidebar.](#obtaining-log-files-for-games)
 4. Optionally, a screenshot of the issue.
@@ -21,7 +21,7 @@ If, for some reason, one of our installers fails to install properly you can acq
 
 ## Obtaining log files for games
 
-Run the game until you encounter your issue to generate a log.
+Run your game until you encounter your issue. This generates a log which helps us narrow down your issue.
 
 Logs can be found by clicking the log button on the right sidebar:
 
@@ -30,4 +30,4 @@ Logs can be found by clicking the log button on the right sidebar:
 
 **Note:** You must enable output manually for Wine and WineSteam games before launching them. Otherwise they'll be filled with little to no information.
 
-<img src="https://cdn.discordapp.com/attachments/540589766811451392/558481590687236096/Peek_2019-03-22_05-43.gif"></img>
+![](https://cdn.discordapp.com/attachments/540589766811451392/558481590687236096/Peek_2019-03-22_05-43.gif)
