@@ -17,16 +17,16 @@ When you're done gathering the information upload it to https://paste.ubuntu.com
 
 ## Lutris debugging output
 
-If for some reason one of our installers fails to install properly you can acquire more information by using the debugging flag `-d`. Make sure Lutris isn't running and simply open a terminal with `lutris -d`. Share your log with us by using https://paste.ubuntu.com or any other similar service.
+If, for some reason, one of our installers fails to install properly you can acquire more information by using the debugging flag `-d`. Make sure Lutris isn't running and simply open a terminal with `lutris -d`. Share your log with us by using https://paste.ubuntu.com or any other similar service.
 
 ## Obtaining log files for games
 
-Run the game you're having trouble with to generate a log.
+Run the game until you encounter your issue to generate a log.
 
-Logs can be found by clicking the logs button on the right sidebar:
+Logs can be found by clicking the log button on the right sidebar:
 
-![](https://i.imgur.com/FgLtkPx.png)
-![](https://i.imgur.com/ivheBmT.png)
+![](https://i.imgur.com/4SBUFqy.png)
+![](https://i.imgur.com/oU1dUHx.png)
 
 **Note:** You must enable output manually for Wine and WineSteam games before launching them. Otherwise they'll be filled with little to no information.
 
