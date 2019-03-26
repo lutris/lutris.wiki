@@ -19,7 +19,7 @@ When you're done gathering the information upload it to https://paste.ubuntu.com
 
 If, for some reason, one of our installers fails to install properly you can acquire more information by using the debugging flag `-d`. Make sure Lutris isn't running and simply open a terminal with `lutris -d`. Share your log with us by using https://paste.ubuntu.com or any other similar service.
 
-## Obtaining log files for games
+## Obtaining log output for games
 
 Run your game until you encounter your issue. This generates a log which helps us narrow down your issue.
 
