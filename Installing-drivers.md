@@ -62,7 +62,7 @@ Enable multilib:
 To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
 
 <pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
-----------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
 [multilib]
 Include = /etc/pacman.d/mirrorlist</pre>
 
@@ -79,7 +79,7 @@ Enable multilib:
 To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
 
 <pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
-----------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
 [multilib]
 Include = /etc/pacman.d/mirrorlist</pre>
 
@@ -116,7 +116,7 @@ Enable multilib (skip if you've already done this):
 To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
 
 <pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
-----------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------
 [multilib]
 Include = /etc/pacman.d/mirrorlist</pre>
 
