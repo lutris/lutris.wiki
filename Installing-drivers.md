@@ -19,7 +19,7 @@ Update to refresh packages:
 
 _**Warning**: Please make sure your graphics card is supported by 418 driver before installing, as some older ones are not._
 _You can check it here: https://www.nvidia.com/download/driverResults.aspx/145182/en-us_<br>
-Install the 418.43 driver (latest as of March 10th 2019):
+Install the 418.56 driver (latest as of March 25th 2019):
 
     sudo apt install nvidia-driver-418
 
@@ -55,11 +55,18 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 ### Arch / Antergos / Manjaro / Other Arch derivatives:
 
-Enable multilib: 
-
-  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
-
 #### Nvidia:
+
+Enable multilib:
+
+To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
+
+<pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
+----------------------------------------------------------------------------------------------------------------------
+[multilib]
+Include = /etc/pacman.d/mirrorlist</pre>
+
+Then upgrade the system `sudo pacman -Syu` and install the desired multilib packages.
 
 Proprietary driver is required. To install, execute following command:
 
@@ -67,56 +74,70 @@ Proprietary driver is required. To install, execute following command:
 
 #### AMD / Intel:
 
+Enable multilib:
+
+To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
+
+<pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
+----------------------------------------------------------------------------------------------------------------------
+[multilib]
+Include = /etc/pacman.d/mirrorlist</pre>
+
+Then upgrade the system `sudo pacman -Syu` and install the desired multilib packages.
+
 Only installation of 32-bit mesa is required:
 
     sudo pacman -S lib32-mesa
 
 ## Installing Vulkan:
 
-### Requirements:
+**Requirements:**
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) - Note for Intel iGPU users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Anything older is only partial. Although some games might work nothing is guaranteed.
 
 ### Ubuntu / Linux Mint / Ubuntu-based distros:
 
 Enable 32-bit architecture (skip if you've already done this):
 
-      sudo dpkg --add-architecture i386
+    sudo dpkg --add-architecture i386
 
 
-#### Nvidia:
+**Nvidia:**
 
-      sudo apt install libvulkan1 libvulkan1:i386 
+    sudo apt install libvulkan1 libvulkan1:i386 
 
-#### AMD / Intel:
+**AMD / Intel:**
 
-
-      sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+    sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
 ### Arch / Antegros / Manjaro / Other Arch derivatives:
 
-Enable multilib (skip if you've already done this): 
+Enable multilib (skip if you've already done this):
 
-  https://wiki.archlinux.org/index.php/official_repositories#Enabling_multilib
+To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
 
-#### Nvidia:
+<pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
+----------------------------------------------------------------------------------------------------------------------
+[multilib]
+Include = /etc/pacman.d/mirrorlist</pre>
 
-      sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
+Then upgrade the system `sudo pacman -Syu` and install the desired multilib packages.
 
-#### AMD:
+**Nvidia:**
 
-      sudo pacman -S vulkan-radeon lib32-vulkan-radeon vulkan-icd-loader lib32-vulkan-icd-loader
+    sudo pacman -S vulkan-icd-loader lib32-vulkan-icd-loader
 
-#### Intel:
+**AMD:**
 
-      sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
+    sudo pacman -S vulkan-radeon lib32-vulkan-radeon vulkan-icd-loader lib32-vulkan-icd-loader
+
+**Intel:**
+
+    sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
 
 
-#### Gentoo Linux (Possibly same for Gentoo-based):
+### Gentoo Linux (Possibly same for Gentoo-based):
 
-<details>
-<summary>Click to expand</summary>
-
-##### Enable multilib:
+#### Enable multilib:
 
 - Multilib for `media-libs/vulkan-loader` AND/OR `media-libs/mesa` is required.
 
@@ -126,7 +147,7 @@ Enable multilib (skip if you've already done this):
 
 - Games on Lutris may require additional 32-bit libraries which can be defined using **e-file** which is part of **app-portag/pfl** and then linked/placed in `/home/$USER/.local/share/lutris/runtime/lib*`.
 
-##### AMD-AMDGPU
+#### AMD-AMDGPU
 
 1. Kernel configuration:
 
@@ -144,7 +165,7 @@ Enable multilib (skip if you've already done this):
     - Depending on the configuration `media-libs/mesa` may also be required.
 4. Check the functionality using `dev-util/vulkan-tools` with `vulkan-info` USE flag.
 
-##### ATI-Radeon (legacy)
+#### ATI-Radeon (legacy)
 
 1. Kernel configuration:
 
@@ -156,9 +177,8 @@ Enable multilib (skip if you've already done this):
     - Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
     - Add `VIDEO_CARDS="radeon radeonsi"` or `VIDEO_CARDS="radeon radeoncik"` to `/etc/portage/make.conf`.
 
-##### Nvidia:
+#### Nvidia:
 
 Vulkan is part of proprietary drivers on Gentoo. 
 
 - Relevant wiki articles: https://wiki.gentoo.org/wiki/Vulkan, https://wiki.gentoo.org/wiki/AMDGPU, https://wiki.gentoo.org/wiki/Nvidia.
-</details>
