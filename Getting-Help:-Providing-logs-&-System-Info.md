@@ -31,3 +31,65 @@ Logs can be found by clicking the log button on the right sidebar:
 **Note:** You must enable output manually for Wine and WineSteam games before launching them. Otherwise they'll be filled with little to no information.
 
 ![](https://cdn.discordapp.com/attachments/540589766811451392/558481590687236096/Peek_2019-03-22_05-43.gif)
+
+## Common Issues
+
+The following are a list of common issues reported by Lutris users.
+
+### Nvidia driver update
+
+Issue:
+
+    X Error of failed request: BadValue (integer parameter out of range for operation)
+    Major opcode of failed request: 154 (GLX)
+    Minor opcode of failed request: 3 (X_GLXCreateContext)
+    Value in failed request: 0x0
+    Serial number of failed request: 165
+    Current serial number in output stream: 166
+
+**Solution:** Recently updated Nvidia drivers require rebooting. If you ever see this after a driver update please restart your computer.
+
+### Missing 32-bit Nvidia drivers
+
+Issue:
+
+    libGL error: No matching fbConfigs or visuals found
+    libGL error: failed to load driver: swrast
+    X Error of failed request: BadValue (integer parameter out of range for operation)
+    Major opcode of failed request: 154 (GLX)
+    Minor opcode of failed request: 3 (X_GLXCreateContext)
+    Value in failed request: 0x0
+    Serial number of failed request: 173
+    Current serial number in output stream: 177
+
+**Solution:** If you happen to see this error when launching a game the most likely cause for this is missing 32-bit drivers.
+
+### Missing .NET for applilcation or game
+
+Issue:
+
+    Unhandled Exception:
+    System.IO.FileNotFoundException: Could not load file or assembly 'PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35' or one of its dependencies.
+    File name: 'PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35'
+    [ERROR] FATAL UNHANDLED EXCEPTION: System.IO.FileNotFoundException: Could not load file or assembly 'PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35' or one of its dependencies.
+    File name: 'PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35'
+
+**Solution:** Install `dotnet472` via winetricks or if you're writing an installer (replace `$GAMEDIR` with `$GAMEDIR/prefix` if you're writing a WineSteam installer):
+
+```
+- task:
+    app: dotnet472
+    name: winetricks
+    prefix: $GAMEDIR
+```
+
+### Missing or misconfigured Vulkan
+
+Issue:
+
+    "wine: Call from 0x7bc7d8a9 to unimplemented function vulkan-1.dll.vkGetInstanceProcAddr, aborting"
+
+    Unhandled exception: unimplemented function vulkan-1.dll.vkGetInstanceProcAddr called in 32-bit code (0x7bc7d959).
+
+**Solution:** [Install Vulkan 64 **and** 32 bit libraries/loaders.](https://github.com/lutris/lutris/wiki/Installing-drivers#installing-vulkan)
+
