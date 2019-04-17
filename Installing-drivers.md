@@ -4,10 +4,6 @@
 
 #### Nvidia:
 
-Enable 32-bit architecture:
-
-    sudo dpkg --add-architecture i386
-
 To get the latest Nvidia drivers it is necessary to add the [Proprietary GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa):
 
     sudo add-apt-repository ppa:graphics-drivers/ppa
@@ -28,10 +24,6 @@ Reboot to apply changes.
 #### AMD / Intel:
 
 Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add the [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. The same applies to Vega GPUs except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead. The requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics but not Vega.
-
-Enable 32-bit architecture:
-
-    sudo dpkg --add-architecture i386
 
 Add the stable Padoka PPA to Ubuntu 18.04 for **Non-Vega GPUs**:
 
@@ -95,11 +87,6 @@ Only installation of 32-bit mesa is required:
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) - Note for Intel iGPU users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Anything older is only partial. Although some games might work nothing is guaranteed.
 
 ### Ubuntu / Linux Mint / Ubuntu-based distros:
-
-Enable 32-bit architecture (skip if you've already done this):
-
-    sudo dpkg --add-architecture i386
-
 
 **Nvidia:**
 
