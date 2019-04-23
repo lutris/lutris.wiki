@@ -12,11 +12,27 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support)
 - Vulkan loader, **both** 64-bit and 32-bit.
 
-## Getting supported drivers:
+## Supported drivers:
 
-To install supported drivers and Vulkan, follow this guide: [Installing drivers](https://github.com/lutris/lutris/wiki/Installing-drivers)
+To take advantage of DXVK and it's improved performance you *must* install a supported GPU driver and Vulkan.
 
-It's **required** to make DXVK work.
+For a how-to on this follow our guide here: https://github.com/lutris/lutris/wiki/Installing-drivers
+
+## D9VK and Custom DXVK
+
+Watch the following videos on how to add, and use, [D9VK](https://github.com/Joshua-Ashton/d9vk) or a custom DXVK version with Lutris.
+
+Tutorial on how to add D9VK:
+
+<a href="https://www.youtube.com/watch?v=q2zEQ5Jm28A" target="_blank"><img src="https://i.imgur.com/885Y2Mt.png" 
+alt="D9VK" width="640" height="360" border="10" /></a>
+
+Tutorial on how to add a custom DXVK version:
+
+**Warning:** We advise you use async only with singleplayer games. We do not bear the responsibility should you be banned using async with multiplayer games. Use at your own risk.
+
+<a href="https://youtu.be/X6Vk_J3p2KA" target="_blank"><img src="https://i.imgur.com/hx5jESy.png" 
+alt="Custom DXVK" width="640" height="360" border="10" /></a>
 
 ## Other information:
 
