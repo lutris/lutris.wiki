@@ -74,3 +74,11 @@ Origin tends to have a tough time installing some things. Here's a list of worka
 <p align="center">
   <img width="400" height="212" src="https://i.imgur.com/4aRPdGD.png">
 </p>
+
+- Game fails to install (Error 327684:3)
+
+  - There is no known fix for this error. If you receive this error it's best to reinstall Origin. *If you do know a fix for this we'd be happy add your findings here.*
+
+<p align="center">
+  <img width="400" height="244" src="https://i.imgur.com/UU8zoUn.png"
+</p>
