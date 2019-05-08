@@ -28,7 +28,9 @@ Logs can be found by clicking the log button on the right sidebar:
 ![](https://i.imgur.com/4SBUFqy.png)
 ![](https://i.imgur.com/oU1dUHx.png)
 
-**Note:** You must enable output manually for Wine and WineSteam games before launching them. Otherwise they'll be filled with little to no information.
+### Wine debugging output
+
+Debugging output for Wine is disabled by default. This is to limit the amount of spam for a smoother gaming experience. You must enable output manually for Wine and Wine Steam games. If not, the log produced will be incomplete and provide little to no information.
 
 ![](https://cdn.discordapp.com/attachments/540589766811451392/558481590687236096/Peek_2019-03-22_05-43.gif)
 
