@@ -24,14 +24,14 @@ Watch the following videos on how to add, and use, [D9VK](https://github.com/Jos
 
 Tutorial on how to add D9VK:
 
-<a href="https://www.youtube.com/watch?v=q2zEQ5Jm28A" target="_blank"><img src="https://i.imgur.com/885Y2Mt.png" 
+<a href="https://www.youtube.com/watch?v=q2zEQ5Jm28A" target="_blank"><img src="https://i.imgur.com/LriDCh4.png" 
 alt="D9VK" width="640" height="360" border="10" /></a>
 
 Tutorial on how to add a custom DXVK version:
 
 **Warning:** We advise you use async only with singleplayer games. We do not bear the responsibility should you be banned using async with multiplayer games. Use at your own risk.
 
-<a href="https://youtu.be/X6Vk_J3p2KA" target="_blank"><img src="https://i.imgur.com/hx5jESy.png" 
+<a href="https://youtu.be/X6Vk_J3p2KA" target="_blank"><img src="https://i.imgur.com/TZiyKTB.png" 
 alt="Custom DXVK" width="640" height="360" border="10" /></a>
 
 ## Other information:
