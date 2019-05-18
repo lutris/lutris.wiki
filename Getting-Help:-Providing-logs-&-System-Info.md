@@ -32,7 +32,7 @@ Logs can be found by clicking the log button on the right sidebar:
 
 Debugging output for Wine is disabled by default. This is to limit the amount of spam for a smoother gaming experience. You must enable output manually for Wine and Wine Steam games. If not, the log produced will be incomplete and provide little to no information.
 
-![](https://thumbs.gfycat.com/AmbitiousBothBassethound-size_restricted.gif)
+![](https://i.imgur.com/f459PpS.gif)
 
 ## Common Issues
 
