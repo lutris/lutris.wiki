@@ -13,11 +13,12 @@ Update to refresh packages:
     sudo apt update
 
 
-_**Warning**: Please make sure your graphics card is supported by 418 driver before installing, as some older ones are not._
-_You can check it here: https://www.nvidia.com/download/driverResults.aspx/145182/en-us_<br>
-Install the 418.56 driver (latest as of March 25th 2019):
+_**Warning**: Please ensure your graphics card is supported by the 418 driver before installing._
+_Check supported GPUs here: https://www.nvidia.com/download/driverResults.aspx/145182/en-us_
 
-    sudo apt install nvidia-driver-418
+Install the 418.56 driver:
+
+    sudo apt install nvidia-driver-418 libnvidia-gl-418 libnvidia-gl-418:i386
 
 Reboot to apply changes.
 
