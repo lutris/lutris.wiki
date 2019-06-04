@@ -1,8 +1,6 @@
-## Getting supported drivers:
+## Ubuntu / Linux Mint / Other Ubuntu-based distros:
 
-### Ubuntu / Linux Mint / Other Ubuntu-based distros:
-
-#### Nvidia:
+### Nvidia:
 
 To get the latest Nvidia drivers it is necessary to add the [Proprietary GPU Drivers PPA](https://launchpad.net/~graphics-drivers/+archive/ubuntu/ppa):
 
@@ -12,9 +10,8 @@ Update to refresh packages:
 
     sudo apt update
 
-
 _**Warning**: Please ensure your graphics card is supported by the 418 driver before installing._
-_Check supported GPUs here: https://www.nvidia.com/download/driverResults.aspx/145182/en-us_
+_For a list of supported GPUs click here: https://www.nvidia.com/download/driverResults.aspx/145182/en-us_
 
 Install the 418.56 driver:
 
@@ -22,7 +19,11 @@ Install the 418.56 driver:
 
 Reboot to apply changes.
 
-#### AMD / Intel:
+### AMD / Intel:
+
+**Notice:** *Users of Ubuntu 19.04 and its derivatives; it is not necessary to install the following ppa(s). The Mesa and LLVM version Ubuntu 19.04 ships with are sufficient.*
+
+***
 
 Since Ubuntu 18.04 ships with LLVM 6.0, which is not supported by DXVK, you must add the [stable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa) and upgrade your system for DXVK to function properly. The same applies to Vega GPUs except you need to use [unstable Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/mesa/) instead. The requirement covers Ubuntu 18.10 too, as it comes with LLVM 7.0, which works fine with older AMD graphics but not Vega.
 
@@ -46,9 +47,9 @@ Reboot to apply changes.
 
 _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
-### Arch / Antergos / Manjaro / Other Arch derivatives:
+## Arch / Antergos / Manjaro / Other Arch derivatives:
 
-#### Nvidia:
+### Nvidia:
 
 Enable multilib:
 
@@ -65,7 +66,7 @@ Proprietary driver is required. To install, execute following command:
 
     sudo pacman -S nvidia nvidia-utils lib32-nvidia-utils nvidia-settings
 
-#### AMD / Intel:
+### AMD / Intel:
 
 Enable multilib:
 
@@ -123,9 +124,9 @@ Then upgrade the system `sudo pacman -Syu` and install the desired multilib pack
     sudo pacman -S vulkan-intel lib32-vulkan-intel vulkan-icd-loader lib32-vulkan-icd-loader
 
 
-### Gentoo Linux (Possibly same for Gentoo-based):
+## Gentoo Linux (Possibly same for Gentoo-based):
 
-#### Enable multilib:
+### Enable multilib:
 
 - Multilib for `media-libs/vulkan-loader` AND/OR `media-libs/mesa` is required.
 
@@ -135,7 +136,7 @@ Then upgrade the system `sudo pacman -Syu` and install the desired multilib pack
 
 - Games on Lutris may require additional 32-bit libraries which can be defined using **e-file** which is part of **app-portag/pfl** and then linked/placed in `/home/$USER/.local/share/lutris/runtime/lib*`.
 
-#### AMD-AMDGPU
+### AMD-AMDGPU
 
 1. Kernel configuration:
 
@@ -153,7 +154,7 @@ Then upgrade the system `sudo pacman -Syu` and install the desired multilib pack
     - Depending on the configuration `media-libs/mesa` may also be required.
 4. Check the functionality using `dev-util/vulkan-tools` with `vulkan-info` USE flag.
 
-#### ATI-Radeon (legacy)
+### ATI-Radeon (legacy)
 
 1. Kernel configuration:
 
@@ -165,7 +166,7 @@ Then upgrade the system `sudo pacman -Syu` and install the desired multilib pack
     - Add `media-libs/vulkan-loader layers` to `/etc/portage/package.use/custom` if required.
     - Add `VIDEO_CARDS="radeon radeonsi"` or `VIDEO_CARDS="radeon radeoncik"` to `/etc/portage/make.conf`.
 
-#### Nvidia:
+### Nvidia:
 
 Vulkan is part of proprietary drivers on Gentoo. 
 
