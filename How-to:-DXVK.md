@@ -10,7 +10,7 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - [Wine dependencies](https://github.com/lutris/lutris/wiki/Wine-Dependencies) - Wine Staging is recommended
 - [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility) - Note for Intel iGPU users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Anything older is only partial. Although some games might work nothing is guaranteed.
 - [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support)
-- Vulkan loader, **both** 64-bit and 32-bit.
+- [Vulkan loader, **both** 64-bit and 32-bit.](https://github.com/lutris/lutris/wiki/Installing-drivers#installing-vulkan)
 
 ## Supported drivers:
 
