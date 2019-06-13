@@ -40,10 +40,10 @@ Add the repository:
 
 |For this version: | Use this command:          
 |------------------|--------------------------------
-|Ubuntu 19.04      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ disco main'
-|Ubuntu 18.10      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ cosmic main'
-|Ubuntu 18.04<br>Linux Mint 19.x | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main'
-|Ubuntu 16.04<br>Linux Mint 18.x | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ xenial main' 
+|Ubuntu 19.04      | sudo apt-add-repository 'deb https://<span></span>dl.winehq.org/wine-builds/ubuntu/ disco main'
+|Ubuntu 18.10      | sudo apt-add-repository 'deb https://<span></span>dl.winehq.org/wine-builds/ubuntu/ cosmic main'
+|Ubuntu 18.04<br>Linux Mint 19.x | sudo apt-add-repository 'deb https://<span></span>dl.winehq.org/wine-builds/ubuntu/ bionic main'
+|Ubuntu 16.04<br>Linux Mint 18.x | sudo apt-add-repository 'deb https://<span></span>dl.winehq.org/wine-builds/ubuntu/ xenial main' 
 
 Update packages:
 
