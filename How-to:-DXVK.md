@@ -12,11 +12,11 @@ For the current status of the project, please refer to the DXVK [wiki](https://g
 - [Driver supported by DXVK.](https://github.com/doitsujin/dxvk/wiki/Driver-support)
 - [Vulkan loader, **both** 64-bit and 32-bit.](https://github.com/lutris/lutris/wiki/Installing-drivers#installing-vulkan)
 
-## Supported drivers:
+## Installing Supported drivers:
 
-To take advantage of DXVK and it's improved performance you *must* install a supported GPU driver and Vulkan.
+To take advantage of DXVK and it's improved performance you ***must*** install a supported graphics driver and Vulkan dependencies.
 
-For a how-to on this follow our guide here: https://github.com/lutris/lutris/wiki/Installing-drivers
+**To learn how to do that, follow our guide here: _[Installing Drivers](https://github.com/lutris/lutris/wiki/Installing-drivers)_**
 
 ## D9VK and Custom DXVK
 
