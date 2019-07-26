@@ -44,7 +44,7 @@ lines under `[Render.13]` in the configuration file located in <br>`~Games/overw
 
   ![](https://i.imgur.com/wcz8YuA.png?1)
 
-- There are problems with ultrawide support (21:9 aspect ratio) in [Wine/Overwatch](https://bugs.winehq.org/show_bug.cgi?id=42675#c11) and a workaround is required. Use wmctrl as shown here:
+- There are problems with ultrawide support (21:9 aspect ratio) in [Wine/Overwatch] when using standard (non-lutris) Wine builds (https://bugs.winehq.org/show_bug.cgi?id=42675#c11) and a workaround is required. Use wmctrl as shown here:
 
   ![](https://i.imgur.com/7985pXP.png)
 
