@@ -12,7 +12,7 @@ Otherwise, the game **will not work**.
 ## Battle.Net
 Blizzard Battle.Net will be installed when you run the Lutris Installer for Overwatch.<br> To make it work properly, make sure you follow to instructions on: [Blizzard App](https://github.com/lutris/lutris/wiki/Game:-Blizzard-App) page before attempting to install Overwatch.
 
-## Known issues
+## Known unresolved issues
 
 ### Game issues
 
