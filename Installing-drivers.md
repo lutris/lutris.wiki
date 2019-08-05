@@ -15,7 +15,7 @@ _For a list of supported GPUs click here: https://www.nvidia.com/download/driver
 
 Install the 418.56 driver:
 
-    sudo apt install nvidia-driver-418 libnvidia-gl-418 libnvidia-gl-418:i386
+    sudo apt install nvidia-driver-430 libnvidia-gl-430 libnvidia-gl-430:i386
 
 Reboot to apply changes.
 
