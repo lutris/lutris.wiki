@@ -13,7 +13,7 @@ Update to refresh packages:
 _**Warning**: Please ensure your graphics card is supported by the 418 driver before installing._
 _For a list of supported GPUs click here: https://www.nvidia.com/download/driverResults.aspx/145182/en-us_
 
-Install the 418.56 driver:
+Install the 430.40 driver:
 
     sudo apt install nvidia-driver-430 libnvidia-gl-430 libnvidia-gl-430:i386
 
