@@ -27,8 +27,6 @@ Execute the following command:
 
 Disclaimer: this may seem like a lot of libraries to install, but in order for games to install and work correctly, you will need them.
 
-Disclaimer: 
-
 ## Ubuntu/Linux Mint/Ubuntu derivatives
 
 If your system is 64 bit, enable 32 bit architecture (if you haven't already): 
