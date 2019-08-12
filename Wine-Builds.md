@@ -2,14 +2,19 @@ Lutris offers a few different Wine builds that can help in specific scenarios.
 
 You can find the source for these builds here: [https://github.com/lutris/wine](https://github.com/lutris/wine)
 
+### lutris
+Prepared and built by [Tannis Root](https://github.com/tannisroot?tab=repositories) under Ubuntu 18.04.
+Includes a lot of patches and improvements from Proton, including fshack, esync, faudio, clock monotonic patchset, _rawinput patchset, fsync_ and other patches that were present in `tkg` and `ge-protonified` builds. Depending on Wine version, it also occasionally fixes regressions that were introduced Wine release `lutris` build is based against.
+
+
+## Deprecated builds
+
 ### ge-protonified
 Prepared and built by [Glorious Eggroll](https://github.com/lutris/wine/commits?author=GloriousEggroll) under Ubuntu 18.04, unlike tkg builds, which used to be built under Ubuntu 16.04.
 Includes majority of patches and improvements present in Proton, including fshack, esync, faudio and clock monotonic patchset, and other patches that were present in `tkg` builds. Depending on Wine version, it also occasionally fixes regressions that were introduced Wine release `ge-protonified` build is based against.
 
 ### ge-protonified-nofshack
 Same as `ge-protonified`, but lacks fshack patches, which sometimes cause "clipping` raw input issues in certain games.
-
-## Deprecated builds
 
 ### tkg
 
