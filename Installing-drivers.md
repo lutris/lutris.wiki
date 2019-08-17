@@ -54,7 +54,7 @@ _Note: Only Ubuntu 18.04 and higher is supported for AMD and Intel graphics._
 
 _Note for Intel integrated graphics users: Only Skylake, Kaby Lake, and Coffee Lake offer full Vulkan support. Broadwell, Haswell and Ivy Bridge only offer partial support, which may not work with a lot of games. Sandy Bridge and older lack any Vulkan support whatsoever._
 
-## Arch / Antergos / Manjaro / Other Arch derivatives:
+## Arch / Manjaro / Other Arch derivatives:
 
 First, enable multilib.
 
