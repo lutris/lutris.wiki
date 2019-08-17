@@ -1,4 +1,4 @@
-## Ubuntu / Linux Mint / Other Ubuntu-based distros:
+## Ubuntu / Linux Mint / Other Ubuntu-based distributions:
 
 ### Nvidia:
 
