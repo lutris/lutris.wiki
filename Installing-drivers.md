@@ -27,9 +27,7 @@ Reboot to apply changes.
 
 **Notice:** *Users of Ubuntu 19.04 and its derivatives; it is not necessary to install the following ppa(s). The graphics drivers Ubuntu 19.04 ships with are already up-to-date.*
 
-***
-
-Some versions of, like Ubuntu 18.04 Bionic, ships with outdated versions of graphics drivers that are not supported by DXVK. To update them:
+Some versions of Ubuntu, like _Ubuntu 18.04 Bionic_, ship with outdated versions of graphics drivers that are not supported by DXVK. To update them:
 
 Add [Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa): 
 
