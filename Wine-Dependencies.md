@@ -49,19 +49,19 @@ Add the repository:
 
 Update packages:
 
-    sudo apt update
+    sudo apt-get update
 
 Install Wine Staging:
 
-    sudo apt install --install-recommends winehq-staging
+    sudo apt-get install --install-recommends winehq-stable
 
-If you receive this error `The following packages have unmet dependencies` execute following command instead:
+If you receive this error: `The following packages have unmet dependencies`, execute following command instead:
 
-    sudo apt install --install-recommends winehq-staging wine-staging wine-staging-i386
+    sudo apt-get install --install-recommends winehq-stable wine-stable wine-stable-i386 wine-stable-amd64
 
 For compatibility reasons, install these additional libraries:
 
-    sudo apt install libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386
+>sudo apt-get install libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386
 
 These libraries may be used by games, launchers, or applications. E.g. Origin, Battle.net, Uplay etc. It's good practice to install these in addition to Wine.
 
