@@ -39,7 +39,7 @@ Upgrade Mesa and LLVM:
 
     sudo apt update && sudo apt upgrade
 
-Install 32-bit mesa:
+Install support for 32-bit games:
 
     sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
 
