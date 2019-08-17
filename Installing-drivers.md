@@ -25,15 +25,25 @@ Reboot to apply changes.
 
 ### AMD / Intel:
 
-**Notice:** *Users of Ubuntu 19.04 and its derivatives; it is not necessary to install the following ppa(s). The graphics drivers Ubuntu 19.04 ships with are already up-to-date.*
+**If you have Ubuntu 19.04:**
 
-Some versions of Ubuntu, like _Ubuntu 18.04 Bionic_, ship with outdated versions of graphics drivers that are not supported by DXVK. To update them:
+Install support for 32-bit games:
+
+    sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
+
+Install support for **Vulkan API** (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):    
+
+    sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
+
+Reboot to apply changes.
+
+**If you have Ubuntu 18.04 Bionic Beaver or Ubuntu 18.10 Cosmic Cuttlefish:**
 
 Add [Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa): 
 
     sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
 
-Upgrade Mesa and LLVM:
+Upgrade your system:
 
     sudo apt update && sudo apt upgrade
 
