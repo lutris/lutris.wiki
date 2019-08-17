@@ -57,7 +57,7 @@ Install Wine Staging:
 
 If you receive this error: `The following packages have unmet dependencies`, execute following command instead:
 
-    sudo apt-get install --install-recommends winehq-stable wine-stable wine-stable-i386 wine-stable-amd64
+>sudo apt-get install --install-recommends winehq-stable wine-stable wine-stable-i386 wine-stable-amd64
 
 For compatibility reasons, install these additional libraries:
 
