@@ -17,7 +17,7 @@ Install the 430.40 driver:
 
     sudo apt install nvidia-driver-430 libnvidia-gl-430 libnvidia-gl-430:i386
 
-Install support for **Vulkan API** (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):
+Install support for Vulkan API (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):
 
     sudo apt install libvulkan1 libvulkan1:i386
 
@@ -31,7 +31,7 @@ Install support for 32-bit games:
 
     sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
 
-Install support for **Vulkan API** (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):    
+Install support for Vulkan API (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):    
 
     sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
@@ -51,7 +51,7 @@ Install support for 32-bit games:
 
     sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
 
-Install support for **Vulkan API** (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):    
+Install support for Vulkan API (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):    
 
     sudo apt install mesa-vulkan-drivers mesa-vulkan-drivers:i386
 
