@@ -6,6 +6,10 @@ To get the latest Nvidia drivers it is necessary to add the [Proprietary GPU Dri
 
     sudo add-apt-repository ppa:graphics-drivers/ppa
 
+Enable 32 bit architecture (if you haven't already):
+
+    sudo dpkg --add-architecture i386 
+
 Update to refresh packages:
 
     sudo apt update
@@ -26,6 +30,9 @@ Reboot to apply changes.
 ### AMD / Intel:
 
 **If you have Ubuntu 19.04:**
+Enable 32 bit architecture (if you haven't already):
+
+    sudo dpkg --add-architecture i386 
 
 Install support for 32-bit games:
 
@@ -42,6 +49,10 @@ Reboot to apply changes.
 Add [Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa): 
 
     sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+
+Enable 32 bit architecture (if you haven't already):
+
+    sudo dpkg --add-architecture i386 
 
 Upgrade your system:
 
