@@ -29,7 +29,7 @@ Disclaimer: this may seem like a lot of libraries to install, but in order for g
 
 ## Ubuntu/Linux Mint/Ubuntu derivatives
 
-If your system is 64 bit, enable 32 bit architecture (if you haven't already): 
+Enable 32 bit architecture (if you haven't already): 
 
     sudo dpkg --add-architecture i386 
 
