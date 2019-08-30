@@ -6,27 +6,6 @@ The version of Wine installed should not matter, it is not even required for Win
 
 Below are a list of commands specific to your distribution. Please, follow them before asking for support.
 
-##  Arch/Antergos/Manjaro/Other Arch derivatives
-
-Enable multilib:
-
-To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
-
-<pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
---------------------------------------------------------------------------------------
-[multilib]
-Include = /etc/pacman.d/mirrorlist</pre>
-
-Upgrade your system:
-
-    sudo pacman -Syu 
-
-Execute the following command:
-
->sudo pacman -S wine-staging giflib lib32-giflib libpng lib32-libpng libldap lib32-libldap gnutls lib32-gnutls mpg123 lib32-mpg123 openal lib32-openal v4l-utils lib32-v4l-utils libpulse lib32-libpulse libgpg-error lib32-libgpg-error alsa-plugins lib32-alsa-plugins alsa-lib lib32-alsa-lib libjpeg-turbo lib32-libjpeg-turbo sqlite lib32-sqlite libxcomposite lib32-libxcomposite libxinerama lib32-libgcrypt libgcrypt  lib32-libxinerama ncurses lib32-ncurses opencl-icd-loader lib32-opencl-icd-loader libxslt lib32-libxslt libva lib32-libva gtk3 lib32-gtk3 gst-plugins-base-libs lib32-gst-plugins-base-libs vulkan-icd-loader lib32-vulkan-icd-loader
-
-Disclaimer: this may seem like a lot of libraries to install, but in order for games to install and work correctly, you will need them.
-
 ## Ubuntu/Linux Mint/Ubuntu derivatives
 
 Enable 32 bit architecture (if you haven't already): 
@@ -64,6 +43,27 @@ For compatibility reasons, install these additional libraries:
 >sudo apt-get install libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386
 
 These libraries may be used by games, launchers, or applications. E.g. Origin, Battle.net, Uplay etc. It's good practice to install these in addition to Wine.
+
+##  Arch/Antergos/Manjaro/Other Arch derivatives
+
+Enable multilib:
+
+To enable multilib repository, uncomment the `[multilib]` section in `/etc/pacman.conf`
+
+<pre style="margin-bottom: 0; border-bottom:none; padding-bottom:0.8em;">/etc/pacman.conf
+--------------------------------------------------------------------------------------
+[multilib]
+Include = /etc/pacman.d/mirrorlist</pre>
+
+Upgrade your system:
+
+    sudo pacman -Syu 
+
+Execute the following command:
+
+>sudo pacman -S wine-staging giflib lib32-giflib libpng lib32-libpng libldap lib32-libldap gnutls lib32-gnutls mpg123 lib32-mpg123 openal lib32-openal v4l-utils lib32-v4l-utils libpulse lib32-libpulse libgpg-error lib32-libgpg-error alsa-plugins lib32-alsa-plugins alsa-lib lib32-alsa-lib libjpeg-turbo lib32-libjpeg-turbo sqlite lib32-sqlite libxcomposite lib32-libxcomposite libxinerama lib32-libgcrypt libgcrypt  lib32-libxinerama ncurses lib32-ncurses opencl-icd-loader lib32-opencl-icd-loader libxslt lib32-libxslt libva lib32-libva gtk3 lib32-gtk3 gst-plugins-base-libs lib32-gst-plugins-base-libs vulkan-icd-loader lib32-vulkan-icd-loader
+
+Disclaimer: this may seem like a lot of libraries to install, but in order for games to install and work correctly, you will need them.
 
 ## Solus
 
