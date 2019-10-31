@@ -21,6 +21,7 @@ Add the repository:
 
 |For this version: | Use this command:          
 |------------------|--------------------------------
+|Ubuntu 19.10      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ eoan main'
 |Ubuntu 19.04      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ disco main'
 |Ubuntu 18.10      | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ cosmic main'
 |Ubuntu 18.04<br>Linux Mint 19.x | sudo apt-add-repository 'deb https://dl.winehq.org/wine-builds/ubuntu/ bionic main'
@@ -30,7 +31,7 @@ Update packages:
 
     sudo apt-get update
 
-Install Wine Staging:
+Install Wine (Ubuntu 19.10 users use `wine-stable` instead):
 
     sudo apt-get install --install-recommends winehq-stable
 
@@ -41,6 +42,7 @@ If you receive this error: `The following packages have unmet dependencies`, exe
 For compatibility reasons, install these additional libraries:
 
 >sudo apt-get install libgnutls30:i386 libldap-2.4-2:i386 libgpg-error0:i386 libxml2:i386 libasound2-plugins:i386 libsdl2-2.0-0:i386 libfreetype6:i386 libdbus-1-3:i386 libsqlite3-0:i386
+
 
 These libraries may be used by games, launchers, or applications. E.g. Origin, Battle.net, Uplay etc. It's good practice to install these in addition to Wine.
 
