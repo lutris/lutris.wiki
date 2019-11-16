@@ -1,5 +1,5 @@
 # World of Warcraft
-World of Warcraft works great in Linux. DX9 / OpenGL renderer for WoW are gone, you need to use DX11. DX11 to OpenGL in Wine(Staging) is slow, but if you use DXVK you will get great fps. If for some reason you cannot use DXVK, use a build that has Wine-PBA in it, see [Performance / PBA](https://github.com/lutris/lutris/wiki/Performance-Tweaks).
+World of Warcraft works great in Linux. DX9 / OpenGL renderer for WoW are gone, you need to use DX11. DX11 to OpenGL in Wine(Staging) is slow, but if you use DXVK you will get great fps.
 
 ## Blizzard App
 World of Warcraft is installed and updated by Blizzard App. It is advised to install World of Warcraft game data outside of the Wine Prefix, so that when you want to make a fresh install of the prefix, you can just delete and recreate without losing the game data.
