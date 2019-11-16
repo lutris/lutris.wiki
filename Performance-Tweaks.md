@@ -15,14 +15,6 @@ If your game uses DXVK, you can tweak it to make it run smoother. You only need 
 
 This optimization solve most stuttering problems in any game. The most important options to tweak inside of the game are "Limit FPS" and "V-Sync".
 
-## Wine-PBA for DX with OpenGL
-This optimization has no effect with Vulkan games. A big performance gain for any other game is [Wine-PBA](https://github.com/acomminos/wine-pba). Lutris has Wine-PBA enabled Wine included in the "esync" builds. PBA should work out of the box, but it has some 2 variables that can increase / decrease certain heap sizes if you have enough memory for them.
-* __PBA_GEO_HEAP (default: 512)
-* __PBA_CB_HEAP (default: 128 - not needed on DX9)
-If you have more gpu memory, you could increase them. It can fix some issues in some games, and can make some games faster. On laptops with low VRAM, you might need to lower it.
-
-If you have rendering issues with PBA, you could switch to default staging to see if it works there. And then tweak the PBA env vars to see if you can fix it. Also, if PBA_DISABLE=1 is set, means PBA is disabled, to enable PBA, set it to 0. (From esync-3.16 builds, we reverse this logic, and use PBA_ENABLE=1 to turn it on).
-
 ## Changing Windows version
 Sometimes games work different if they see a different Wine version set. Change it with "Wine Configuration".
 
