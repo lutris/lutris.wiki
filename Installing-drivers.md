@@ -46,9 +46,9 @@ Reboot to apply changes.
 
 **If you have Ubuntu 18.04 Bionic Beaver or Ubuntu 18.10 Cosmic Cuttlefish:**
 
-Add [Padoka PPA](https://launchpad.net/~paulo-miguel-dias/+archive/ubuntu/pkppa): 
+Add [kisak-mesa PPA](https://launchpad.net/~kisak/+archive/ubuntu/kisak-mesa): 
 
-    sudo add-apt-repository ppa:paulo-miguel-dias/pkppa
+    sudo add-apt-repository ppa:kisak/kisak-mesa
 
 Enable 32 bit architecture (if you haven't already):
 
