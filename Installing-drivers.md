@@ -36,7 +36,7 @@ Enable 32 bit architecture (if you haven't already):
 
 Install support for 32-bit games:
 
-    sudo apt install libgl1-mesa-glx:i386 libgl1-mesa-dri:i386
+    sudo apt install libgl1-mesa-dri:i386
 
 Install support for Vulkan API (will be functional only if you have a [Vulkan capable GPU](https://en.wikipedia.org/wiki/Vulkan_(API)#Compatibility)):    
 
