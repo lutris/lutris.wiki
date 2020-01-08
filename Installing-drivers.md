@@ -29,7 +29,7 @@ Reboot to apply changes.
 
 ### AMD / Intel:
 
-**If you have Ubuntu 19.04:**
+**If you have Ubuntu 19.10 or newer:**
 Enable 32 bit architecture (if you haven't already):
 
     sudo dpkg --add-architecture i386 
