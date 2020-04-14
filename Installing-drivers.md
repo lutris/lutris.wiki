@@ -6,14 +6,6 @@ To get the latest Nvidia drivers it is necessary to add the [Proprietary GPU Dri
 
     sudo add-apt-repository ppa:graphics-drivers/ppa
 
-Enable 32 bit architecture (if you haven't already):
-
-    sudo dpkg --add-architecture i386 
-
-Update to refresh packages:
-
-    sudo apt update
-
 _**Warning**: Please ensure your graphics card is supported by the 430 driver before installing._
 _For a list of supported GPUs click here: https://www.nvidia.com/Download/driverResults.aspx/149138/en-us_
 
